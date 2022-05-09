@@ -1,7 +1,9 @@
-# Welcome to the msxbas2rom wiki!
+# Home
+
+Welcome to the msxbas2rom wiki!
 
 ## Contents:
 
 * [Install](Install)
-* Usage
-* Documentation
+* [Usage](Usage)
+* [Documentation](Documentation)
