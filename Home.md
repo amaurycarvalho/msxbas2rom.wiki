@@ -2,6 +2,6 @@
 
 ## Contents:
 
-* Install
+* [Install](Install)
 * Usage
 * Documentation
