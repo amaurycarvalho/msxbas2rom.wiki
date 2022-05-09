@@ -209,8 +209,7 @@
 
     CMD WRTSPR <rsn>
 
-    - See Jannone's online MSX Sprite Editor on:
-      http://msx.jannone.org/tinysprite/tinysprite.html
+    - See Jannone's online [TinySprite](http://msx.jannone.org/tinysprite/tinysprite.html) sprite editor;
     - Export your sprites as a Backup and save it as .SPR text file;
     - Use with sprite parameter size 2 or 3 on SCREEN statement;
     - You can use, alternativally: BLOAD "file.spr",S
