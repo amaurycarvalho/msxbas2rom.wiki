@@ -8,4 +8,4 @@ Install it into your Linux system using the commands below:
 
 `sudo apt-get install msxbas2rom`
 
-See Downloads tab to get MSXBas2ROM for Windows 32 and 64 bits.
+Click on [Releases](https://github.com/amaurycarvalho/msxbas2rom/releases) to get MSXBAS2ROM for Windows 32 and 64 bits.
