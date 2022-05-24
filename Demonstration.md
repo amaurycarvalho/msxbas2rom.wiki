@@ -10,7 +10,8 @@ You can watch a more detailed explanation [here](https://www.youtube.com/watch?v
 
 ## Scroll on tiled screen mode 1, 2 and 4
 
-- [Demo 1](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll1): simple scroll on screen mode 1;
-- [Demo 2](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll2): background scroll with sprite on screen mode 2;
-- [Demo 3](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll1): changing background during scroll action.
+- [Demo 1](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll1): all directions scroll on screen mode 1 (text);
+- [Demo 2](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll2): horizontal scroll with sprite on screen mode 2;
+- [Demo 3](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll3): changing background during horizontal scroll action;
+- [Demo 4](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll4): all directions scroll on screen mode 2 (graphic).
 
