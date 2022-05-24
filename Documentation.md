@@ -205,7 +205,7 @@
 
     CMD WRTSCR <rsn>
 
-  Write a [TinySprite](http://msx.jannone.org/tinysprite/tinysprite.html) compatible resource (.SPR) to VRAM sprite pattern and color tables
+  Write a TinySprite (msx.jannone.org) compatible resource (.SPR) to VRAM sprite pattern and color tables
 
     CMD WRTSPR <rsn>
     
