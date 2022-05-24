@@ -8,7 +8,7 @@ Download the game source code [here](https://github.com/amaurycarvalho/msxbas2ro
 
 You can watch a more detailed explanation [here](https://www.youtube.com/watch?v=oPPuFsp1CvU) (brazilian portuguese video).
 
-## Scroll demonstration on screen mode 1, 2 and 4
+## Scroll demonstration on tiled screen mode 1, 2 and 4
 
 - [Demo 1](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll1): simple scroll on screen mode 1;
 - [Demo 2](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll2): background scroll with sprite on screen mode 2;
