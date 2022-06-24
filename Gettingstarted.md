@@ -12,13 +12,13 @@ You must write your program on a text editor of your preference - for example, N
 
 In this example, we will use the code below and save it as "hello.bas".
 
-`10 CLS
+`10 CLS`
 
-20 PRINT "HELLO WORLD"
+`20 PRINT "HELLO WORLD"`
 
-30 BEEP
+`30 BEEP`
 
-40 END`
+`40 END`
 
 ## Step 2: compile your program
 
