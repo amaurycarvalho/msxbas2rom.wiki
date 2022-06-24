@@ -12,25 +12,24 @@ You must write your program on a text editor of your preference - for example, N
 
 In this example, we will use the code below and save it as "hello.bas".
 
-`10 CLS`
-
-`20 PRINT "HELLO WORLD"`
-
-`30 BEEP`
-
-`40 END`
+```
+10 CLS
+20 PRINT "HELLO WORLD"
+30 BEEP
+40 END
+```
 
 ## Step 2: compile your program
 
-MSXBAS2ROM can create a ROM from your program in both pcode interpreted or binary compiled ways.
+MSXBAS2ROM can create a ROM from your program in both **pcode interpreted** or **binary assembly** compiled ways.
 
-The default it's to create a pcode interpreted ROM, so if you run the command below without parameters your program will be converted to a pcode format that the MSX Basic interpreter will understand:
+The default it's to create a **pcode interpreted ROM**, so if you run the command below without parameters your program will be converted to a **pcode** format that the MSX Basic interpreter will understand:
 
 `msxbas2rom hello.bas`
 
 The draw back here it's that your program will run in the same speed - and can be listed by LIST statement in the same way - as a normal program inputted manually on the MSX machine.
 
-To really make your program to run faster on the machine, you must include the "-c" parameter on command line to compile it in a ROM binary assembly format that will be recognizable directly by the Z80 processor, just like that:
+To really make your program to run faster on the machine, **you must include the "-c" parameter on command line to compile it** in a **ROM binary assembly** format that will be recognizable directly by the Z80 processor, just like that:
 
 `msxbas2rom -c hello.bas`
 
