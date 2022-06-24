@@ -8,7 +8,7 @@ Make sure you have already [installed](Install) MSXBAS2ROM on your system before
 
 ## Step 1: create your program
 
-You must write your program on a text editor of your preference - for example, Notepad on Windows or Xed on Linux - and save it in a plain text format.
+You must write your program on a text editor of your preference - for example, Notepad on Windows or Xed on Linux - and save it in a **plain text** format.
 
 In this example, we will use the code below and save it as "hello.bas".
 
@@ -37,7 +37,7 @@ In this mode, your program will be compiled in a ROM file (in this example: hell
 
 ## Step 3: run it on an emulator or real machine
 
-Once the ROM file was created, you can load it as a normal cartridge on an emulator (i.e: WebMSX or OpenMSX) or in a real machine using SofaRUN or ODO.
+Once the ROM file was created, you can load it as a normal cartridge on an emulator (i.e: WebMSX or OpenMSX) or in a real machine using **SofaRUN** or **ODO**.
 
 ## Where to go next
 
