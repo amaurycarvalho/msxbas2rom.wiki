@@ -6,5 +6,6 @@ Welcome to the msxbas2rom wiki!
 
 * [Install](Install)
 * [Usage](Usage)
-* [Documentation](Documentation)
+* [Getting Started](Gettingstarted)
+* [Additional documentation and reference](Documentation)
 * [Demonstration](Demonstration)
