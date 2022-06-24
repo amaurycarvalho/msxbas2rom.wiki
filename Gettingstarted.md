@@ -39,3 +39,10 @@ In this mode, your program will be compiled in a ROM file (in this example: hell
 ## Step 3: run it on an emulator or real machine
 
 Once the ROM file was created, you can load it as a normal cartridge on an emulator (i.e: WebMSX or OpenMSX) or in a real machine using SofaRUN or ODO.
+
+## Where to go next
+
+See the [demonstration](Demonstration) section to get more complex examples of MSX Basic programs compiled with MSXBAS2ROM.
+
+
+
