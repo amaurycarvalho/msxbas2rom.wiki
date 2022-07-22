@@ -26,3 +26,5 @@ In the same way as in the previous example, you must use the parameter "-c" to c
 Here you must use the parameters "-c -x" to compile these ones:
 
 - [Demo 5](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll5): horizontal scroll.
+
+To run these MegaROM compiled files on WebMSX emulator you will need to set the ROM format as KonamiSCC after load it on the cartridge slot.
