@@ -342,6 +342,13 @@
 
     SPRITE LOAD <resource>
 
+  Load internal FONTs to VRAM font pattern table (screen mode >= 1)
+
+    SET FONT <style number>[, <bank:0-2|empty=all>]
+      0 = BIOS default font
+      1 = Compile Zanac Style
+      2 = Konami Gradius Style 1
+      3 = Konami Gradius Style 2
 
 ## EXTENDED FUNCTIONS
 
