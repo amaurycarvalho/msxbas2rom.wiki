@@ -16,4 +16,4 @@ Click on [Releases](https://github.com/amaurycarvalho/msxbas2rom/releases) to ge
 
 Download the corresponding zip file (*-windows-x32-bin.zip for 32 bits or *-windows-x64-bin.zip for 64 bits) and unzip it to a folder on your computer.
 
-See also (Usage) for more information.
+See also [Usage](https://github.com/amaurycarvalho/msxbas2rom/wiki/Usage) for more information.
