@@ -72,8 +72,7 @@
      - Default data type is single (use DEFINT A-Z to modify it to integer);
      - Printing numerical decimal values above 9999 will result in
        scientific notation;
-     - Printing will not wrap the complete number data to the next line,
-       instead wraping only the characters that do not fit.
+     - Printing will not wrap the full numeric data on the next line, instead it will just wrap the characters that don't fit.
      - CIRCLE tracing and aspect parameters not supported;
      - STOP works like END;
      - CMD WRTSCR/CMD WRTCHR activate the tiled mode in screen 2, forcing text
