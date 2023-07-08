@@ -27,8 +27,8 @@ List of games developed using the MSXBAS2ROM compiler.
 * [Cryptogram – Anagrams Crosswords](https://www.msxdev.org/2022/03/24/msxdev22-06-cryptogram-anagrams-crosswords/)  
 ![Cryptogram screenshot](https://www.msxdev.org/wp-content/uploads/2022/04/MSXdev22_Cryptogram-AnagramsCrosswords_v1.1_000.png)
 
-* [Fish Life](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)  
-![Fish Life screenshot](https://www.youtube.com/watch?v=Xjz3vf07fK0)
+* [Fish Life](https://www.clubemsx.com.br/produto/gold-disk-5/)  
+![Fish Life screenshot](https://i.ytimg.com/an_webp/Xjz3vf07fK0/mqdefault_6s.webp?du=3000&sqp=CNDPpqUG&rs=AOn4CLA00_EywdyxbOaYEym_XNA-T3m6Eg)
 
 * [Cave of the Monsters](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)  
 ![Cave of the Monsters](https://www.clubemsx.com.br/wp-content/uploads/2022/12/tela-gd5-04.png)
@@ -57,7 +57,7 @@ List of games developed using the MSXBAS2ROM compiler.
 ![Bomber Battle screenshot](https://img.itch.zone/aW1hZ2UvMTIyNjI3Ny83MTUwNTkyLnBuZw==/347x500/KZhCRx.png)
 
 * [Indian Night](https://www.clubemsx.com.br/2021/11/revista-clube-msx-14-inicia-pre-venda-online-com-edicoes-em-portugues-e-ingles/)  
-![Indian Night screenshot](https://www.youtube.com/watch?v=5VX6aFHTk34)
+![Indian Night screenshot](https://i.ytimg.com/an_webp/8WxSjLyqDII/mqdefault_6s.webp?du=3000&sqp=CKDvpqUG&rs=AOn4CLD8O8BIjfcnN7TH0WHWBKUg4yvxqg)
 
 * [5Shots](https://www.clubemsx.com.br/2021/11/5shots-veja-teaser-de-um-dos-jogos-que-estarao-na-gold-disk-4/)  
 ![5Shots screenshot](https://www.clubemsx.com.br/wp-content/uploads/2021/11/dest-teaser-5shots.jpg)
@@ -70,7 +70,7 @@ List of games developed using the MSXBAS2ROM compiler.
 * [CatsPots](https://amaurycarvalho.itch.io/catspots)  
 ![CatsPots screenshot](https://img.itch.zone/aW1hZ2UvMTA0NTYwOS81OTc1ODY3LnBuZw==/347x500/BfXEjj.png)
 
-* [Corona's Spree](Corona's Spree)  
+* [Corona's Spree](https://amaurycarvalho.itch.io/coronas-spree)  
 ![Corona's Spree screenshot](https://img.itch.zone/aW1hZ2UvMTA0NjA5NC81OTc4OTEwLnBuZw==/347x500/uwFdq2.png)
 
 * [War from Beyond](https://www.clubemsx.com.br/2020/12/war-from-beyond-video-promocional-no-canal-da-clube-msx/)  
