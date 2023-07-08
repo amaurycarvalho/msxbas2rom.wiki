@@ -9,4 +9,4 @@ Welcome to the msxbas2rom wiki!
 * [Getting Started](Gettingstarted)
 * [Additional documentation and reference](Documentation)
 * [Demonstration](Demonstration)
-* [Games](Games)
+* [Games published](Games)
