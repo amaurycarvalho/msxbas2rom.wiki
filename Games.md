@@ -10,6 +10,12 @@ List of games developed using the MSXBAS2ROM compiler.
 * [Flubber in The Upside Down World](https://www.msxdev.org/2023/06/07/msxdev23-08-flubber-in-the-upside-down-world/)  
 ![Flubber screenshot](https://www.msxdev.org/wp-content/uploads/2023/06/MSXdev23_Flubberintheupsidedownworld_v1.1_000.png)
 
+* [Cadari's Fair](https://amaurycarvalho.itch.io/cadaris-fair)  
+![Cadari's Fair screenshot](https://img.itch.zone/aW1hZ2UvMjEwNDI4NS8xMjM4NjA0OS5wbmc=/347x500/aFXH1R.png)
+
+* [The 4 Masters of Melody Ex](https://www.clubemsx.com.br/2023/07/my-sacred-place-e-the-4-masters-of-melody-ex-em-pre-venda/)  
+![The 4 Masters of Melody Ex screenshot](https://www.clubemsx.com.br/wp-content/uploads/2023/07/the-4-masters-of-melody-ex-01.png)
+
 ## 2022
 
 * [Balloon Buster](https://www.msxdev.org/2022/10/03/msxdev22-27-balloon-buster/)  
@@ -20,6 +26,12 @@ List of games developed using the MSXBAS2ROM compiler.
 
 * [Cryptogram – Anagrams Crosswords](https://www.msxdev.org/2022/03/24/msxdev22-06-cryptogram-anagrams-crosswords/)  
 ![Cryptogram screenshot](https://www.msxdev.org/wp-content/uploads/2022/04/MSXdev22_Cryptogram-AnagramsCrosswords_v1.1_000.png)
+
+* [Fish Life](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)  
+![Fish Life screenshot](https://www.youtube.com/watch?v=Xjz3vf07fK0)
+
+* [Cave of the Monsters](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)  
+![Cave of the Monsters](https://www.clubemsx.com.br/wp-content/uploads/2022/12/tela-gd5-04.png)
 
 ## 2021
 
@@ -32,4 +44,35 @@ List of games developed using the MSXBAS2ROM compiler.
 * [PickinX](https://amaurycarvalho.itch.io/pickinx)  
 ![PickinX screenshot](https://img.itch.zone/aW1hZ2UvMTIzNjY5Mi83MjA5ODc5LnBuZw==/347x500/7lrnXT.png)
 
+* [Logic Remastered](https://www.msxdev.org/2021/07/20/msxdev21-20-logic-remastered/)  
+![Logic Remastered screenshot](https://www.msxdev.org/wp-content/uploads/2021/07/MSXdev21_LogicRemastered_v1.2_000.png)
+
+* [Market Master](https://www.msxdev.org/2021/05/01/msxdev21-8-market-master/)  
+![Market Master screenshot](https://www.msxdev.org/wp-content/uploads/2021/04/MSXdev21_MarketMaster_v1.0-3.png)
+
+* [Amadeus Classical Beats](https://amaurycarvalho.itch.io/amadeus-classical-beats)  
+![Amadeus Classical Beats screenshot](https://img.itch.zone/aW1hZ2UvMTIyNjI4MS83MTUwNjM4LnBuZw==/347x500/0ePriZ.png)
+
+* [Bomber Battle](https://amaurycarvalho.itch.io/bomber-battle)  
+![Bomber Battle screenshot](https://img.itch.zone/aW1hZ2UvMTIyNjI3Ny83MTUwNTkyLnBuZw==/347x500/KZhCRx.png)
+
+* [Indian Night](https://www.clubemsx.com.br/2021/11/revista-clube-msx-14-inicia-pre-venda-online-com-edicoes-em-portugues-e-ingles/)  
+![Indian Night screenshot](https://www.youtube.com/watch?v=5VX6aFHTk34)
+
+* [5Shots](https://www.clubemsx.com.br/2021/11/5shots-veja-teaser-de-um-dos-jogos-que-estarao-na-gold-disk-4/)  
+![5Shots screenshot](https://www.clubemsx.com.br/wp-content/uploads/2021/11/dest-teaser-5shots.jpg)
+
 ## 2020
+
+* [Entombed](https://amaurycarvalho.itch.io/entombed)  
+![Entombed screenshot](https://img.itch.zone/aW1hZ2UvMTA0NTY5NC81OTc2MjE1LnBuZw==/347x500/DQ5atG.png)
+
+* [CatsPots](https://amaurycarvalho.itch.io/catspots)  
+![CatsPots screenshot](https://img.itch.zone/aW1hZ2UvMTA0NTYwOS81OTc1ODY3LnBuZw==/347x500/BfXEjj.png)
+
+* [Corona's Spree](Corona's Spree)  
+![Corona's Spree screenshot](https://img.itch.zone/aW1hZ2UvMTA0NjA5NC81OTc4OTEwLnBuZw==/347x500/uwFdq2.png)
+
+* [War from Beyond](https://www.clubemsx.com.br/2020/12/war-from-beyond-video-promocional-no-canal-da-clube-msx/)  
+![War from Beyond screenshot](https://www.clubemsx.com.br/wp-content/uploads/2020/12/dest-wfb-promo-video.jpg)
+
