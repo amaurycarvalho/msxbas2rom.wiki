@@ -6,7 +6,7 @@ List of games developed using the MSXBAS2ROM compiler.
 
 * [MSX Adventure](https://sites.google.com/view/adventureparamsx/)  
 _  
-![MSX Adventure screenshot](https://lh6.googleusercontent.com/wTQZzCV_APWtJTYxQODv8bRzufrjOGiK7FlEoUhqK66KK-__e0SLNaiPfibWefGvmShH0YYQdouHpdsGv5DRvatVu4i5QF3o-7UTT0pd7n72SJJNilvENW_UARJHUSl9VA=w1280)
+![MSX Adventure screenshot](https://drive.google.com/file/d/12oOBmotUScCQI015CaB1JJ6-Klqcbhxa/view?usp=sharing)
 
 * [Mine Command](https://www.msxdev.org/2023/07/08/msxdev23-11-mine-command/)  
 _  
