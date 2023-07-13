@@ -6,7 +6,7 @@ List of games developed using the MSXBAS2ROM compiler.
 
 * [MSX Adventure](https://sites.google.com/view/adventureparamsx/)  
 _  
-![MSX Adventure screenshot](https://drive.google.com/file/d/12oOBmotUScCQI015CaB1JJ6-Klqcbhxa/view?usp=sharing)
+![MSX Adventure screenshot](https://drive.google.com/uc?id=12oOBmotUScCQI015CaB1JJ6-Klqcbhxa)
 
 * [Mine Command](https://www.msxdev.org/2023/07/08/msxdev23-11-mine-command/)  
 _  
@@ -44,7 +44,7 @@ _
 
 * [Fish Life](https://www.clubemsx.com.br/produto/gold-disk-5/)  
 _  
-![Fish Life screenshot](https://i.ytimg.com/an_webp/Xjz3vf07fK0/mqdefault_6s.webp?du=3000&sqp=CNDPpqUG&rs=AOn4CLA00_EywdyxbOaYEym_XNA-T3m6Eg)
+![Fish Life screenshot](https://drive.google.com/uc?id=1RuTH_gXHMvHD-RMsOz77JeFCAM1d26tS)
 
 * [Cave of the Monsters](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)  
 _  
@@ -82,7 +82,7 @@ _
 
 * [Indian Night](https://www.clubemsx.com.br/2021/11/revista-clube-msx-14-inicia-pre-venda-online-com-edicoes-em-portugues-e-ingles/)  
 _  
-![Indian Night screenshot](https://i.ytimg.com/an_webp/8WxSjLyqDII/mqdefault_6s.webp?du=3000&sqp=CKDvpqUG&rs=AOn4CLD8O8BIjfcnN7TH0WHWBKUg4yvxqg)
+![Indian Night screenshot](https://drive.google.com/uc?id=19UEGjDn83Wj6ULWKiaDpVlJ5wI9p73eH)
 
 * [5Shots](https://www.clubemsx.com.br/2021/11/5shots-veja-teaser-de-um-dos-jogos-que-estarao-na-gold-disk-4/)  
 _  
