@@ -5,6 +5,7 @@ List of games developed using the MSXBAS2ROM compiler.
 ## 2023
 
 * [Mine Command](https://www.msxdev.org/2023/07/08/msxdev23-11-mine-command/)  
+|  
 ![Mine Command screenshot](https://www.msxdev.org/wp-content/uploads/2023/06/MSXdev23_MineCommand_v1.0_0000.png)
 
 * [Flubber in The Upside Down World](https://www.msxdev.org/2023/06/07/msxdev23-08-flubber-in-the-upside-down-world/)  
@@ -17,6 +18,10 @@ List of games developed using the MSXBAS2ROM compiler.
 ![The 4 Masters of Melody Ex screenshot](https://www.clubemsx.com.br/wp-content/uploads/2023/07/the-4-masters-of-melody-ex-01.png)
 
 ## 2022
+
+* [K-Jo Chases the Cheese](https://www.redbuttongames.com.br/index.php/games/kjo-msx)  
+|  
+![K-Jo screenshot](https://www.redbuttongames.com.br/images/kjo-msx/k-jo_000.png)
 
 * [Balloon Buster](https://www.msxdev.org/2022/10/03/msxdev22-27-balloon-buster/)  
 ![Balloon Buster screenshot](https://www.msxdev.org/wp-content/uploads/2022/09/MSXdev22_BalloonBuster_v1.0_0000-1024x768.png)
