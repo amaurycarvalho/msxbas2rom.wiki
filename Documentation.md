@@ -70,6 +70,7 @@
      - All variables has an unique data type (dont change in runtime);
      - Variables are not initialized at startup (do it yourself);
      - Default data type is single (use DEFINT A-Z to modify it to integer);
+     - Singles cannot be used with boolean operations;
      - Printing numerical decimal values above 9999 will result in
        scientific notation;
      - Printing will not wrap the full numeric data on the next line, 
