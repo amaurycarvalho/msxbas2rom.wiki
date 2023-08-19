@@ -22,6 +22,16 @@ You must use the parameter "-c -x" to compile this one. So, for [this game demo]
 
 > Note: to run this MegaROM compiled game on WebMSX emulator you will need to set the ROM format as KonamiSCC after load it on the cartridge slot.
 
+## Tesouro Perdido (compiled as a MegaROM cartridge)
+
+Download the game source code [here](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/Tesouro%20Perdido), compile and test it.
+
+You must use the parameter "-c -x" to compile this one. So, for [this game demo](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/Tesouro%20Perdido), you must compile it in this way:
+
+`msxbas2rom -c -x tesperd.bas`
+
+> Note: to run this MegaROM compiled game on WebMSX emulator you will need to set the ROM format as KonamiSCC after load it on the cartridge slot.
+
 ## Scroll on tiled screen modes 1, 2 and 4
 
 In the same way as in the previous example, you must use the parameter "-c" to compile these ones:
