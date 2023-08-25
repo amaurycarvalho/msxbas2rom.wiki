@@ -10,7 +10,7 @@ _
 
 * [MSX Adventure](https://sites.google.com/view/adventureparamsx/)  
 _  
-![MSX Adventure screenshot](https://drive.google.com/uc?id=12oOBmotUScCQI015CaB1JJ6-Klqcbhxa)
+![MSX Adventure screenshot](https://doc-08-b8-docs.googleusercontent.com/docs/securesc/13vo8fm1k2smr7diienfgpo3a6b9togt/c86ejm9j0e6b13g75c82eoqd3o4l360g/1692975525000/02643529444040655644/00292178297236302199Z/12oOBmotUScCQI015CaB1JJ6-Klqcbhxa?uuid=463c4f43-7c8e-4eab-9ba3-1766efe248da&nonce=7hbbfgcge05vg&user=00292178297236302199Z&hash=85ci62kbeon8jv29jk0mmqul05fvag0o)
 
 * [Mine Command](https://www.msxdev.org/2023/07/08/msxdev23-11-mine-command/)  
 _  
