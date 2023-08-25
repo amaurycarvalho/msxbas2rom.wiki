@@ -4,6 +4,10 @@ List of games developed using the MSXBAS2ROM compiler.
 
 ## 2023
 
+* [Global Ordnance](https://www.msxdev.org/2023/08/21/msxdev23-14-global-ordnance/)  
+_  
+![Global Ordnance screenshot](https://www.msxdev.org/wp-content/uploads/2023/08/MSXdev23_GlobalOrdnance_v1.0_000.png)
+
 * [MSX Adventure](https://sites.google.com/view/adventureparamsx/)  
 _  
 ![MSX Adventure screenshot](https://drive.google.com/uc?id=12oOBmotUScCQI015CaB1JJ6-Klqcbhxa)
