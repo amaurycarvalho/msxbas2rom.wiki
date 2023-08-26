@@ -48,7 +48,7 @@ _
 
 * [Fish Life](https://www.clubemsx.com.br/produto/gold-disk-5/)  
 _  
-![Fish Life screenshot](https://drive.google.com/uc?id=1RuTH_gXHMvHD-RMsOz77JeFCAM1d26tS)
+![Fish Life screenshot](https://github.com/amaurycarvalho/msxbas2rom/blob/master/demo/Games%20Published/fishlife.png)
 
 * [Cave of the Monsters](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)  
 _  
@@ -86,7 +86,7 @@ _
 
 * [Indian Night](https://www.clubemsx.com.br/2021/11/revista-clube-msx-14-inicia-pre-venda-online-com-edicoes-em-portugues-e-ingles/)  
 _  
-![Indian Night screenshot](https://drive.google.com/uc?id=19UEGjDn83Wj6ULWKiaDpVlJ5wI9p73eH)
+![Indian Night screenshot](https://github.com/amaurycarvalho/msxbas2rom/blob/master/demo/Games%20Published/indian%20night.png)
 
 * [5Shots](https://www.clubemsx.com.br/2021/11/5shots-veja-teaser-de-um-dos-jogos-que-estarao-na-gold-disk-4/)  
 _  
