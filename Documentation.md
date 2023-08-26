@@ -318,9 +318,9 @@
 
     SET SPRITE PATTERN <n>, <q:0-3>, (<l0>,...,<l7>)
 
-  Transpose a sprite pattern
+  Flip a sprite pattern
 
-    SET SPRITE TRANSPOSE <n>, <dir: 0=horizontal, 1=vertical, 2=both>
+    SET SPRITE FLIP <n>, <dir: 0=horizontal, 1=vertical, 2=both>
 
   Copy screen to array (only for modes 1, 2 and 4)
 
