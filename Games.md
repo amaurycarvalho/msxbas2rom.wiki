@@ -10,7 +10,7 @@ _
 
 * [MSX Adventure](https://sites.google.com/view/adventureparamsx/)  
 _  
-![MSX Adventure screenshot](https://drive.google.com/uc?id=12oOBmotUScCQI015CaB1JJ6-Klqcbhxa)
+![MSX Adventure screenshot](https://github.com/amaurycarvalho/msxbas2rom/blob/master/demo/Games%20Published/msx%20adventure%20screenshot.png)
 
 * [Mine Command](https://www.msxdev.org/2023/07/08/msxdev23-11-mine-command/)  
 _  
