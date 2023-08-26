@@ -123,6 +123,7 @@
      - COLLISION(<n1>,<n2>) return n2 if sprite n1 collided with n2, else
        return -1;
      - INKEY() is an alternative to INKEY$, but returning an integer instead;
+     - IPEEK()/IPOKE is similar to PEEK()/POKE, but applied for integer data; 
      - DATA statements allocate space in resources page and will be compiled to
        a 48kb ROM;
      - PRINT USING support only numerical formatting symbols (#+-.*$,^0) and
