@@ -322,6 +322,10 @@
 
     SET SPRITE FLIP <n>, <dir: 0=horizontal, 1=vertical, 2=both>
 
+  Rotate a sprite pattern
+
+    SET SPRITE ROTATE <n>, <dir: 0=left, 1=right, 2=180 degrees>
+
   Copy screen to array (only for modes 1, 2 and 4)
 
     SCREEN COPY TO <array> [SCROLL <direction>]
