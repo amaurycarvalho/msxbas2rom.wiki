@@ -185,6 +185,10 @@
 
     CMD RUNASM <rsn>
 
+    - There is a limit of 256k for the Assembly code;
+    - All jumping instructions must be relative (JRs instead of JPs);
+    - No CALLs to addresses inside the program are allowed.
+
   Exec a text resource as a plain text basic code (must start with ':')
 
     CMD RUNBAS <rsn>
