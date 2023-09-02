@@ -246,6 +246,7 @@
     CMD RAMTORAM <RAM source address>, <RAM dest address>, <size>
 
   Write RESOURCE to RAM address
+
     CMD RSCTORAM <resource>, <dest address> [, <pletter? 0=no, 1=yes>]
 
   Inhibits the screen display
