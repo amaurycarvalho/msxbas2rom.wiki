@@ -4,6 +4,10 @@ List of games developed using the MSXBAS2ROM compiler.
 
 ## 2023
 
+* [Shyre](http://www.plattysoft.com/msx/shyre/)  
+_  
+![Shyre screenshot](https://www.msx.org/sites/default/files/imagecache/newspost/news/2023/09/shyre.jpg)
+
 * [Global Ordnance](https://www.msxdev.org/2023/08/21/msxdev23-14-global-ordnance/)  
 _  
 ![Global Ordnance screenshot](https://www.msxdev.org/wp-content/uploads/2023/08/MSXdev23_GlobalOrdnance_v1.0_000.png)
