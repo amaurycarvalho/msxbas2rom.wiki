@@ -4,6 +4,10 @@ List of games developed using the MSXBAS2ROM compiler.
 
 ## 2023
 
+* [Last Escape](https://www.msx.org/news/challenges/en/msxdev23-21-last-escape)  
+_  
+![Last Escape screenshot](https://www.msx.org/sites/default/files/news/2023/10/MSXdev23_LastEscape_v1.0_00.png)
+
 * [Shyre](http://www.plattysoft.com/msx/shyre/)  
 _  
 ![Shyre screenshot](https://www.msx.org/sites/default/files/imagecache/newspost/news/2023/09/shyre.jpg)
