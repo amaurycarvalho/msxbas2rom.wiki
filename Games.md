@@ -4,6 +4,10 @@ List of games developed using the MSXBAS2ROM compiler.
 
 ## 2023
 
+* [Double Rainbow](https://www.msxdev.org/2023/10/12/msxdev23-23-double-rainbow/)  
+_  
+![Double Rainbow screenshot](https://www.msxdev.org/wp-content/uploads/2023/10/MSXdev23_DoubleRainbow_v1.0_0001.png)
+
 * [Last Escape](https://www.msx.org/news/challenges/en/msxdev23-21-last-escape)  
 _  
 ![Last Escape screenshot](https://www.msx.org/sites/default/files/news/2023/10/MSXdev23_LastEscape_v1.0_00.png)
