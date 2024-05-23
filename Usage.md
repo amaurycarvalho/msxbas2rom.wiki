@@ -5,17 +5,18 @@
 
 ## Options
 
+* -h or -? = help
 * -q  = quiet (no verbose)
 * -d  = debug mode (show details)
-* -t  = turbo mode (or use CALL TURBO instructions)
-* -c  = compile mode
+* -c  = compile mode (default)
 * -x  = extended memory scheme mode (MegaROM, compile mode)
 * -s  = generate symbols for OpenMSX debugger (compile mode)
-* -h or -? = help
+* -p  = tokenized p-code mode (deprecated)
+* -t  = turbo mode (or use CALL TURBO instructions, deprecated)
 * --doc = display documentation
 * --ver = display version history
-* --nsr = no strip remark lines (tokenized/turbo mode)
 * --lin = register line numbers (compile mode)
+* --nsr = no strip remark lines (tokenized/turbo mode, deprecated)
 
 ## Output
 
