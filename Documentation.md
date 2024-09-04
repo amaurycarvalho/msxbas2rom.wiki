@@ -131,6 +131,7 @@
        include more # in the format string until the correct value is
        displayed. Use 0 char symbol to fill the value with left zeros;
      - USING$(format$, number) works just like PRINT USING statement;
+     - SET/GET DATE and SET/GET TIME adopts a customized syntax;
      - F1..F10 function keys return ASCII codes 246 to 255 respectively;
      - Spaces on your line code, REMs and blank lines not affect compiled code
        size, but if your include it on your program it can help the compilation
@@ -369,6 +370,13 @@
       1 = Compile Zanac Style
       2 = Konami Gradius Style 1
       3 = Konami Gradius Style 2
+
+  SET/GET DATE/TIME customized syntax
+
+     SET DATE iYear%, iMonth%, iDay%
+     SET TIME iHour%, iMinute%, iSecond%
+     GET DATE iYear%, iMonth%, iDay%, iWeek%
+     GET TIME iHour%, iMinute%, iSecond%
 
 ## EXTENDED FUNCTIONS
 
