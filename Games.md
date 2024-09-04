@@ -2,6 +2,12 @@
 
 List of games developed using the MSXBAS2ROM compiler.
 
+## 2024
+
+* [Harker's Escape](https://www.msxdev.org/2024/08/02/msxdev24-10-harkers-escape/)  
+.  
+![Harker's Escape screenshot](https://www.msxdev.org/wp-content/uploads/2024/07/MSXdev24_HarkersEscape_v1.0_0000.png)
+
 ## 2023
 
 * [Double Rainbow](https://www.msxdev.org/2023/10/12/msxdev23-23-double-rainbow/)  
