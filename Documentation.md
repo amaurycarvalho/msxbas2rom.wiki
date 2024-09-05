@@ -375,8 +375,15 @@
 
      SET DATE iYear%, iMonth%, iDay%
      SET TIME iHour%, iMinute%, iSecond%
-     GET DATE iYear%, iMonth%, iDay%, iWeek%
+     GET DATE iYear%, iMonth%, iDay% [, iWeek% [, iDateFormat%]]
      GET TIME iHour%, iMinute%, iSecond%
+
+     Code Date Format
+     0    YY/MM/DD
+     1    MM/DD/YY
+     2    DD/MM/YY
+
+     Week day: 0=Sunday
 
 ## EXTENDED FUNCTIONS
 
