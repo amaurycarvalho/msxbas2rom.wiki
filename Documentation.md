@@ -375,7 +375,7 @@
 
      SET DATE iYear%, iMonth%, iDay%
      SET TIME iHour%, iMinute%, iSecond%
-     GET DATE iYear%, iMonth%, iDay% [, iWeek% [, iDateFormat%]]
+     GET DATE iYear%, iMonth%, iDay% [, iWeekDay% [, iDateFormat%]]
      GET TIME iHour%, iMinute%, iSecond%
 
      Code Date Format
