@@ -3,6 +3,9 @@
 List of games developed using the MSXBAS2ROM compiler.
 
 ## 2024
+* [I-LOGIC](http://www.plattysoft.com/msx/i-logic/)
+
+![I-LOGIC Screenshot](https://github.com/user-attachments/assets/55c44ce5-594e-4d92-a516-c399394a18c9)
 
 * [Harker's Escape](https://www.msxdev.org/2024/08/02/msxdev24-10-harkers-escape/)  
 .  
