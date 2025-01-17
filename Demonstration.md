@@ -1,5 +1,9 @@
 # Compiler demonstration
 
+## MSX BASIC projects repository
+
+You can see [here](https://github.com/amaurycarvalho/msxbasic) more WIP MSX BASIC projects compiled with MSXBAS2ROM.
+ 
 ## Game demonstration 1 (compiled as a 48kb ROM cartridge)
 
 If you want to know how to develop a game with MSXBAS2ROM, give a try to the example below.
