@@ -253,11 +253,13 @@
   Inhibits the screen display
 
     SCREEN OFF
+        or
     CMD DISSCR
 
   Display the screen
 
     SCREEN ON
+        or
     CMD ENASCR
 
   Turn off keyboard clicks (for xbasic use)
