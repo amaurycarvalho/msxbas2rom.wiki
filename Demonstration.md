@@ -24,7 +24,7 @@ You must use the parameter "-c -x" to compile this one. So, for [this game demo]
 
 `msxbas2rom -c -x gd2.bas`
 
-> Note: to run this MegaROM compiled game on WebMSX emulator you will need to set the ROM format as KonamiSCC after load it on the cartridge slot.
+> Note: to run this MegaROM compiled game on WebMSX emulator you will need to set the ROM format as ASCII8 (or KonamiSCC) after load it on the cartridge slot.
 
 ## Tesouro Perdido (compiled as a MegaROM cartridge)
 
@@ -34,7 +34,7 @@ You must use the parameter "-c -x" to compile this one. So, for [this game demo]
 
 `msxbas2rom -c -x tesperd.bas`
 
-> Note: to run this MegaROM compiled game on WebMSX emulator you will need to set the ROM format as KonamiSCC after load it on the cartridge slot.
+> Note: to run this MegaROM compiled game on WebMSX emulator you will need to set the ROM format as ASCII8 (or KonamiSCC) after load it on the cartridge slot.
 
 ## Scroll on tiled screen modes 1, 2 and 4
 
@@ -51,4 +51,4 @@ Here you must use the parameters "-c -x" to compile these ones:
 
 - [Demo 5](https://github.com/amaurycarvalho/msxbas2rom/tree/master/demo/scroll5): horizontal scroll.
 
-> Note: to run MegaROM compiled files on WebMSX emulator you will need to set the ROM format as KonamiSCC after load it on the cartridge slot.
+> Note: to run MegaROM compiled files on WebMSX emulator you will need to set the ROM format as ASCII8 (or KonamiSCC) after load it on the cartridge slot.
