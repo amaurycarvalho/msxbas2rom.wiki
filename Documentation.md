@@ -62,7 +62,7 @@
        * 64kb Memory Mapper and/or MegaRAM for running with SofaRun;
        * MegaROM compiled mode needs a Memory Mapper and/or MegaRAM with
          at least the same size as the final ROM for running it in memory
-         with ExecROM (note: not required for running as Konami SCC
+         with ExecROM (note: not required for running as ASCII8 or Konami SCC
          Cartridge in emulators);
      - Partial file support (OPEN "GRP:", PRINT #...);
      - No dynamic arrays (REDIM);
