@@ -15,6 +15,7 @@
 * -t  = turbo mode (or use CALL TURBO instructions, deprecated)
 * --doc = display documentation
 * --ver = display version history
+* --scc = Konami with SCC MegaROM format support
 * --lin = register line numbers (compile mode)
 * --nsr = no strip remark lines (tokenized/turbo mode, deprecated)
 
