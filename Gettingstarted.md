@@ -1,47 +1,108 @@
-# Get started with MSXBAS2ROM
+# Getting Started with MSXBAS2ROM
 
-On this page you will create a simple MSX Basic program and compile it with MSXBAS2ROM. While this one it's a simple hello world program, the concepts demonstrated here will be the same for complex programs.
+> This guide will walk you through installing MSXBAS2ROM, creating a simple MSX BASIC program, compiling it into a ROM, and running it on an emulator or real MSX hardware.
 
-## Prerequisites
+---
 
-Make sure you have already [installed](Install) MSXBAS2ROM on your system before to try this guide.
+## 📥 1. Install MSXBAS2ROM
 
-## Step 1: create your program
+Before starting, make sure you have MSXBAS2ROM installed on your system.
 
-You must write your program on a text editor of your preference - for example, Notepad on Windows or Xed on Linux - and save it in a **plain text** format.
+- **Windows** and **Linux** installation steps are detailed here:  
+  [Installation Guide](Install)
 
-In this example, we will use the code below and save it as "hello.bas".
+Once installed, you can verify the tool is available by running:
 
-```
-10 CLS
-20 PRINT "HELLO WORLD"
-30 BEEP
-40 END
+```bash
+msxbas2rom --ver
 ```
 
-## Step 2: compile your program
+If the command displays a version number, you’re ready to continue.
 
-MSXBAS2ROM can create a ROM from your program in both **pcode interpreted** or **binary assembly** compiled ways.
+---
 
-The default it's to create a **pcode interpreted ROM**, so if you run the command below without parameters your program will be converted to a **pcode** format that the MSX Basic interpreter will understand:
+## 📝 2. Create Your First MSX BASIC Program
 
-`msxbas2rom hello.bas`
+Open your favorite text editor and create a file named **hello.bas** with the following content:
 
-The draw back here it's that your program will run in the same speed - and can be listed by LIST statement in the same way - as a normal program inputted manually on the MSX machine.
+```basic
+10 PRINT "HELLO WORLD!"
+20 END
+```
 
-To really make your program to run faster on the machine, **you must include the "-c" parameter on command line to compile it** in a **ROM binary assembly** format that will be recognizable directly by the Z80 processor, just like that:
+Save the file in a working folder.
 
-`msxbas2rom -c hello.bas`
+---
 
-In this mode, your program will be compiled in a ROM file (in this example: hello.rom), and as a consequence of this it will run faster and will not be listed anymore by LIST statement on the MSX machine.
+## ⚙️ 3. Compile the Program
 
-## Step 3: run it on an emulator or real machine
+MSXBAS2ROM supports **4 compilation modes**:
 
-Once the ROM file was created, you can load it as a normal cartridge on an emulator (i.e: WebMSX or OpenMSX) or in a real machine using **SofaRUN** or **ODO**.
+1. **32/48k binary compiled mode** *(default)* — generates a Z80 binary compiled code ROM for better performance;
+2. **ASCII8 MegaROM binary compiled mode** — generates a Z80 binary compiled code MegaROM in ASCII8 format (+128k);
+3. **Konami SCC MegaROM binary compiled mode** — generates a Z80 binary compiled code MegaROM in Konami SCC format (+128k);
+4. **P-code mode** — program remains editable and listable in MSX BASIC, but is slightly slower.
 
-## Where to go next
+### 32/48k binary compiled mode (default)
+```bash
+msxbas2rom hello.bas
+```
 
-See the [demonstration](Demonstration) section to get more complex examples of MSX Basic programs compiled with MSXBAS2ROM.
+### ASCII8 MegaROM binary compiled mode
+```bash
+msxbas2rom -x hello.bas
+msxbas2rom -x --scc hello.bas
+```
 
+### Konami SCC MegaROM binary compiled mode
+```bash
+msxbas2rom -x --scc hello.bas
+```
 
+### P-code mode
+```bash
+msxbas2rom -p hello.bas
+```
 
+After running the command, you will get a file named **hello.rom** in the same folder.
+
+---
+
+## ▶️ 4. Run Your ROM
+
+### Using an Emulator
+
+You can quickly run your ROM in popular emulators:
+
+- **WebMSX** — drag and drop `hello.rom` into [https://webmsx.org](https://webmsx.org);
+- **OpenMSX**:
+```bash
+openmsx hello.rom
+```
+
+### On Real Hardware
+
+Copy the ROM file to an SD card or storage device supported by your MSX setup and use a loaders such as **[SofaRUN](https://www.louthrax.net/mgr/sofarun.html)** or **[ODO](http://msxbanzai.tni.nl/dev/ODOV04.LZH)**.
+
+---
+
+## 🧠 5. Tips & Notes
+
+- **File names**: Keep your file names MSX-compatible (8.3 format) to ensure proper loading on all systems;
+- **Testing**: Run your ROM on both emulator and real hardware for compatibility;
+- **Compilation mode choice**:
+  - Use **32/48k compiled mode** for small or medium projects;
+  - Use **ASCII8 MegaROM mode** for larger projects;
+  - Use **Konami SCC MegaROM mode** for projects that need native SCC support.
+
+---
+
+## 📚 Next Steps
+
+- Learn more commands and options in the [Usage Guide](Usage)
+- Explore the [Demonstrations](Demonstration) page for code examples
+- Check out [Games published](Games) to see what’s possible
+
+---
+
+**MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
