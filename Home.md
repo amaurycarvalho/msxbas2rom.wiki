@@ -32,7 +32,7 @@
 
 ---
 
-## 🎮 Demonstrations
+## 🎮 How it works
 
 - 📹 [How MSXBAS2ROM compiles an MSX BASIC program](https://www.youtube.com/watch?v=MZtFPC9xleI) — *Overview of the compilation process* (Brazilian Portuguese);
 - 📹 [Creating a game from scratch with MSXBAS2ROM – Part 1](https://www.youtube.com/watch?v=pig0B2hFZhk) — *Step-by-step game development* (Brazilian Portuguese).
