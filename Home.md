@@ -75,7 +75,7 @@ If you enjoy MSXBAS2ROM, consider helping sustain its development:
 - [PATREON](https://www.patreon.com/msxbas2rom);
 - [PAYPAL](https://www.paypal.com/donate?business=X793ZKW56SRBY&item_name=MSXBAS2ROM+compiler+project&currency_code=BRL);
 - [CATARSE.ME](https://www.catarse.me/msxbas2rom_msx_basic_compiler_21ec);
-- Via Brazilian PIX: contact me by email for more information.
+- Brazilian PIX: contact me by email for more information.
 
 ---
 
