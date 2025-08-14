@@ -8,8 +8,7 @@
 
 Before starting, make sure you have MSXBAS2ROM installed on your system.
 
-- **Windows** and **Linux** installation steps are detailed here:  
-  [Installation Guide](Install)
+- **Windows** and **Linux** installation steps are detailed here: [Installation Guide](Install)
 
 Once installed, you can verify the tool is available by running:
 
