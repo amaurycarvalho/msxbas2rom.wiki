@@ -72,8 +72,8 @@ After running the command, you will get a file named **hello.rom** in the same f
 
 You can quickly run your ROM in popular emulators:
 
-- **WebMSX** — drag and drop `hello.rom` into [https://webmsx.org](https://webmsx.org);
-- **OpenMSX**:
+- **[WebMSX](https://webmsx.org)** — just drag and drop the ROM file into emulator screen;
+- **[OpenMSX](https://openmsx.org/)**:
 ```bash
 openmsx hello.rom
 ```
@@ -89,17 +89,17 @@ Copy the ROM file to an SD card or storage device supported by your MSX setup an
 - **File names**: Keep your file names MSX-compatible (8.3 format) to ensure proper loading on all systems;
 - **Testing**: Run your ROM on both emulator and real hardware for compatibility;
 - **Compilation mode choice**:
-  - Use **32/48k compiled mode** for small or medium projects;
-  - Use **ASCII8 MegaROM mode** for larger projects;
-  - Use **Konami SCC MegaROM mode** for projects that need native SCC support.
+  - Use **Plain ROM compiled mode** for small or medium projects;
+  - Use **ASCII8 MegaROM compiled mode** for larger projects;
+  - Use **Konami SCC MegaROM compiled mode** for projects that need native SCC support.
 
 ---
 
 ## 📚 Next Steps
 
-- Learn more commands and options in the [Usage Guide](Usage)
-- Explore the [Demonstrations](Demonstration) page for code examples
-- Check out [Games published](Games) to see what’s possible
+- Learn more commands and options in the [Usage Guide](Usage);
+- Explore the [Demonstrations](Demonstration) page for code examples;
+- Check out [Games published](Games) to see what’s possible.
 
 ---
 
