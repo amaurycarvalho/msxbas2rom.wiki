@@ -20,7 +20,7 @@ This ensures MSXBAS2ROM will receive updates automatically.
 
 ---
 
-### 1. Linux via .DEB or .RPM packages
+### 2. Linux via .DEB or .RPM packages
 
 For most Linux distributions you can install it using Debian or RPM packages downloaded from [Releases Page](https://github.com/amaurycarvalho/msxbas2rom/releases).
 
