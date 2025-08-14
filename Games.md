@@ -45,7 +45,7 @@ List of games developed using the MSXBAS2ROM compiler.
 .  
 ![Cadari's Fair screenshot](https://img.itch.zone/aW1hZ2UvMjEwNDI4NS8xMjM4NjA0OS5wbmc=/347x500/aFXH1R.png)
 
-* [The 4 Masters of Melody Ex](https://www.clubemsx.com.br/2023/07/my-sacred-place-e-the-4-masters-of-melody-ex-em-pre-venda/)  
+* [The 4 Masters of Melody Ex](https://www.clubemsx.com.br/product/the-4-masters-of-melody-ex/)  
 .  
 ![The 4 Masters of Melody Ex screenshot](https://www.clubemsx.com.br/wp-content/uploads/2023/07/the-4-masters-of-melody-ex-01.png)
 
