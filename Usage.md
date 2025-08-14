@@ -111,3 +111,7 @@ msxbas2rom -s program.bas
 msxbas2rom -x -s program.bas
 msxbas2rom -x -s --scc program.bas
 ```
+
+---
+
+**MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
