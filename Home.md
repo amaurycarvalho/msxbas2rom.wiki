@@ -71,10 +71,11 @@ Visit the [**Games page**](Games) to explore:
 
 If you enjoy MSXBAS2ROM, consider helping sustain its development:
 
-- [Patreon](https://patreon.com/amaurycarvalho);
-- [PayPal](https://paypal.me/amaurycarvalho);
-- [Catarse.me](https://www.catarse.me/msxbas2rom);
-- Brazilian PIX: contact me by email.
+- [ITCH.IO](https://amaurycarvalho.itch.io/) (games developed with MSXBAS2ROM!!!);
+- [PATREON](https://www.patreon.com/msxbas2rom);
+- [PAYPAL](https://www.paypal.com/donate?business=X793ZKW56SRBY&item_name=MSXBAS2ROM+compiler+project&currency_code=BRL);
+- [CATARSE.ME](https://www.catarse.me/msxbas2rom_msx_basic_compiler_21ec);
+- Via Brazilian PIX: contact me by email for more information.
 
 ---
 
