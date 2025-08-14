@@ -40,7 +40,7 @@ MSXBAS2ROM supports **4 compilation modes**:
 1. **Plain ROM compiled mode** *(default)* — generates a binary compiled Z80 code plain ROM for better performance (32k or 48k);
 2. **ASCII8 MegaROM compiled mode** — generates a binary compiled Z80 code MegaROM in ASCII8 format (+128k);
 3. **Konami SCC MegaROM compiled mode** — generates a binary compiled Z80 code MegaROM in Konami SCC format (+128k);
-4. **P-code mode** — generates a p-coded MSX-BASIC ROM, program remains editable and listable in MSX BASIC but is slightly slower (32k or 48k).
+4. **P-code mode** — generates a p-coded MSX-BASIC ROM: program remains editable and listable in MSX BASIC interpreter but it will run slower (32k or 48k).
 
 ### Plain ROM compiled mode (default)
 ```bash
@@ -50,7 +50,6 @@ msxbas2rom hello.bas
 ### ASCII8 MegaROM compiled mode
 ```bash
 msxbas2rom -x hello.bas
-msxbas2rom -x --scc hello.bas
 ```
 
 ### Konami SCC MegaROM compiled mode
