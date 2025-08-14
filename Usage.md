@@ -98,7 +98,7 @@ msxbas2rom -c program.bas
 msxbas2rom -x program.bas
 ```
 
-### 6. Compile to Koname SCC MegaROM
+### 6. Compile to Konami SCC MegaROM
 
 ```bash
 msxbas2rom -x --scc program.bas
