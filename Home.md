@@ -24,7 +24,7 @@
 | [Installation](Install) | OS-specific setup for Windows, Linux, and macOS |
 | [Getting Started](Gettingstarted) | Install, write your first program, compile, and run |
 | [Usage](Usage)         | Command line options, compilation modes |
-| [Full Documentation](Documentation) | Detailed reference guide for MSXBAS2ROM |
+| [Reference Guide](Documentation) | Detailed reference guide for MSXBAS2ROM |
 | [Demonstrations](Demonstration) | Ready-to-run code samples and complete games  |
 | [Games published](Games) | Games made with MSXBAS2ROM |
 | [Contributing](Contributing)         | How to help the project grow |
