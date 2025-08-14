@@ -88,7 +88,9 @@ msxbas2rom --doc
 
 ```bash
 msxbas2rom program.bas
+```
 or
+```bash
 msxbas2rom -c program.bas
 ```
 
