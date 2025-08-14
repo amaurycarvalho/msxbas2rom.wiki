@@ -1,24 +1,113 @@
-# Usage
-## Syntax
+# Usage Guide — MSXBAS2ROM
 
-`msxbas2rom [options] <filename.bas>`
+> Learn how to compile MSX BASIC programs into ROM files.
 
-## Options
+---
 
-* -h or -? = help
-* -q  = quiet (no verbose)
-* -d  = debug mode (show details)
-* -c  = compile mode (default)
-* -x  = extended memory scheme mode (MegaROM, compile mode)
-* -s  = generate symbols for OpenMSX debugger (compile mode)
-* -p  = tokenized p-code mode (deprecated)
-* -t  = turbo mode (or use CALL TURBO instructions, deprecated)
-* --doc = display documentation
-* --ver = display version history
-* --scc = Konami with SCC MegaROM format support
-* --lin = register line numbers (compile mode)
-* --nsr = no strip remark lines (tokenized/turbo mode, deprecated)
+## 🖥 Basic Syntax
 
-## Output
+The simplest way to use **MSXBAS2ROM** is via the command line:
+
+```bash
+msxbas2rom program.bas
+```
+
+This will convert `program.bas` into `program.rom` using default settings.
+
+When compiling, ensure that:
+
+- **Source file** is in plain text MSX BASIC format (`.BAS`);
+- **Assets** (images, sprites, sounds) are in accessible paths if referenced;
+- **Output path** is writable.
+
+---
+
+## ⚙️ Syntax and Options
+
+```bash
+msxbas2rom [options] <filename.bas>`
+```
+
+- **Information options**:
+
+| Option          | Description                                                                 |
+|-----------------|----------------------------------------------------------------------------|
+| -h or -? | help |
+| -q | quiet (no verbose) |
+| -d | debug mode (show details) |
+| --doc | display documentation |
+| --ver | display version history |
+
+- **Compile options**:
+
+| Option          | Description                                                                 |
+|-----------------|----------------------------------------------------------------------------|
+| -c | plain ROM compile mode (DEFAULT) |
+| -x | ASCII8 MegaROM compile mode |
+| -x --scc | Konami SCC MegaROM compile mode |
+| -s | generate symbols for OpenMSX debugger when in compile mode |
+| --lin | write the MSX BASIC line numbers in the binary code |
+
+- **P-code options (DEPRECATED)**:
+
+| Option          | Description                                                                 |
+|-----------------|----------------------------------------------------------------------------|
+| -p | tokenized p-code mode |
+| -t | turbo mode (or use CALL TURBO instructions) |
+| --nsr | no strip remark lines (tokenized/turbo mode) |
+
+Output:
 
 `<filename.rom>`
+
+You can combine multiple options in a single command.
+
+---
+
+## 🚀 Examples
+
+### 1. Show help
+
+```bash
+msxbas2rom -h
+```
+
+### 2. Show version
+
+```bash
+msxbas2rom --ver
+```
+
+### 3. Show documentation
+
+```bash
+msxbas2rom --doc
+```
+
+### 4. Compile with Default Settings
+
+```bash
+msxbas2rom program.bas
+or
+msxbas2rom -c program.bas
+```
+
+### 5. Compile to ASCII8 MegaROM
+
+```bash
+msxbas2rom -x program.bas
+```
+
+### 6. Compile to Koname SCC MegaROM
+
+```bash
+msxbas2rom -x --scc program.bas
+```
+
+### 7. Compile and generate symbols for OpenMSX debugger
+
+```bash
+msxbas2rom -s program.bas
+msxbas2rom -x -s program.bas
+msxbas2rom -x -s --scc program.bas
+```
