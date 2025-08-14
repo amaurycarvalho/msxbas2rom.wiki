@@ -114,6 +114,8 @@ msxbas2rom -x -s program.bas
 msxbas2rom -x -s --scc program.bas
 ```
 
+---
+
 ## 📚 Next Steps
 
 - Read the [Reference Guide](Documentation) for more detailed information; 
