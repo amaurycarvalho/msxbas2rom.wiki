@@ -114,4 +114,4 @@ msxbas2rom -x -s --scc program.bas
 
 ---
 
-**MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
+**MSXBAS2ROM** — From BASIC to ROM in a single command.
