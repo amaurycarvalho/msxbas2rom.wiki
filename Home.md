@@ -7,7 +7,7 @@
 
 ## 🚀 Project Highlights
 
-- **Latest release:** [v0.3.2.9](https://github.com/amaurycarvalho/msxbas2rom/releases);
+- **Latest release:** [Releases Page](https://github.com/amaurycarvalho/msxbas2rom/releases);
 - **Platforms:** Windows (32/64-bit), Linux, macOS;
 - **Compilation modes:**
   - **Binary compiled** — the program will run faster but there's some compatibility limitations;
