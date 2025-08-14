@@ -23,7 +23,7 @@ If the command displays a version number, you’re ready to continue.
 
 ## 📝 2. Create Your First MSX BASIC Program
 
-Open your favorite text editor and create a file named **hello.bas** with the following content:
+Open your favorite text editor and create a plain text file named **hello.bas** with the following content:
 
 ```basic
 10 PRINT "HELLO WORLD!"
