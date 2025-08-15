@@ -1,4 +1,4 @@
-# Games Developed with MSXBAS2ROM
+# 🕹️ Games Developed with MSXBAS2ROM
 
 Explore a curated list of games and demos crafted using the MSXBAS2ROM compiler. 
 
@@ -6,7 +6,7 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
-## 2024 Releases
+## 🎮 2024 Releases
 
 - **[I-LOGIC](http://www.plattysoft.com/msx/i-logic/)**  
   A strategic puzzle game that challenges your logic skills.  
@@ -18,7 +18,7 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
-## 2023 Releases
+## 🎮 2023 Releases
 
 - **[Double Rainbow](https://www.msxdev.org/2023/10/12/msxdev23-23-double-rainbow/)**  
   A vibrant platformer with dynamic levels and engaging gameplay.  
@@ -58,7 +58,7 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
-## 2022 Releases
+## 🎮 2022 Releases
 
 - **[K-Jo Chases the Cheese](https://www.redbuttongames.com.br/index.php/games/kjo-msx)**  
   Built with MSXBAS2ROM, this game blends classic 8-bit visuals, smooth controls, and efficient code for a pure MSX nostalgia trip.  
@@ -86,7 +86,7 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
-## 2021 Releases
+## 🎮 2021 Releases
 
 - **[Open Wide!](https://www.msxdev.org/2021/09/02/msxdev21-31-open-wide/)**  
   An engaging MSX classic-style experience powered by MSXBAS2ROM, delivering swift gameplay, optimized performance, and authentic retro charm.  
@@ -126,7 +126,7 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
-## 2020 Releases
+## 🎮 2020 Releases
 
 - **[Entombed](https://amaurycarvalho.itch.io/entombed)**  
   A high-speed retro challenge that pushes MSX action to its limits.  
@@ -146,7 +146,7 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
-## How to Add Your Game
+## 📌 How to Add Your Game
 
 If you've developed a game or demo using MSXBAS2ROM, we'd love to showcase it here! Please provide:
 
@@ -160,7 +160,7 @@ Submit your details via a GitHub issue or pull request, and we'll add your proje
 
 ---
 
-## Inspiration from the Community
+## 🚀 Inspiration from the Community
 
 - **[MSX BASIC Games Compiled with MSXBAS2ROM](https://github.com/amaurycarvalho/msxbasic)**;
   A collection of demonstration games compiled using MSXBAS2ROM, showcasing various features and capabilities.
