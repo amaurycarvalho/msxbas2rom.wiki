@@ -1,6 +1,6 @@
 # Contributing to MSXBAS2ROM
 
-We welcome contributions from **everyone** — whether you’re a developer, a documentation enthusiast, or simply a passionate MSX user who wants to help the project grow.
+> We welcome contributions from **everyone** — whether you’re a developer, a documentation enthusiast, or simply a passionate MSX user who wants to help the project grow.
 
 This guide explains how you can contribute and what rules apply for code submissions.
 
