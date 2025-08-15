@@ -128,21 +128,21 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ## 2020 Releases
 
-- **[]()**  
-  Text  
-  [<img src="" width="400px">]()
+- **[Entombed](https://amaurycarvalho.itch.io/entombed)**  
+  A high-speed retro challenge that pushes MSX action to its limits.  
+  [<img src="https://img.itch.zone/aW1hZ2UvMTA0NTY5NC81OTc2MjE1LnBuZw==/347x500/DQ5atG.png" width="400px">](https://amaurycarvalho.itch.io/entombed)
 
-- **[]()**  
-  Text  
-  [<img src="" width="400px">]()
+- **[CatsPots](https://amaurycarvalho.itch.io/catspots)**  
+  Fast-paced fun that loads quickly and plays even faster.  
+  [<img src="https://img.itch.zone/aW1hZ2UvMTA0NTYwOS81OTc1ODY3LnBuZw==/347x500/BfXEjj.png" width="400px">](https://amaurycarvalho.itch.io/catspots)
 
-- **[]()**  
-  Text  
-  [<img src="" width="400px">]()
+- **[Corona's Spree](https://amaurycarvalho.itch.io/coronas-spree)**  
+  Classic MSX gameplay reborn with optimized code and modern tools.  
+  [<img src="https://img.itch.zone/aW1hZ2UvMTA0NjA5NC81OTc4OTEwLnBuZw==/347x500/uwFdq2.png" width="400px">](https://amaurycarvalho.itch.io/coronas-spree)
 
-- **[]()**  
-  Text  
-  [<img src="" width="400px">]()
+- **[War from Beyond](https://www.clubemsx.com.br/2020/12/war-from-beyond-video-promocional-no-canal-da-clube-msx/)**  
+  An 8-bit gem where simplicity meets speed for pure gameplay joy.  
+  [<img src="https://www.clubemsx.com.br/wp-content/uploads/2020/12/dest-wfb-promo-video.jpg" width="400px">](https://www.clubemsx.com.br/2020/12/war-from-beyond-video-promocional-no-canal-da-clube-msx/)
 
 ---
 
