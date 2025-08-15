@@ -77,7 +77,7 @@ Each entry showcases the creative potential unlocked by this tool.
   [<img src="https://www.msxdev.org/wp-content/uploads/2022/04/MSXdev22_Cryptogram-AnagramsCrosswords_v1.1_000.png" width="400px">](https://www.msxdev.org/2022/03/24/msxdev22-06-cryptogram-anagrams-crosswords/)
 
 - **[Fish Life](https://www.clubemsx.com.br/produto/gold-disk-5/)**  
-  Fast-paced fun that loads quickly and plays even faster.
+  Fast-paced fun that loads quickly and plays even faster.   
   [<img src="https://github.com/amaurycarvalho/msxbas2rom/blob/master/demo/Games%20Published/fishlife.png" width="400px">](https://www.clubemsx.com.br/produto/gold-disk-5/)
 
 - **[Cave of the Monsters](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)**  
