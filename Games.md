@@ -168,4 +168,4 @@ Submit your details via a GitHub issue or pull request, and we'll add your proje
 
 ---
 
-> From code to console — celebrate the creativity powered by MSXBAS2ROM.
+> *From code to console — celebrate the creativity powered by MSXBAS2ROM.*
