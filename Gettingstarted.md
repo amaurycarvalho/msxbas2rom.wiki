@@ -104,4 +104,4 @@ Copy the ROM file to an SD card or storage device supported by your MSX setup an
 
 ---
 
-**MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
+> **MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
