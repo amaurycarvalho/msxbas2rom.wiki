@@ -25,7 +25,7 @@
 | [Getting Started](Gettingstarted) | Install, write your first program, compile, and run |
 | [Usage](Usage)         | Command line options, compilation modes |
 | [Reference Guide](Documentation) | Detailed reference guide for MSXBAS2ROM |
-| [Demonstrations](Demonstration) | Ready-to-run code samples and complete games  |
+| [Examples](Demonstration) | Ready-to-run code samples and complete games  |
 | [Games published](Games) | Games made with MSXBAS2ROM |
 | [Contributing](Contributing)         | How to help the project grow |
 | [Branding & Credits](Branding) | Ways to acknowledge MSXBAS2ROM in your project |
