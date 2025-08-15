@@ -20,7 +20,7 @@ You don’t need to be a developer to help improve **MSXBAS2ROM**! Here are some
 
 ### 👨‍🔧 For Developers
 
-If you want to contribute code, please follow the **Inner Source** principles:
+If you want to contribute code, please follow the **[Inner Source](Contributing#inner-source-principles-in-action)** principles:
 
 - All changes must be submitted via **Pull Request (PR)**;
 - PRs should be linked to an existing [issue](https://github.com/amaurycarvalho/msxbas2rom/issues) (or include a clear explanation of the change);
