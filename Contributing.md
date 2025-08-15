@@ -55,15 +55,17 @@ Depending on your platform:
 - **Linux/macOS**: Ensure `g++` and `make` are installed;
 - Install the C++ extension in VSCode.
 
+We use clang-format and clang-tidy in this project to enforce style and do security checks.
+
 ### 5️⃣ Compile the Project
-In the terminal inside VSCode:
+In the terminal inside VSCode (or press CTRL+SHIFT+B):
 ```bash
 make all
 ```
 The compiled executable will be placed in the `bin/Release` folder.
 
 ### 6️⃣ Test Your Changes
-Run:
+Run in the terminal (or CTRL+SHIFT+P, "Tasks: Run Task" and "test msxbas2rom"):
 ```bash
 ./bin/Release/msxbas2rom --ver
 ```
@@ -83,7 +85,27 @@ git add .
 git commit -am "Description of my changes"
 git push origin your-branch-name
 ```
+
+Follow [Conventional](https://www.conventionalcommits.org/) Commits:
+- feat: for new features;
+- fix: for bug fixes;
+- docs: for documentation changes;
+- test: for adding/modifying tests;
+- refactor: for code improvements without feature changes.
+
+Example:
+
+`feat: add option to compile without BASIC interpreter`
+
 Then go to your GitHub repository page and open a **Pull Request** to the `master` branch of the original project.
+
+---
+
+## [Inner Source](https://en.wikipedia.org/wiki/Inner_source) Principles in Action
+- Transparency: All discussions, reviews, and design decisions happen in the open via GitHub PRs and Issues;
+- Autonomy: You can contribute directly without waiting for “permission,” as long as you follow the rules;
+- Quality Gates: Automated builds and tests ensure changes are safe;
+- Documentation First: Every new feature or change must be documented before merge.
 
 ---
 
@@ -94,4 +116,4 @@ If you run into any issues while contributing, feel free to:
 
 ---
 
-Thank you for helping make **MSXBAS2ROM** better for the MSX community! 🚀
+Let’s make **MSXBAS2ROM** better, together! 🚀
