@@ -11,7 +11,7 @@ If you’ve created a game or demo using the MSXBAS2ROM compiler, it’s a nice 
 - Compiled at lightning speed with MSXBAS2ROM;
 - From BASIC to ROM—effortless with MSXBAS2ROM;
 - Optimized code, maximum performance—powered by MSXBAS2ROM;
-- MSX game, faster and cleaner, thanks to MSXBAS2ROM
+- MSX game, faster and cleaner, thanks to MSXBAS2ROM.
 
 ---
 
