@@ -119,9 +119,9 @@ msxbas2rom -x -s --scc program.bas
 ## 📚 Next Steps
 
 - Read the [Reference Guide](Documentation) for more detailed information; 
-- Explore the [Examples](Demonstration) page for code examples;
+- Explore the [Examples](Examples) page for code examples;
 - Check out [Games published](Games) to see what’s possible.
 
 ---
 
-> **MSXBAS2ROM** — From BASIC to ROM in a single command.
+> *MSXBAS2ROM — From BASIC to ROM in a single command.*
