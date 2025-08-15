@@ -1,8 +1,6 @@
 # 🕹️ Games Developed with MSXBAS2ROM
 
-Explore a curated list of games and demos crafted using the MSXBAS2ROM compiler. 
-
-Each entry showcases the creative potential unlocked by this tool.
+> Explore a curated list of games and demos crafted using the MSXBAS2ROM compiler. Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
