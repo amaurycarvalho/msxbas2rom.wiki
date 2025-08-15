@@ -57,7 +57,7 @@ msxbas2rom -x hello.bas
 msxbas2rom -x --scc hello.bas
 ```
 
-### P-code mode
+### P-code mode (deprecated)
 ```bash
 msxbas2rom -p hello.bas
 ```
