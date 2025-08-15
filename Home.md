@@ -25,7 +25,7 @@
 | [Getting Started](Gettingstarted) | Install, write your first program, compile, and run |
 | [Usage](Usage)         | Command line options, compilation modes |
 | [Reference Guide](Documentation) | Detailed reference guide for MSXBAS2ROM |
-| [Examples](Demonstration) | Ready-to-run code samples and complete games  |
+| [Examples](Examples) | Ready-to-run code samples and complete games  |
 | [Games published](Games) | Games made with MSXBAS2ROM |
 | [Contributing](Contributing)         | How to help the project grow |
 | [Branding & Credits](Branding) | Ways to acknowledge MSXBAS2ROM in your project |
@@ -85,4 +85,4 @@ Released under the [GPL License](https://github.com/amaurycarvalho/msxbas2rom/bl
 
 ---
 
-> **MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
+> *MSXBAS2ROM — Bringing MSX BASIC into the ROM era.*
