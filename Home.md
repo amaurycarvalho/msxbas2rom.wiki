@@ -28,7 +28,7 @@
 | [Demonstrations](Demonstration) | Ready-to-run code samples and complete games  |
 | [Games published](Games) | Games made with MSXBAS2ROM |
 | [Contributing](Contributing)         | How to help the project grow |
-| [Branding & Credits](Branding) | Badges & images |
+| [Branding & Credits](Branding) | Ways to acknowledge MSXBAS2ROM in your project |
 
 ---
 
