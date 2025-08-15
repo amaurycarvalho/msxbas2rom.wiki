@@ -1,6 +1,8 @@
 # Branding & Credits
 
-If you’ve created a game or demo using the MSXBAS2ROM compiler, it’s a nice touch to credit the tool in your project documentation or on your game/demo splash screen. Recognizing the compiler not only supports the project but also shows off the technology behind your creation.
+> If you’ve created a game or demo using the MSXBAS2ROM compiler, it’s a nice touch to credit the tool in your project documentation or on your game/demo splash screen. 
+
+Recognizing the compiler not only supports the project but also shows off the technology behind your creation.
 
 ---
 
