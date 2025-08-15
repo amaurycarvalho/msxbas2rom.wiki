@@ -85,4 +85,4 @@ Released under the [GPL License](https://github.com/amaurycarvalho/msxbas2rom/bl
 
 ---
 
-**MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
+> **MSXBAS2ROM** — Bringing MSX BASIC into the ROM era.
