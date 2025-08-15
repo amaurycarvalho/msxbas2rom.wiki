@@ -141,4 +141,4 @@ If you run into any issues while contributing, feel free to:
 
 ---
 
-> Let’s make **MSXBAS2ROM** better, together! 🚀
+> *Let’s make **MSXBAS2ROM** better, together! 🚀*
