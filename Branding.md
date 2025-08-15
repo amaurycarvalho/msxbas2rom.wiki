@@ -41,4 +41,4 @@ If you create banners, icons, or any artwork for the project:
 
 ---
 
-Consistency is key — every pixel, color, and font brings MSXBAS2ROM to life.
+> Collaborate on visuals and credit MSXBAS2ROM — together we make every project shine.
