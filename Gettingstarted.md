@@ -99,7 +99,7 @@ Copy the ROM file to an SD card or storage device supported by your MSX setup an
 
 - Learn more commands and options in the [Usage Guide](Usage);
 - Read the [Reference Guide](Documentation) for more detailed information; 
-- Explore the [Demonstrations](Demonstration) page for code examples;
+- Explore the [Examples](Demonstration) page for code examples;
 - Check out [Games published](Games) to see what’s possible.
 
 ---
