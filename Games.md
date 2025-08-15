@@ -146,7 +146,7 @@ Each entry showcases the creative potential unlocked by this tool.
 
 ---
 
-## 📌 How to Add Your Game
+## 📝 How to Add Your Game
 
 If you've developed a game or demo using MSXBAS2ROM, we'd love to showcase it here! Please provide:
 
