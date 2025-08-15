@@ -57,6 +57,8 @@ Depending on your platform:
 
 We use clang-format and clang-tidy in this project to enforce style and do security checks.
 
+Also, we use [Doxygen notation](https://en.wikipedia.org/wiki/Doxygen) for inline documentation.
+
 ### 5️⃣ Compile the Project
 In the terminal inside VSCode (or press CTRL+SHIFT+B):
 ```bash
@@ -65,11 +67,10 @@ make all
 The compiled executable will be placed in the `bin/Release` folder.
 
 ### 6️⃣ Test Your Changes
-Run in the terminal (or CTRL+SHIFT+P, "Tasks: Run Task" and "test msxbas2rom"):
+Run in the terminal (or CTRL+SHIFT+P, "Tasks: Run Task" and "test msxbas2rom") to confirm your build is working:
 ```bash
 ./bin/Release/msxbas2rom --ver
 ```
-to confirm your build is working.
 
 Also, run unit testing:
 ```bash
