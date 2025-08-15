@@ -27,13 +27,13 @@ If you want to contribute code, please follow the **[Inner Source](Contributing#
 - Code should follow the project’s style guidelines and be tested before submission;
 - PRs will be reviewed before merging into the `master` branch.
 
-#### Project style guidelines
+#### 1️⃣ Project style guidelines
 
 We use .clang-format and .clang-tidy in this project to enforce style and do code quality checks.
 
 Also, we use [Doxygen notation](https://en.wikipedia.org/wiki/Doxygen) for inline documentation.
 
-#### [Inner Source](https://en.wikipedia.org/wiki/Inner_source) Principles in Action
+#### 2️⃣ [Inner Source](https://en.wikipedia.org/wiki/Inner_source) Principles in Action
 
 - Transparency: All discussions, reviews, and design decisions happen in the open via GitHub PRs and Issues;
 - Autonomy: You can contribute directly without waiting for “permission,” as long as you follow the rules;
