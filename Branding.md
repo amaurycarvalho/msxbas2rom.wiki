@@ -4,7 +4,7 @@ If you’ve created a game or demo using the MSXBAS2ROM compiler, it’s a nice 
 
 ---
 
-Catchphrase ideas for your splash screen or credits:
+## Catchphrase ideas for your splash screen or credits:
 
 - Build with MSXBAS2ROM;
 - Powered by MSXBAS2ROM;
