@@ -83,11 +83,11 @@ Create new test scenarios if need.
 ### 7️⃣ Submit Your Pull Request
 ```bash
 git add .
-git commit -am "Description of my changes"
+git commit -am "change: Description of my changes"
 git push origin your-branch-name
 ```
 
-Follow [Conventional](https://www.conventionalcommits.org/) Commits:
+Follow [Conventional](https://www.conventionalcommits.org/) commits:
 - feat: for new features;
 - fix: for bug fixes;
 - docs: for documentation changes;
