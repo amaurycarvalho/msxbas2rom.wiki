@@ -43,4 +43,4 @@ If you create banners, icons, or any artwork for the project:
 
 ---
 
-> Collaborate on visuals and credit MSXBAS2ROM — together we make every project shine.
+> *Collaborate on visuals and credit MSXBAS2ROM — together we make every project shine.*
