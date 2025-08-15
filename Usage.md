@@ -119,7 +119,7 @@ msxbas2rom -x -s --scc program.bas
 ## 📚 Next Steps
 
 - Read the [Reference Guide](Documentation) for more detailed information; 
-- Explore the [Demonstrations](Demonstration) page for code examples;
+- Explore the [Examples](Demonstration) page for code examples;
 - Check out [Games published](Games) to see what’s possible.
 
 ---
