@@ -109,4 +109,4 @@ Proceed to the [Getting Started](Gettingstarted) guide to write, compile, and ru
 
 ---
 
-**MSXBAS2ROM** — Bridging MSX BASIC and ROM development with ease.
+> **MSXBAS2ROM** — Bridging MSX BASIC and ROM development with ease.
