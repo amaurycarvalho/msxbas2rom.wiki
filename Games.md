@@ -56,8 +56,89 @@ Each entry showcases the creative potential unlocked by this tool.
   A fast-paced retro adventure built with the MSXBAS2ROM compiler.  
   [<img src="https://www.clubemsx.com.br/wp-content/uploads/2023/07/the-4-masters-of-melody-ex-01.png" width="400px">](https://www.clubemsx.com.br/product/the-4-masters-of-melody-ex/)
 
+---
+
+## 2022 Releases
+
+- **[K-Jo Chases the Cheese](https://www.redbuttongames.com.br/index.php/games/kjo-msx)**  
+  Text  
+  [<img src="https://www.redbuttongames.com.br/images/kjo-msx/k-jo_000.png" width="400px">](https://www.redbuttongames.com.br/index.php/games/kjo-msx)
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
 
 ---
+
+## 2021 Releases
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+---
+
+## 2020 Releases
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
+
+- **[]()**  
+  Text  
+  [<img src="" width="400px">]()
 
 - **[]()**  
   Text  
