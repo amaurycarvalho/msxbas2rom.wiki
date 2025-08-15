@@ -64,65 +64,65 @@ Each entry showcases the creative potential unlocked by this tool.
   Text  
   [<img src="https://www.redbuttongames.com.br/images/kjo-msx/k-jo_000.png" width="400px">](https://www.redbuttongames.com.br/index.php/games/kjo-msx)
 
-- **[]()**  
+- **[Balloon Buster](https://www.msxdev.org/2022/10/03/msxdev22-27-balloon-buster/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.msxdev.org/wp-content/uploads/2022/09/MSXdev22_BalloonBuster_v1.0_0000-1024x768.png" width="400px">](https://www.msxdev.org/2022/10/03/msxdev22-27-balloon-buster/)
 
-- **[]()**  
+- **[My Sacred Place](https://www.msxdev.org/2022/10/02/msxdev22-25-my-sacred-place/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.msxdev.org/wp-content/uploads/2022/09/MSXdev22_SacredPlace_v1.0_000.png" width="400px">](https://www.msxdev.org/2022/10/02/msxdev22-25-my-sacred-place/)
 
-- **[]()**  
-  Text  
-  [<img src="" width="400px">]()
+- **[Cryptogram – Anagrams Crosswords](https://www.msxdev.org/2022/03/24/msxdev22-06-cryptogram-anagrams-crosswords/)**  
+  A nostalgic puzzle game compiled for lightning-fast execution.  
+  [<img src="https://www.msxdev.org/wp-content/uploads/2022/04/MSXdev22_Cryptogram-AnagramsCrosswords_v1.1_000.png" width="400px">](https://www.msxdev.org/2022/03/24/msxdev22-06-cryptogram-anagrams-crosswords/)
 
-- **[]()**  
+- **[Fish Life](https://www.clubemsx.com.br/produto/gold-disk-5/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://github.com/amaurycarvalho/msxbas2rom/blob/master/demo/Games%20Published/fishlife.png" width="400px">](https://www.clubemsx.com.br/produto/gold-disk-5/)
 
-- **[]()**  
+- **[Cave of the Monsters](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.clubemsx.com.br/wp-content/uploads/2022/12/tela-gd5-04.png" width="400px">](https://www.clubemsx.com.br/2022/12/gold-disk-5-ja-disponivel-em-nossa-loja-virtual/)
 
 ---
 
 ## 2021 Releases
 
-- **[]()**  
+- **[Open Wide!](https://www.msxdev.org/2021/09/02/msxdev21-31-open-wide/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.msxdev.org/wp-content/uploads/2021/08/MSXdev21_OpenWide_v1.0-0001.png" width="400px">](https://www.msxdev.org/2021/09/02/msxdev21-31-open-wide/)
 
-- **[]()**  
+- **[Monster On The Run](https://www.msxdev.org/2021/08/16/msxdev21-23-monster-on-the-run/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.msxdev.org/wp-content/uploads/2021/08/MSXdev21_MonsterOnTheRun_v1.0-0001.png" width="400px">](https://www.msxdev.org/2021/08/16/msxdev21-23-monster-on-the-run/)
 
-- **[]()**  
-  Text  
-  [<img src="" width="400px">]()
+- **[PickinX](https://amaurycarvalho.itch.io/pickinx)**  
+  A colorful arcade throwback built for maximum MSX enjoyment.  
+  [<img src="https://img.itch.zone/aW1hZ2UvMTIzNjY5Mi83MjA5ODc5LnBuZw==/347x500/7lrnXT.png" width="400px">](https://amaurycarvalho.itch.io/pickinx)
 
-- **[]()**  
+- **[Logic Remastered](https://www.msxdev.org/2021/07/20/msxdev21-20-logic-remastered/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.msxdev.org/wp-content/uploads/2021/07/MSXdev21_LogicRemastered_v1.2_000.png" width="400px">](https://www.msxdev.org/2021/07/20/msxdev21-20-logic-remastered/)
 
-- **[]()**  
+- **[Market Master](https://www.msxdev.org/2021/05/01/msxdev21-8-market-master/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.msxdev.org/wp-content/uploads/2021/04/MSXdev21_MarketMaster_v1.0-3.png" width="400px">](https://www.msxdev.org/2021/05/01/msxdev21-8-market-master/)
 
-- **[]()**  
+- **[Amadeus Classical Beats](https://amaurycarvalho.itch.io/amadeus-classical-beats)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://img.itch.zone/aW1hZ2UvMTIyNjI4MS83MTUwNjM4LnBuZw==/347x500/0ePriZ.png" width="400px">](https://amaurycarvalho.itch.io/amadeus-classical-beats)
 
-- **[]()**  
+- **[Bomber Battle](https://amaurycarvalho.itch.io/bomber-battle)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://img.itch.zone/aW1hZ2UvMTIyNjI3Ny83MTUwNTkyLnBuZw==/347x500/KZhCRx.png" width="400px">](https://amaurycarvalho.itch.io/bomber-battle)
 
-- **[]()**  
+- **[Indian Night](https://www.clubemsx.com.br/2021/11/revista-clube-msx-14-inicia-pre-venda-online-com-edicoes-em-portugues-e-ingles/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://github.com/amaurycarvalho/msxbas2rom/blob/master/demo/Games%20Published/indian%20night.png" width="400px">](https://www.clubemsx.com.br/2021/11/revista-clube-msx-14-inicia-pre-venda-online-com-edicoes-em-portugues-e-ingles/)
 
-- **[]()**  
+- **[5Shots](https://www.clubemsx.com.br/2021/11/5shots-veja-teaser-de-um-dos-jogos-que-estarao-na-gold-disk-4/)**  
   Text  
-  [<img src="" width="400px">]()
+  [<img src="https://www.clubemsx.com.br/wp-content/uploads/2021/11/dest-teaser-5shots.jpg" width="400px">](https://www.clubemsx.com.br/2021/11/5shots-veja-teaser-de-um-dos-jogos-que-estarao-na-gold-disk-4/)
 
 ---
 
