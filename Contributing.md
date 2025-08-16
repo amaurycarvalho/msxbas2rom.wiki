@@ -142,7 +142,7 @@ Create new test scenarios if need.
 ```bash
 git add .
 git commit -am "change: Description of my changes"
-git push origin your-branch-name
+git push msxbas2rom your-branch-name
 ```
 
 Follow [Conventional](https://www.conventionalcommits.org/) commits:
@@ -157,7 +157,7 @@ Example:
 
 `feat: add option to compile without BASIC interpreter`
 
-Then go to your GitHub repository page and open a **Pull Request** to the `master` branch of the original project.
+Then go to your GitHub fork repository page and open a **Pull Request** to the `master` branch of the original project.
 
 ---
 
