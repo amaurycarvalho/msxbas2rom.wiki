@@ -44,14 +44,24 @@ Also, we use [Doxygen notation](https://en.wikipedia.org/wiki/Doxygen) for inlin
 
 ## ⚙ Developer Quick Start Guide
 
-### 1️⃣ Clone the Repository
+### 1️⃣ Fork the MSXBAS2ROM Repository on GitHub
+
+1. Go to the original repo:
+   [https://github.com/amaurycarvalho/msxbas2rom](https://github.com/amaurycarvalho/msxbas2rom)
+2. Click **Fork** (top-right corner);
+3. Choose **your GitHub account** as the destination.
+
+
+### 2️⃣ Clone Your Fork Repository
 
 ```bash
-git clone https://github.com/amaurycarvalho/msxbas2rom.git
+git clone https://github.com/YOUR_GITHUB_ACCOUNT/msxbas2rom.git
 cd msxbas2rom
 ```
 
-### 2️⃣ Create a Branch for Your Work
+Now you have a repository where you have full write access.
+
+### 3️⃣ Create a Branch for Your Work
 
 Follow this branch prefixes:
 
@@ -84,7 +94,7 @@ git switch my-other-branch
 git switch master
 ```
 
-### 3️⃣ Install VSCode
+### 4️⃣ Install VSCode and Dependencies
 
 Download and install [Visual Studio Code](https://code.visualstudio.com/).  
 Open the project folder in VSCode.
@@ -92,8 +102,6 @@ Open the project folder in VSCode.
 ```bash
 code .
 ```
-
-### 4️⃣ Install Dependencies
 
 Depending on your platform:
 
