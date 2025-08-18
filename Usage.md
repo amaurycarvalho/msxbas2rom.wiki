@@ -28,7 +28,7 @@ When compiling, ensure that:
 msxbas2rom [options] <filename.bas>`
 ```
 
-- **Information options**:
+- **General options**:
 
 | Option          | Description                                                                 |
 |-----------------|----------------------------------------------------------------------------|
@@ -38,7 +38,7 @@ msxbas2rom [options] <filename.bas>`
 | --doc | display documentation |
 | --ver | display version history |
 
-- **Compile options**:
+- **Compile options** (optional):
 
 | Option          | Description                                                                 |
 |-----------------|----------------------------------------------------------------------------|
@@ -48,7 +48,14 @@ msxbas2rom [options] <filename.bas>`
 | -s | generate symbols for OpenMSX debugger when in compile mode |
 | --lin | write the MSX BASIC line numbers in the binary code |
 
-- **P-code options (DEPRECATED)**:
+- Path options (optional)
+
+| Option          | Description                                                                 |
+|-----------------|----------------------------------------------------------------------------|
+| -i | input path (default=source file path) |
+| -o | output path (default=source file path) |
+
+- **P-code options** (DEPRECATED):
 
 | Option          | Description                                                                 |
 |-----------------|----------------------------------------------------------------------------|
