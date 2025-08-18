@@ -48,7 +48,7 @@ msxbas2rom [options] <filename.bas>`
 | -s | generate symbols for OpenMSX debugger when in compile mode |
 | --lin | write the MSX BASIC line numbers in the binary code |
 
-- **Path options** (optional)
+- **Path options** (optional):
 
 | Option          | Description                                                                 |
 |-----------------|----------------------------------------------------------------------------|
