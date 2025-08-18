@@ -32,11 +32,12 @@ msxbas2rom [options] <filename.bas>`
 
 | Option          | Description                                                                 |
 |-----------------|----------------------------------------------------------------------------|
-| -h or -? | help |
-| -q | quiet (no verbose) |
-| -d | debug mode (show details) |
-| --doc | display documentation |
-| --ver | display version history |
+| -h or -? or --help | help |
+| -q or --quiet | quiet (no verbose) |
+| -d or --debug | debug mode (show details) |
+| -D or --doc | display quick reference guide |
+| -H or --history | display app history |
+| -v or --version | display app version |
 
 - **Compile options** (optional):
 
