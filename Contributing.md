@@ -63,7 +63,7 @@ Now you have a repository where you have full write access.
 
 ### 3️⃣ Create a Branch for Your Work
 
-Follow this branch prefixes:
+Follow this **branch prefixes**:
 
 - **Feature**: These branches are used for developing new features. Use the prefix feature/. For instance, feature/login-system;
 - **Bugfix**: These branches are used to fix bugs in the code. Use the prefix bugfix/. For example, bugfix/header-styling;
@@ -152,7 +152,7 @@ git commit -am "change: Description of my changes"
 git push msxbas2rom your-branch-name
 ```
 
-Follow [Conventional](https://www.conventionalcommits.org/) commits:
+Follow **[Conventional prefixes](https://www.conventionalcommits.org/)** for commits descriptions:
 
 - feat: for new features;
 - fix: for bug fixes;
