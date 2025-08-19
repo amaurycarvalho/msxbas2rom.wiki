@@ -83,7 +83,7 @@ msxbas2rom -h
 ### 2. Show version
 
 ```bash
-msxbas2rom --ver
+msxbas2rom -v
 ```
 
 ### 3. Show documentation
@@ -97,9 +97,17 @@ msxbas2rom --doc
 ```bash
 msxbas2rom program.bas
 ```
-or
+
+It's equivalent to code below:
+
 ```bash
 msxbas2rom -c program.bas
+```
+
+Also, you can send the ROM output to a target folder:
+
+```bash
+msxbas2rom -o /target_folder/subfolder program.bas
 ```
 
 ### 5. Compile to ASCII8 MegaROM
