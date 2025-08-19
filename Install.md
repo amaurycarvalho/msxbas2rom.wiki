@@ -57,7 +57,7 @@ Pre-built binaries are available on the GitHub [Releases Page](https://github.co
 After installation, confirm everything is working:
 
 ```bash
-msxbas2rom --ver
+msxbas2rom -v
 ```
 
 For parameters help:
