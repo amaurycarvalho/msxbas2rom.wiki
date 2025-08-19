@@ -13,7 +13,7 @@ Before starting, make sure you have MSXBAS2ROM installed on your system.
 Once installed, you can verify the tool is available by running:
 
 ```bash
-msxbas2rom --ver
+msxbas2rom -v
 ```
 
 If the command displays a version number, you’re ready to continue.
