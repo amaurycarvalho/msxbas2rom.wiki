@@ -25,6 +25,8 @@ The official MSXBAS2ROM logo should be used whenever representing the project pu
 - 📥 [Medium size](https://github.com/amaurycarvalho/msxbas2rom/blob/master/msxbas2rom.png);
 - 📥 [Small size](https://github.com/amaurycarvalho/msxbas2rom/blob/master/msxbas2rom_icon.png).
 
+Feel free to contribute with new icons, banners and 8bit pixel arts for the project.
+
 ---
 
 ## 🤝 Contribution to Branding
