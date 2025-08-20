@@ -4,6 +4,13 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 
 ---
 
+## Why Use Extended Commands?
+- Performance optimizations;
+- Features unavailable in classic BASIC;
+- Better integration with modern tools.
+
+---
+
 ## Examples
 - `SCREEN LOAD <resource number>` — load and display a screen resource
 - `CMD RESTORE <resource number>` — load data from a resource
@@ -12,13 +19,6 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 - `CMD PLYSONG <song number>` — load a song from the music resource 
 - `CMD PLYPLAY` — start song playback
 - `CMD PLYMUTE` — stop song playback
-
----
-
-## Why Use Extended Commands?
-- Performance optimizations;
-- Features unavailable in classic BASIC;
-- Better integration with modern tools.
 
 ---
 
