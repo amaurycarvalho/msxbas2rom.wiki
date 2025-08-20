@@ -24,7 +24,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
 ```text
     - FRE() return free RAM size only (doesnt accept parameters);
     - HEAP() return first free RAM address;
-    - TILE(x,y) return character from position (screens mode 0-2);
+    - TILE(x,y) return character from position (screens mode 0-2, text coords);
     - MSX() return current machine version (0: MSX1, 1: MSX2,
       2: MSX2+, 3: MSXturboR);
     - NTSC() return true to a NTSC (or PAL-M) machine and false to a PAL one;
