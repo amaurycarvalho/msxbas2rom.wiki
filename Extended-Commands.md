@@ -24,23 +24,24 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 
 ## Complete List
 
+### General Extended Commands
+
 ```text
-  Play a text resource with Basic (xbasic compatible, channel C disabled
-  to use with SOUND command)
+  Turn off keyboard clicks alternative
 
-    CMD PLAY <rsn>[, <channel C: 0=off|1=on>]
+    CMD KEYCLKOFF
 
-  Mute the PSG (for PLAY use)
+  Clear keyboard buffer and reset joysticks ports
 
-    CMD MUTE
+    CMD CLRKEY
 
-  Draw a text resource with Basic (xbasic compatible)
+  Activate cpu turbo mode (R800 or 5.37mhz)
 
-    CMD DRAW <rsn>
+    CMD TURBO <0=off | 1=on>
 
   Exec a binary uncompressed resource as an assembly code
 
-    CMD RUNASM <rsn>
+    CMD RUNASM <resource number>
 
     - There is a limit of 256k for the Assembly code;
     - All jumping instructions must be relative (JRs instead of JPs);
@@ -48,8 +49,191 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 
   Exec a text resource as a plain text basic code (must start with ':')
 
-    CMD RUNBAS <rsn>
+    CMD RUNBAS <resource number>
 
+  Play a text resource with Basic
+
+    CMD PLAY <resource number>[, <channel C: 0=off|1=on>]
+
+    note: channel C will be disabled to use with SOUND command
+
+  Mute the PSG (for PLAY use)
+
+    CMD MUTE
+
+  Draw a text resource with Basic 
+
+    CMD DRAW <resource number>
+
+  SET/GET DATE/TIME customized syntax
+
+     SET DATE iYear%, iMonth%, iDay%
+     SET TIME iHour%, iMinute%, iSecond%
+     GET DATE iYear%, iMonth%, iDay% [, iWeekDay% [, iDateFormat%]]
+     GET TIME iHour%, iMinute%, iSecond%
+
+     Code Date Format
+     0    YY/MM/DD
+     1    MM/DD/YY
+     2    DD/MM/YY
+
+     Week day: 0=Sunday
+```
+
+### Memory Extended Commands
+
+```text
+  Write RAM to VRAM address
+
+    CMD RAMTOVRAM <RAM address>, <VRAM address>, <size>
+
+  Write VRAM to RAM address
+
+    CMD VRAMTORAM <VRAM address>, <RAM address>, <size>
+
+  Write RAM to RAM address
+
+    CMD RAMTORAM <RAM source address>, <RAM dest address>, <size>
+
+  Write RESOURCE to RAM address
+
+    CMD RSCTORAM <resource>, <dest address> [, <pletter? 0=no, 1=yes>]
+
+```
+
+### Screen Extended Commands
+
+```text
+  Inhibits the screen display
+
+    SCREEN OFF
+        or
+    CMD DISSCR
+
+  Display the screen
+
+    SCREEN ON
+        or
+    CMD ENASCR
+
+  Enable/disable a page alternating effect on screen mode 5 and above via VDP R#1 (Cadari Bit) and R#13. Pass 0 to stop the effect.
+
+    CMD PAGE <mode: 0=swap, 1=wave>, <delay #1: 0-15, 0=stop> [, <delay #2: 0-15, default=same as delay #1>]
+
+  Load and display a screen resource
+
+    SCREEN LOAD <resource>
+    
+```
+
+### Screen Tiled Mode and Fonts Extended Commands
+
+```text
+  Fill screen 2 with spaces to use with SETFNT/PRINT
+
+    CMD CLRSCR
+
+  Load internal FONTs to VRAM font pattern table (screen mode >= 1)
+
+    SET FONT <style number>[, <bank:0-2|empty=all>]
+      0 = BIOS default font
+      1 = Compile Zanac Style
+      2 = Konami Gradius Style 1
+      3 = Konami Gradius Style 2
+
+    Also: CMD SETFNT <style number>[, <bank:0-2|empty=all>]
+
+  Update tiled font color with current fore/background COLOR
+
+    CMD UPDFNTCLR
+
+  Set clipping on and off (screen modes 5 through 8, and same as '#C of xbasic)
+
+    CMD CLIP <0=off | 1=on>
+
+  Put a tile character into screen position (for tiled mode, screens 0-2)
+
+    PUT TILE <n>, (<x>,<y>)
+
+  Set tile color (for tiled mode, screens 1, 2 and 4)
+
+    SET TILE COLOR <n>, <forecolor>, <backcolor> [, <bank:0-2, default=3=all>]
+
+    SET TILE COLOR <n>, (<fc0>,...,<fc7>), (<bc0>,...,<bc7>) [, <bank:0-2, default=3=all>]
+
+  Set tile pattern (for tiled mode, screens 0, 1, 2 and 4)
+
+    SET TILE PATTERN <n>, (<l0>,...,<l7>) [, <bank:0-2, default=3=all>]
+
+  Enable/Disable tiled mode (screens 2 and 4, for use with PRINT)
+
+    SET TILE <ON|OFF>
+
+  Copy screen to array (only for modes 1, 2 and 4)
+
+    SCREEN COPY TO <array> [SCROLL <direction>]
+
+    *direction = same as STRIG
+  
+  Copy array to screen (only for modes 1, 2, and 4)
+
+    SCREEN PASTE FROM <array>
+  
+  Do a screen scroll (only for modes 1, 2 and 4)
+
+    SCREEN SCROLL <direction>
+
+    *direction = same as STRIG
+    
+```
+
+### Sprite Extended Commands
+
+```text
+  Load a TinySprite (msx.jannone.org) compatible resource (.SPR)
+
+    SPRITE LOAD <resource>
+
+    - Export your sprites as a Backup and save it as .SPR text file;
+    - Use with sprite parameter size 2 or 3 on SCREEN statement;
+    - You can use, alternatively: BLOAD "file.spr",S
+
+  Set sprite color (msx2)
+
+    SET SPRITE COLOR <n>, (<fc0>,...,<fc15>)
+
+  Set sprite pattern for a quadrant
+
+    SET SPRITE PATTERN <n>, <q:0-3>, (<l0>,...,<l7>)
+
+  Flip a sprite pattern
+
+    SET SPRITE FLIP <n>, <dir: 0=horizontal, 1=vertical, 2=both>
+
+  Rotate a sprite pattern
+
+    SET SPRITE ROTATE <n>, <dir: 0=left, 1=right, 2=180 degrees>
+
+```
+
+### Data Commands
+
+```text
+  Set READ statement to get lines from a text resource file (*.TXT or*.CSV) informed on FILE directive
+
+    CMD RESTORE <resource number>
+
+    - Use normal RESTORE <line number> and READ statements to read any specific line from the resource text;
+    --- Line number zero is the first line on the resource text;
+    --- Each line on TXT files will be treated like an unique string;
+    --- Each line on CSV files will be treated like a DATA content;
+    - Use IRESTORE <byte number> and IREAD to read binary resources.
+
+```
+
+### Additional Extended Commands
+
+```text
   Write a compressed resource (pletter) to VRAM address
 
     CMD WRTVRAM <rsn>, <VRAM address>
@@ -89,161 +273,6 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
   Write a compressed resource (pletter) to VRAM sprite attribute table
 
     CMD WRTSPRATR <rsn>
-
-  Write RAM to VRAM address
-
-    CMD RAMTOVRAM <RAM address>, <VRAM address>, <size>
-
-  Write VRAM to RAM address
-
-    CMD VRAMTORAM <VRAM address>, <RAM address>, <size>
-
-  Write RAM to RAM address
-
-    CMD RAMTORAM <RAM source address>, <RAM dest address>, <size>
-
-  Write RESOURCE to RAM address
-
-    CMD RSCTORAM <resource>, <dest address> [, <pletter? 0=no, 1=yes>]
-
-  Inhibits the screen display
-
-    SCREEN OFF
-        or
-    CMD DISSCR
-
-  Display the screen
-
-    SCREEN ON
-        or
-    CMD ENASCR
-
-  Turn off keyboard clicks (for xbasic use)
-
-    CMD KEYCLKOFF
-
-  Clear keyboard buffer and reset joysticks ports
-
-    CMD CLRKEY
-
-  Fill screen 2 with spaces to use with SETFNT/PRINT
-
-    CMD CLRSCR
-
-  Load internal FONTs to VRAM font pattern table (screen mode >= 1)
-
-    CMD SETFNT <style number>[, <bank:0-2|empty=all>]
-
-      0 = BIOS default font
-      1 = Compile Zanac Style
-      2 = Konami Gradius Style 1
-      3 = Konami Gradius Style 2
-
-  Update tiled font color with current fore/background COLOR
-
-    CMD UPDFNTCLR
-
-  Set clipping on and off (screen modes 5 through 8, and same as '#C of xbasic)
-
-    CMD CLIP <0=off | 1=on>
-
-  Activate cpu turbo mode (R800 or 5.37mhz)
-
-    CMD TURBO <0=off | 1=on>
-
-  Set READ statement to get lines from a text resource file (*.TXT or*.CSV) informed on FILE directive
-
-    CMD RESTORE <resource number>
-
-    - Use normal RESTORE <line number> and READ statements to read any specific line from the resource text;
-    --- Line number zero is the first line on the resource text;
-    --- Each line on TXT files will be treated like an unique string;
-    --- Each line on CSV files will be treated like a DATA content;
-    - Use IRESTORE <byte number> and IREAD to read binary resources.
-
-  Enable/disable a page alternating effect on screen mode 5 and above via VDP R#1 (Cadari Bit) and R#13. Pass 0 to stop the effect.
-
-    CMD PAGE <mode: 0=swap, 1=wave>, <delay #1: 0-15, 0=stop> [, <delay #2: 0-15, default=same as delay #1>]
-
-  Put a tile character into screen position (for tiled mode, screens 0-2)
-
-    PUT TILE <n>, (<x>,<y>)
-
-  Set tile color (for tiled mode, screens 1, 2 and 4)
-
-    SET TILE COLOR <n>, <forecolor>, <backcolor> [, <bank:0-2, default=3=all>]
-
-    SET TILE COLOR <n>, (<fc0>,...,<fc7>), (<bc0>,...,<bc7>) [, <bank:0-2, default=3=all>]
-
-  Set tile pattern (for tiled mode, screens 0, 1, 2 and 4)
-
-    SET TILE PATTERN <n>, (<l0>,...,<l7>) [, <bank:0-2, default=3=all>]
-
-  Enable/Disable tiled mode (screens 2 and 4, for use with PRINT)
-
-    SET TILE <ON|OFF>
-
-  Set sprite color (msx2)
-
-    SET SPRITE COLOR <n>, (<fc0>,...,<fc15>)
-
-  Set sprite pattern for a quadrant
-
-    SET SPRITE PATTERN <n>, <q:0-3>, (<l0>,...,<l7>)
-
-  Flip a sprite pattern
-
-    SET SPRITE FLIP <n>, <dir: 0=horizontal, 1=vertical, 2=both>
-
-  Rotate a sprite pattern
-
-    SET SPRITE ROTATE <n>, <dir: 0=left, 1=right, 2=180 degrees>
-
-  Copy screen to array (only for modes 1, 2 and 4)
-
-    SCREEN COPY TO <array> [SCROLL <direction>]
-
-    *direction = same as STRIG
-  
-  Copy array to screen (only for modes 1, 2, and 4)
-
-    SCREEN PASTE FROM <array>
-  
-  Do a screen scroll (only for modes 1, 2 and 4)
-
-    SCREEN SCROLL <direction>
-
-    *direction = same as STRIG
-    
-  Load a screen resource
-
-    SCREEN LOAD <resource>
-    
-  Load a sprite resource
-
-    SPRITE LOAD <resource>
-
-  Load internal FONTs to VRAM font pattern table (screen mode >= 1)
-
-    SET FONT <style number>[, <bank:0-2|empty=all>]
-      0 = BIOS default font
-      1 = Compile Zanac Style
-      2 = Konami Gradius Style 1
-      3 = Konami Gradius Style 2
-
-  SET/GET DATE/TIME customized syntax
-
-     SET DATE iYear%, iMonth%, iDay%
-     SET TIME iHour%, iMinute%, iSecond%
-     GET DATE iYear%, iMonth%, iDay% [, iWeekDay% [, iDateFormat%]]
-     GET TIME iHour%, iMinute%, iSecond%
-
-     Code Date Format
-     0    YY/MM/DD
-     1    MM/DD/YY
-     2    DD/MM/YY
-
-     Week day: 0=Sunday
 ```
 
 ---
