@@ -12,13 +12,75 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 ---
 
 ## Examples
-- `SCREEN LOAD <resource number>` — load and display a screen resource
-- `CMD RESTORE <resource number>` — load data from a resource
-- `CMD RAMTOVRAM <from ram address>, <to vram address>, <size>` — copy data from RAM to VRAM
-- `CMD PLYLOAD <music resource number>, <sound effects resource number>` — Arkos Tracker music loading
-- `CMD PLYSONG <song number>` — load a song from the music resource 
-- `CMD PLYPLAY` — start song playback
-- `CMD PLYMUTE` — stop song playback
+
+### General Extended Commands
+
+```basic
+10 CMD TURBO 1
+20 IF TURBO() THEN PRINT "TURBO MODE IS ON" ELSE "CANNOT START TURBO MODE (IS IT A TURBO R OR PANASONIC MACHINE?)"
+```
+
+### Memory Extended Commands
+
+```basic
+10 SCREEN 1
+20 BA% = BASE(5)                           ' screen 1 name table vram address
+30 M$ = "HELLO WORLD"
+40 S% = LEN(S$)
+50 MA% = VARPTR(M$) + 1                    ' message address in RAM 
+60 CMD RAMTORAM MA%, HEAP(), S%            ' copy message to next free memory in RAM
+70 CMD RAMTOVRAM HEAP(), BA%, S%           ' copy message to screen
+80 END
+```
+
+### Screen Extended Commands
+
+```basic
+FILE "SCREEN.SC2"   ' resource 0
+FILE "SCREEN.SC5"   ' resource 1
+10 SCREEN 2
+20 SCREEN OFF
+30 SCREEN LOAD 0
+40 SCREEN ON
+50 A$ = INPUT$(1)
+60 SCREEN 5
+70 SCREEN OFF
+80 SCREEN LOAD 1
+90 SCREEN ON
+100 A$ = INPUT$(1)    
+```
+
+### Screen Tiled Mode and Fonts Extended Commands
+
+```basic
+10 SCREEN 2
+20 SET FONT 1
+30 PRINT "HELLO WORLD"
+40 A$ = INPUT$(1)
+50 END
+```
+
+### Sprite Extended Commands
+
+```basic
+FILE "SPRITE.SPR"
+10 SCREEN 2
+20 SPRITE LOAD 0
+30 PUT SPRITE 0,(100,100),15,0
+40 IF INKEY = 0 THEN 40
+50 END
+```
+
+### Data Commands
+
+```basic
+FILE "TEXT.TXT"
+10 CMD RESTORE 0
+20 READ L$ : PRINT L$
+30 READ L$ : PRINT L$
+40 RESTORE 0
+50 READ L$ : PRINT L$
+```
 
 ---
 
