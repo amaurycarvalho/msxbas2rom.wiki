@@ -19,7 +19,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
 
 ## Complete List
 
-**General Functions**
+### **General Functions**
 
 ```text
     - FRE() return free RAM size only (doesnt accept parameters);
@@ -42,7 +42,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
       Works only in some MSX2 machines;
 ```
 
-**Data Functions**
+### **Data Functions**
 
 ```text
     - INKEY() is an alternative to INKEY$, but returning an integer instead;
@@ -50,7 +50,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
     - USING$(format$, number) works just like PRINT USING statement;
 ```
 
-- **Music Functions**
+### **Music Functions**
 
 ```text
     AKM PLAYER STATUS (bit 7 = end of song reached, bit 0 = loop status)
@@ -62,7 +62,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
        n = PSG( <register number> )
 ```
 
-- **Sprite Collision Detection Functions**
+### **Sprite Collision Detection Functions**
 
 ```text
     - COLLISION() return if any sprite collided with another sprite, else
@@ -97,7 +97,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
        Sprites with same X and Y position are considered the same object, thus there's no collision in this case.
 ```
 
-- **Resource Functions**
+### **Resource Functions**
 
 ```text
     Get resource data address
@@ -110,7 +110,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
       <size> = RESOURCESIZE(<rsn>)
 ```
 
-- **Deprecated Functions (for tokenized mode)**
+### **Deprecated Functions (for tokenized mode)**
 
 ```text
     Resource number
