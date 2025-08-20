@@ -1,0 +1,38 @@
+# Resource Directives
+
+MSXBAS2ROM allows embedding and managing **external resources** in your project.
+
+---
+
+## What Are Resources?
+Resources are assets bundled into the ROM:
+- Data files (*.txt, *.csv);
+- Screen files (*.SC2, *.SC5, *.SCn...);
+- Sprites (*.spr);
+- Tiles (*.chr.plet5, *.clr.plet5, *.scr.plet5);
+- Music and sound effects (*.akm, *.akx);
+- Binary data (*.bin).
+
+---
+
+## Usage
+Example:
+```basic
+FILE "SCREEN.SC2"  ' item 0 on resource list
+FILE "TEXT.TXT"    ' item 1 on resource list
+10 SCREEN LOAD 0   ' display a screen from resource 0
+20 CMD RESTORE 1   ' load text data from resource 1
+30 READ MSG$       ' read the first text line from resource 1
+40 PRINT MSG$      ' print the line
+```
+
+---
+
+## Notes
+- Resources are stored in ROM and accessible at runtime;
+- .SCn are MSX BASIC "BSAVE,S" native binary format screen files exported from [MSX Screen Converter](https://msx.jannone.org/conv/);
+- .SPR files are in plain text format and can be opened by any text editor and edited by [Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html) as well;
+- .AKS files are [Arkos Tracker 3](https://julien-nevo.com/at3test/index.php/download/) projects;
+- .AKM files are songs exported by Arkos Tracker 3 in minimalist format;
+- .AKX files are sound effects exported by Arkos Tracker 3;
+- Check [Extended Functions](Extended-Functions) for functions that interact with resources.
