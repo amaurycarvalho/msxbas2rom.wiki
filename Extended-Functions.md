@@ -13,7 +13,7 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
 ## Examples
 - `HEAP()` — return the RAM free area start address;
 - `MSX()` — return the machine MSX version;
-- `COLLISION(x,y)` — sprite collision helper.
+- `COLLISION(s1,s2)` — sprite collision helper.
 
 ---
 
