@@ -109,14 +109,14 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
   Inhibits the screen display
 
     SCREEN OFF
-        or
-    CMD DISSCR
+        
+    Also: CMD DISSCR
 
   Display the screen
 
     SCREEN ON
-        or
-    CMD ENASCR
+        
+    Also: CMD ENASCR
 
   Enable/disable a page alternating effect on screen mode 5 and above via VDP R#1 (Cadari Bit) and R#13. Pass 0 to stop the effect.
 
