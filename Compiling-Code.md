@@ -124,40 +124,13 @@ For advanced options, see the [Usage Guide](Usage).
        MegaROM mode). Ex: BLOAD "file.sc5", S;
      - RANDOMIZE statement (without parameters) works like a RND(-TIME)
        function;
-     - FRE() return free RAM size only (doesnt accept parameters);
-     - HEAP() return first free RAM address;
-     - TILE(x,y) return character from position (screens mode 0-2);
-     - MSX() return current machine version (0: MSX1, 1: MSX2,
-       2: MSX2+, 3: MSXturboR);
-     - NTSC() return true to a NTSC (or PAL-M) machine and false to a PAL one;
-     - TURBO() return true to cpu turbo mode (R800 or 5.37mhz) or false
-       to standard mode (Z80/3.57mhz). Use with CMD TURBO...
-     - VDP() without parameters return VDP version (0: TMS9918A, 1: V9938,
-       2: V9958, x: VDP ID);
-     - MAKER() return the manufacturer ID [1:ASCII/Microsoft, 2:Canon, 3:Casio,
-       4:Fujitsu, 5:General, 6:Hitachi, 7:Kyocera, 8:Matsushita (Panasonic),
-       9:Mitsubishi, 10:NEC, 11:Nippon Gakki (Yamaha), 12:JVC, 13:Philips,
-       14:Pioneer, 15:Sanyo, 16:Sharp, 17:SONY, 18:Spectravideo, 19:Toshiba,
-       20:Mitsumi, 21:Telematica, 22:Gradiente, 23:Sharp Brazil,
-       24:GoldStar(LG), 25:Daewoo, 26:Samsung,
-       212:1chipMSX/Zemmix Neo(KdL firmware)];
-       Works only in some MSX2 machines;
-     - RESOURCE(number) return resource start address (use with COPY);
-     - COLLISION() return if any sprite collided with another sprite, else
-       return -1;
-     - COLLISION(<n>) return if a sprite <n> collided with another sprite,
-       else return -1;
-     - COLLISION(<n1>,<n2>) return n2 if sprite n1 collided with n2, else
-       return -1;
-     - INKEY() is an alternative to INKEY$, but returning an integer instead;
-     - IPEEK()/IPOKE is similar to PEEK()/POKE, but applied for integer data; 
+
      - DATA statements allocate space in resources page and will be compiled to
        a 48kb ROM;
      - PRINT USING support only numerical formatting symbols (#+-.*$,^0) and
        works the same way as USING$() function. For exponential display,
        include more # in the format string until the correct value is
        displayed. Use 0 char symbol to fill the value with left zeros;
-     - USING$(format$, number) works just like PRINT USING statement;
      - SET/GET DATE and SET/GET TIME adopts a customized syntax;
      - F1..F10 function keys return ASCII codes 246 to 255 respectively;
      - Spaces on your line code, REMs and blank lines not affect compiled code
