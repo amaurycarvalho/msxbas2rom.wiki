@@ -15,13 +15,13 @@ Use the links below to dive into specific topics:
   Understand how to include external files, handle assets, and manage project resources.
 
 - [Extended Commands](Extended-Commands)  
-  Discover compiler-specific commands (`CMD PLAY`, `CMD WRTVRAM`, etc.) that expand the original MSX BASIC capabilities.
+  Discover compiler-specific commands (`SCREEN LOAD`, `CMD RESTORE`, etc.) that expand the original MSX BASIC capabilities.
 
 - [Extended Functions](Extended-Functions)  
-  Explore powerful functions such as `RESOURCE()`, `PLYSTATUS()`, collision helpers, and more.
+  Explore powerful functions such as `HEAP()`, `MSX()`, collision helpers, and more.
 
-- [Arkos Tracker 2 Music Support](Music-Support)  
-  Integrate AT2 music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
+- [Arkos Tracker Music Support](Music-Support)  
+  Integrate AT music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
 
 - [Compiler Architecture](Compiler-Architecture)  
   A deeper look at the compiler’s internal flow and design principles.
