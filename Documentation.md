@@ -32,7 +32,7 @@ Use the links below to dive into specific topics:
 ---
 
 ## ✨ Notes
-- This documentation is constantly evolving.  
+- This documentation is constantly evolving;
 - If you spot mistakes or have suggestions, feel free to [contribute](Contributing).  
 
 ---
