@@ -248,4 +248,41 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 
 ---
 
+## Notes
+
+```text
+     - LOCATE/PRINT works in graphical mode (screen 2+) without use of
+       OPEN 'GRP:'. When in screen 2 tiled mode, it works similar as text
+       mode coords (faster output);
+     - CMD WRTSCR/CMD WRTCHR activate the tiled mode in screen 2, forcing text
+       mode coords;
+     - PUT TILE <char>, (x,y) - for tiled mode used with screens 0-2;
+     - RANDOMIZE statement (without parameters) works like a RND(-TIME)
+       function;
+     - COPY works only with graphical parameters (no files support) just
+       like: COPY (x0,y0)-(x1,y1) TO (x2,y2);
+       COPY ... TO <ram address> / COPY <ram address> TO ... is accepted
+       instead of COPY <array>... (try HEAP() as <ram address>);
+       When in screen 2 tiled mode, it works with text mode coords;
+     - BLOAD works only to load standard screen files (.SCn) and TinySprite
+       compatible files (.SPR). You need to inform a file name as literal (no
+       via variables) because it will be loaded into ROM (it will activate
+       MegaROM mode). Ex: BLOAD "file.sc5", S;
+     - IDATA (integer data) and IREAD (integer read) works similar as DATA/READ
+       but use less ROM memory and its faster. Use IRESTORE <position> to
+       change the pointer position on binary files resources;
+     - DATA statements allocate space in resources page and will be compiled to
+       a 48kb ROM;
+     - PRINT USING support only numerical formatting symbols (#+-.*$,^0) and
+       works the same way as USING$() function. For exponential display,
+       include more # in the format string until the correct value is
+       displayed. Use 0 char symbol to fill the value with left zeros;
+     - F1..F10 function keys return ASCII codes 246 to 255 respectively;
+     - Resources total size are limited to 16kb (for FILE directive), and
+       when compiled generates 48kb ROMs thats can run as cartridge or in RAM
+       with SofaRUN or ODO loaders (ExecROM do not support this ROM size);
+```
+
+---
+
 See also: [Extended Functions](Extended-Functions).
