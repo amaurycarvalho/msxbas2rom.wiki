@@ -16,6 +16,14 @@ Resources are assets bundled into the ROM:
 ---
 
 ## Usage
+
+Syntax:
+```basic
+TEXT <text string>
+FILE <resource file name>
+INCLUDE <source file name>
+```
+
 Example:
 ```basic
 FILE "SCREEN.SC2"  ' item 0 on resource list
