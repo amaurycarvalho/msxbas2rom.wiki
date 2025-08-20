@@ -26,12 +26,13 @@ INCLUDE <source file name>
 
 Example:
 ```basic
-FILE "SCREEN.SC2"  ' item 0 on resource list
+FILE "SCREEN.SC1"  ' item 0 on resource list
 FILE "TEXT.TXT"    ' item 1 on resource list
-10 SCREEN LOAD 0   ' display a screen from resource 0
-20 CMD RESTORE 1   ' load text data from resource 1
-30 READ MSG$       ' read the first text line from resource 1
-40 PRINT MSG$      ' print the line
+10 SCREEN 1
+20 SCREEN LOAD 0   ' display a screen from resource 0
+30 CMD RESTORE 1   ' load text data from resource 1
+40 READ MSG$       ' read the first text line from resource 1
+50 PRINT MSG$      ' print the line
 ```
 
 ---
