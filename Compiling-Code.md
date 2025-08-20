@@ -18,6 +18,8 @@ msxbas2rom mygame.bas
 msxbas2rom -c mydemo.bas
 ```
 
+For advanced options, see the [Usage Guide](Usage).
+
 ---
 
 ## Statements supported:
@@ -42,6 +44,8 @@ msxbas2rom -c mydemo.bas
      PRINT USING, SET VIDEO, COPY SCREEN
 ```
 
+---
+
 ## Functions supported:
 
 ```bash
@@ -59,6 +63,8 @@ msxbas2rom -c mydemo.bas
      VDP assignment
 ```
 
+---
+
 ## Data types, operators and operations supported:
 
 ```bash
@@ -67,6 +73,8 @@ msxbas2rom -c mydemo.bas
      OR, AND, XOR, EQV, IMP, NOT, MOD, SHL, SHR
      &h0000, &o0000, &b00000000
 ```
+
+---
 
 ## Limitations and differences:
 
@@ -163,6 +171,8 @@ msxbas2rom -c mydemo.bas
      - PT3 player support is now deprecated, dont use it. Also, it cannot be
        used in concurrence with Arkos Tracker 2 player too.
 
+---
+
 ## Statements not supported:
 
 ```bash
@@ -180,4 +190,4 @@ msxbas2rom -c mydemo.bas
 
 ---
 
-📌 For advanced options, see the [Usage Guide](Usage).
+See also [Resource Directives](Resource-Directives), [Extended Commands](Extended-Commands) and [Extended Functions](Extended-Functions).
