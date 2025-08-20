@@ -73,9 +73,11 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
       return -1;
 
     <-1=no collision|collided sprite number> = COLLISION( <-1=any sprite | sprite1> [, <sprite2> ] )
+```
 
-    Examples
+Examples
 
+```text
        Beep if any sprite collided with each other:
           SN# = COLLISION(-1)
           IF SN# >= 0 THEN BEEP
@@ -91,11 +93,11 @@ Functions provide powerful ways to retrieve information or extend MSX BASIC beha
        Beep if sprite 0 collided with sprite 1 (direct test):
           SN# = COLLISION( 0, 1 )
           IF SN# >= 0 THEN BEEP
-
-    Notes
-
-       Sprites with same X and Y position are considered the same object, thus there's no collision in this case.
 ```
+
+Notes
+
+- Sprites with same X and Y position are considered the same object, thus there's no collision in this case.
 
 ### **Resource Functions**
 
