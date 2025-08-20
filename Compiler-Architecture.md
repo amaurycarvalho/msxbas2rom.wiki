@@ -5,11 +5,15 @@ This page explains the **inner workings** of MSXBAS2ROM.
 ---
 
 ## Flow
-1. Source parsing;
-2. Tokenization (if applicable);
-3. Translation to ROM-compatible assembly;
-4. Linking resources;
-5. ROM output.
+1. Lexical analysis;
+- Source parsing and syntactic tree build;
+2. Semantic analysis;
+- Symbol table build and Z80 code assembly build.
+3. Binary building.
+- Translation to ROM-compatible format;
+- Linking code;
+- Linking resources;
+- ROM output.
 
 See more at [Architectural Model](https://github.com/amaurycarvalho/msxbas2rom/blob/master/doc/Architectural%20model.pdf)
 
