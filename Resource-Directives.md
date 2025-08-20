@@ -18,7 +18,7 @@ Resources are assets bundled into the ROM:
 ## Usage
 
 Syntax:
-```basic
+```text
 TEXT <text string>
 FILE <resource file name>
 INCLUDE <source file name>
