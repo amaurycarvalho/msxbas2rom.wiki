@@ -22,7 +22,7 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 
 ---
 
-## Extended Commands List
+## Complete List
 
 ```basic
   Play a text resource with Basic (xbasic compatible, channel C disabled
