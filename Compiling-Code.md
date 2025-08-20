@@ -15,7 +15,7 @@ msxbas2rom [options] <filename.bas>
 ## Examples
 ```bash
 msxbas2rom mygame.bas
-msxbas2rom -d mydemo.bas
+msxbas2rom -c mydemo.bas
 ```
 
 ---
