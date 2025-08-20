@@ -39,6 +39,8 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 
     CMD TURBO <0=off | 1=on>
 
+    Note: works only with TurboR or MSX2 Panasonic machines.
+
   Exec a binary uncompressed resource as an assembly code
 
     CMD RUNASM <resource number>
