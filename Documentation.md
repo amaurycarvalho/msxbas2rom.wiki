@@ -1,6 +1,8 @@
 # Documentation Overview
 
-Welcome to the **MSXBAS2ROM Reference Guide**. This section gathers all the essential documentation to help you **understand, explore, and master** the compiler’s features. Use the links below to dive into specific topics:
+Welcome to the **MSXBAS2ROM Reference Guide**. This section gathers all the essential documentation to help you **understand, explore, and master** the compiler’s features. 
+
+Use the links below to dive into specific topics:
 
 ---
 
