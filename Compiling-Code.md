@@ -24,7 +24,7 @@ For advanced options, see the [Usage Guide](Usage).
 
 ## Statements supported:
 
-```bash
+```text
      DEFDBL, DEFINT, DEFSNG, DEFSTR, DIM,
      REM, END, CLS, BEEP, PRINT, INPUT, LINE INPUT,
      GOTO, GOSUB, RETURN, SOUND, PLAY,
@@ -48,7 +48,7 @@ For advanced options, see the [Usage Guide](Usage).
 
 ## Functions supported:
 
-```bash
+```text
      INT, FIX, RND, SIN, COS, TAN, ATN, EXP,
      LOG, SQR, VAL, TIME, SGN, ABS, ASC, INKEY,
      LEN, CSNG, CDBL, CINT, CHR$, INKEY$, INPUT$,
@@ -67,7 +67,7 @@ For advanced options, see the [Usage Guide](Usage).
 
 ## Data types, operators and operations supported:
 
-```bash
+```text
      Integer, Float, String, Fixed Bidimensional Arrays
      Math expressions and basic operators (+-*/^)
      OR, AND, XOR, EQV, IMP, NOT, MOD, SHL, SHR
@@ -78,6 +78,7 @@ For advanced options, see the [Usage Guide](Usage).
 
 ## Limitations and differences:
 
+```text
      - Minimum hardware requirements for compiled programs:
        * MSX1 machine (with ROM BIOS and ROM BASIC);
        * 16kb of RAM for running as Cartridge without resources;
@@ -170,12 +171,13 @@ For advanced options, see the [Usage Guide](Usage).
        be included as the first resource in the list (AKM as 1st and AKX as 2nd);
      - PT3 player support is now deprecated, dont use it. Also, it cannot be
        used in concurrence with Arkos Tracker 2 player too.
+```
 
 ---
 
 ## Statements not supported:
 
-```bash
+```text
      AUTO, BLOAD, BSAVE, CALL, CLOAD,
      CONT, CSAVE, DEF FN, DELETE, EOF, ERASE,
      ERL, ERR, ERROR, FILES, FN, FPOS, FIELD,
