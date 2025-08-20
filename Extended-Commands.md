@@ -316,4 +316,4 @@ MSXBAS2ROM extends MSX BASIC with **new commands**.
 
 ---
 
-See also: [Extended Functions](Extended-Functions).
+See also: [Extended Functions](Extended-Functions) and [Arkos Tracker Support Music](Music-Support).
