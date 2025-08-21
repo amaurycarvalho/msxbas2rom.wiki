@@ -51,11 +51,12 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 
 ---
 
-## Resources Stack
+## Recommended Resources Stack
 
-* [MSXBAS2ROM](https://github.com/amaurycarvalho/msxbas2rom/)
-* [Arkos Tracker 3](https://julien-nevo.com/at3test/index.php/download/)
-* [MSX Screen Converter](https://msx.jannone.org/conv/)
-* [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html)
-* [nMSXTiles for Linux](https://launchpad.net/nmsxtiles)
-* [nMSXTiles for Windows](https://github.com/pipagerardo/nMSXtiles)
+* [MSXBAS2ROM](https://github.com/amaurycarvalho/msxbas2rom/);
+* [Arkos Tracker 3](https://julien-nevo.com/at3test/index.php/download/);
+* [MSX Screen Converter](https://msx.jannone.org/conv/);
+* [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html);
+* [nMSXTiles for Linux](https://launchpad.net/nmsxtiles);
+* [nMSXTiles for Windows](https://github.com/pipagerardo/nMSXtiles);
+* [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge).
