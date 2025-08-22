@@ -63,7 +63,7 @@ See [Getting Started](Gettingstarted) page for more information.
 
 ## 📝 Want to Share Your Demo?
 
-Submit your details via a [GitHub issue](https://github.com/amaurycarvalho/msxbas2rom/issues) (prefix: **[Asset]**) or pull request, and we'll add your project to this list.
+Submit your details via a [GitHub issue](https://github.com/amaurycarvalho/msxbas2rom/issues) (prefix: **[Asset]**) or [pull request](https://github.com/amaurycarvalho/msxbas2rom/wiki/Contributing#-developer-quick-start-guide), and we'll add your project to this list.
 
 - **Title** and **Brief Description**;
 - **Screenshot or demo video**;
