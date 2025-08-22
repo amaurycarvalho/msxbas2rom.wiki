@@ -154,7 +154,7 @@ If you've developed a game or demo using MSXBAS2ROM, we'd love to showcase it he
 - **Playable Link** (if possible);
 - **Screenshot or Banner Image**.
 
-Submit your details via a GitHub issue or pull request, and we'll add your project to this list.
+Submit your details via a GitHub issue (prefix: **[Asset]**) or pull request, and we'll add your project to this list.
 
 ---
 
