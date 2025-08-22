@@ -33,7 +33,7 @@ Feel free to contribute with new icons, banners and 8bit pixel arts for the proj
 
 If you create banners, icons, or any artwork for the project:
 
-- Submit them via a [GitHub issue](https://github.com/amaurycarvalho/msxbas2rom/issues) (prefix: **[Asset]**) or pull request;
+- Submit them via a [GitHub issue](https://github.com/amaurycarvalho/msxbas2rom/issues) (prefix: **[Asset]**) or [pull request](https://github.com/amaurycarvalho/msxbas2rom/wiki/Contributing#-developer-quick-start-guide);
 - We’ll review and add them to the **Visual Assets Repository**.
 
 ---
