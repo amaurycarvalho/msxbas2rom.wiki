@@ -63,7 +63,7 @@ See [Getting Started](Gettingstarted) page for more information.
 
 ## 📝 Want to Share Your Demo?
 
-Submit your details via a GitHub issue or pull request, and we'll add your project to this list.
+Submit your details via a GitHub issue (prefix: **[Asset]**) or pull request, and we'll add your project to this list.
 
 - **Title** and **Brief Description**;
 - **Screenshot or demo video**;
