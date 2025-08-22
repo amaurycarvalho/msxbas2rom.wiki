@@ -58,5 +58,5 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 * [MSX Screen Converter](https://msx.jannone.org/conv/);
 * [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html);
 * [nMSXTiles for Linux](https://launchpad.net/nmsxtiles);
-* [nMSXTiles for Windows](https://github.com/pipagerardo/nMSXtiles);
+* [nMSXTiles for Windows and macOS](https://github.com/pipagerardo/nMSXtiles);
 * [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge).
