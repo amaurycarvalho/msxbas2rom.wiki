@@ -5,7 +5,7 @@ This page explains the **inner workings** of MSXBAS2ROM.
 ---
 
 ## Flow
-1. Lexical analysis;
+1. Lexical analysis;  
 - Source parsing and syntactic tree build;
 2. Semantic analysis;
 - Symbol table build and Z80 code assembly build.
