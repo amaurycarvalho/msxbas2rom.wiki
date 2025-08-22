@@ -14,11 +14,11 @@ You don’t need to be a developer to help improve **MSXBAS2ROM**! Here are some
 
 - **Report bugs or request features** by creating an [Issue](https://github.com/amaurycarvalho/msxbas2rom/issues).  
   Use following prefixes on the issue description:
-  - [Feature]: Request for a new feature;
-  - [Bug]: Problem report;
-  - [Task]: General to-do or implementation detail;
-  - [Improvement]: Enhancement of existing behavior;
-  - [Question] or [Discussion]: Clarification or open-ended talk.
+  - **[Feature]**: Request for a new feature;
+  - **[Bug]**: Problem report;
+  - **[Task]**: General to-do or implementation detail;
+  - **[Improvement]**: Enhancement of existing behavior;
+  - **[Question]** or **[Discussion]**: Clarification or open-ended talk.
 - **Improve the documentation** by editing or adding pages in the [Wiki](https://github.com/amaurycarvalho/msxbas2rom/wiki);
 - **[Create branding images](Branding)** (icons, banners, 8bit pixel arts) for the project;
 - **[Make a donation](https://github.com/amaurycarvalho/msxbas2rom/wiki#%EF%B8%8F-support-the-project)** to support ongoing development and maintenance.
