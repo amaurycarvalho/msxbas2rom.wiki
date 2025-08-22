@@ -33,7 +33,7 @@ Feel free to contribute with new icons, banners and 8bit pixel arts for the proj
 
 If you create banners, icons, or any artwork for the project:
 
-- Submit them via a GitHub issue or pull request;
+- Submit them via a GitHub issue (prefix: **[Asset]**) or pull request;
 - We’ll review and add them to the **Visual Assets Repository**.
 
 ---
