@@ -26,7 +26,7 @@ msxbas2rom --history
   - **[Feature]**: Request for a new feature;
   - **[Bug]**: Problem report;
   - **[Improvement]**: Enhancement of existing behavior;
-  - **[Question]** or **[Discussion]**: Clarification or open-ended talk.
+  - **[Question]** or **[Discussion]**: Clarification or open-ended talk;
   - **[Asset]**: For new assets to be added to the project (ex: images, demos, games);
-  - **[Task]**: General to-do or implementation detail;
+  - **[Task]**: General to-do or implementation detail.
 - Contribute fixes or docs via [Contributing](Contributing).
