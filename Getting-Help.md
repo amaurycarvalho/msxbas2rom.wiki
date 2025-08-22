@@ -25,7 +25,8 @@ msxbas2rom --history
   Use following prefixes on the issue description:
   - **[Feature]**: Request for a new feature;
   - **[Bug]**: Problem report;
-  - **[Task]**: General to-do or implementation detail;
   - **[Improvement]**: Enhancement of existing behavior;
   - **[Question]** or **[Discussion]**: Clarification or open-ended talk.
+  - **[Asset]**: For new assets to be added to the project (ex: images, demos, games);
+  - **[Task]**: General to-do or implementation detail;
 - Contribute fixes or docs via [Contributing](Contributing).
