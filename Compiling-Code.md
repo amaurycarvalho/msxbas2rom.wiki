@@ -78,6 +78,10 @@ For advanced options, see the [Usage Guide](Usage).
 
 ## Limitations and differences:
 
+Some tradeoffs and differences from MSX BASIC's behavior were necessary to improve the fast execution of compiled code. One of these was the imposition of a [strong type system](https://en.wikipedia.org/wiki/Strong_and_weak_typing).
+
+See other important points below.
+
 ```text
      - Minimum hardware requirements for compiled programs:
        * MSX1 machine (with ROM BIOS and ROM BASIC);
