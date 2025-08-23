@@ -8,7 +8,7 @@ Use the links below to dive into specific topics:
 
 ## 📖 Documentation Sections
 
-- [Compiling Code](Compiling-Code)  
+- [Coding Limitations and Differences](Compiling-Code)  
   Learn how to compile BASIC programs into ROMs, supported statements, data types, and hardware requirements.
 
 - [Resource Directives](Resource-Directives)  
