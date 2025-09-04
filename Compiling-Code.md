@@ -37,11 +37,20 @@ For advanced options, see the [Usage Guide](Usage).
      ON KEY GOSUB, KEY ON/OFF, KEY() ON/OFF,
      ON STRIG GOSUB, STRIG() ON/OFF,
      ON SPRITE GOSUB, SPRITE ON/OFF,
-     STOP, STOP ON/OFF, ON STOP GOSUB, CMD,
-     SET SCROLL, SET PAGE, COPY, PUT TILE,
+     SET SCROLL, SET PAGE, PUT TILE,
      SET TILE COLOR, SET TILE PATTERN,
-     OPEN, CLOSE, MAXFILES, DEF USR, BLOAD,
-     PRINT USING, SET VIDEO, COPY SCREEN
+     DEF USR, PRINT USING
+```
+
+---
+
+## Statements supported partially only:
+
+```text
+     STOP, STOP ON/OFF, ON STOP GOSUB, 
+     COPY, OPEN, CLOSE, MAXFILES, BLOAD,
+     SET VIDEO, COPY SCREEN,
+     CLEAR
 ```
 
 ---
@@ -108,6 +117,7 @@ See other important points below.
        instead it will just wrap the characters that don't fit.
      - CIRCLE tracing and aspect parameters not supported;
      - STOP works like END;
+     - CLEAR works without parameters;
      - LOCATE/PRINT works in graphical mode (screen 2+) without use of
        OPEN 'GRP:'. When in screen 2 tiled mode, it works similar as text
        mode coords (faster output);
@@ -150,7 +160,7 @@ See other important points below.
      SET ADJUST, SET BEEP, SET DATE, SET PASSWORD,
      SET PROMPT, SET SCREEN, SET TIME,
      SET TITLE, TROFF, TRON,
-     RESUME, ON ERROR GOTO, CLEAR
+     RESUME, ON ERROR GOTO
 ```
 
 ---
