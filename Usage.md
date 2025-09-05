@@ -126,7 +126,7 @@ msxbas2rom -x --scc program.bas
 
 Command lines below will generate the following symbols files:
 
-- **.symbol**: pasmo assembler symbol format;
+- **.symbol**: [pasmo assembler](https://pasmo.speccy.org/) symbol format;
 - **.omds**: xml format for use with the old OpenMSX standalone debugger or import in another tools;
 - **.noi**: NoICE format for use with the new OpenMSX integrated debugger.
 
