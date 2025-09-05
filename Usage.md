@@ -46,7 +46,7 @@ msxbas2rom [options] <filename.bas>`
 | -c | plain ROM compile mode (DEFAULT) |
 | -x | ASCII8 MegaROM compile mode |
 | -x --scc | Konami SCC MegaROM compile mode |
-| -s | generate symbols for OpenMSX debugger when in compile mode |
+| -s | generate [symbols](Usage#7-compile-and-generate-symbols-for-openmsx-debugger) for OpenMSX debugger when in compile mode |
 | --lin | write the MSX BASIC line numbers in the binary code |
 
 - **Path options** (optional):
@@ -123,6 +123,12 @@ msxbas2rom -x --scc program.bas
 ```
 
 ### 7. Compile and generate symbols for OpenMSX debugger
+
+Command lines below will generate the following symbols files:
+
+- **.symbol**: pasmo assembler symbol format;
+- **.omds**: xml format for use with the old OpenMSX standalone debugger or import in another tools;
+- **.noi**: NoICE format for use with the new OpenMSX integrated debugger.
 
 ```bash
 msxbas2rom -s program.bas
