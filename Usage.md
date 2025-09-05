@@ -44,8 +44,8 @@ msxbas2rom [options] <filename.bas>`
 | Option          | Description                                                                 |
 |-----------------|----------------------------------------------------------------------------|
 | -c | plain ROM compile mode (DEFAULT) |
-| -x | ASCII8 MegaROM compile mode |
-| -x --scc | Konami SCC MegaROM compile mode |
+| -x | [ASCII8 MegaROM](https://www.msx.org/wiki/MegaROM_Mappers#ASCII_8K) compile mode |
+| -x --scc | [Konami SCC MegaROM](https://www.msx.org/wiki/MegaROM_Mappers#Konami_MegaROMs_with_SCC) compile mode |
 | -s | generate [symbols](Usage#7-compile-and-generate-symbols-for-openmsx-debugger) for [OpenMSX debugger](https://openmsx.org/) when in compile mode |
 | --lin | write the MSX BASIC line numbers in the binary code |
 
