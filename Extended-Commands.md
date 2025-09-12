@@ -74,13 +74,46 @@ FILE "SPRITE.SPR"
 
 ### Data Commands
 
+#### Reading plain text files
+
 ```basic
 FILE "TEXT.TXT"
 10 CMD RESTORE 0
 20 READ L$ : PRINT L$
 30 READ L$ : PRINT L$
-40 RESTORE 0
+40 RESTORE 0   ' reposition to first line of file
 50 READ L$ : PRINT L$
+```
+
+#### Reading CSV files
+
+```basic
+FILE "DATA.CSV"
+10 CMD RESTORE 0
+20 READ S$
+30 IF S$="*" THEN END
+40 PRINT S$
+50 GOTO 20
+```
+
+#### Reading binary files (integers)
+
+```basic
+FILE "data1.bin"
+FILE "data2.bin"
+FILE "data3.bin"
+10 CMD RESTORE 0  ' 1st file resource
+15 IRESTORE 0     ' reposition to file start (byte %0)
+20 IREAD A%, B% 
+30 PRINT A%, B%
+40 CMD RESTORE 1  ' 2nd file resource
+45 IRESTORE 2     ' reposition to byte #2 
+50 IREAD A%, B% 
+60 PRINT A%, B%
+70 CMD RESTORE 2  ' 3rd file resource
+75 IRESTORE 4     ' reposition to byte #4
+80 IREAD A%, B% 
+90 PRINT A%, B%
 ```
 
 ---
