@@ -96,7 +96,7 @@ FILE "DATA.CSV"
 50 GOTO 20
 ```
 
-#### Reading binary files (integers)
+#### Reading binary files as integers
 
 ```basic
 FILE "data1.bin"
