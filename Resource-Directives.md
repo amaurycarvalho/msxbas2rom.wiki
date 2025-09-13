@@ -47,6 +47,7 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 - .AKS files are [Arkos Tracker 3](https://julien-nevo.com/at3test/index.php/download/) projects;
 - .AKM files are songs exported by Arkos Tracker 3 in minimalist format;
 - .AKX files are sound effects exported by Arkos Tracker 3;
+- Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or ODO loaders (ExecROM do not support this ROM size). On MegaROM mode the theorical limitation is around to 3200 items;
 - Check [Extended Functions](Extended-Functions) for functions that interact with resources.
 
 ---
