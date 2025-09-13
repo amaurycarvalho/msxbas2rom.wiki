@@ -146,7 +146,7 @@ See other important points below.
      - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and
        when compiled generates 48K ROMs thats can run as cartridge or in RAM
        with SofaRUN or ODO loaders (ExecROM do not support this ROM size). On MegaROM mode 
-       the theorical limitation is around to 3200 items.
+       the theorical limitation is around to 3200 resources (v0.3.3.2 and above).
 ```
 
 ---
