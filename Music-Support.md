@@ -1,6 +1,6 @@
 # Arkos Tracker Music Support
 
-MSXBAS2ROM integrates **[Arkos Tracker music](https://julien-nevo.com/at3test/index.php/download/)** directly into compiled ROMs.
+MSXBAS2ROM integrates **[Arkos Tracker music](https://www.julien-nevo.com/arkostracker/)** directly into compiled ROMs.
 
 ---
 
