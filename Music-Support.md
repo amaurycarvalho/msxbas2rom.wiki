@@ -63,7 +63,7 @@ FILE "sound_effects.akx"   ' resource 1
 ## Notes
 
 ```text
-     - Arkos Tracker 2 player use the minimalist binary file (AKM and AKX),
+     - Arkos Tracker player use the minimalist binary file (AKM and AKX),
        with songs composed to play at 50hz, exported at 0100 address, and must
        be included as the first resource in the list (AKM as 1st and AKX as 2nd);
      - PT3 player support is now deprecated, dont use it. Also, it cannot be
