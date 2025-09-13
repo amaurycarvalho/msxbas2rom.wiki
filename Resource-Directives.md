@@ -44,7 +44,7 @@ FILE "TEXT.TXT"    ' item 1 on resource list
   - Screen files can be created and exported to .SCn using [nMSXTiles](https://launchpad.net/nmsxtiles);
   - Also, image files can be converted and exported to .SCn using [MSX Screen Converter](https://msx.jannone.org/conv/).
 - .SPR files are in plain text format and can be opened by any text editor and edited by [Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html) as well;
-- .AKS files are [Arkos Tracker 3](https://julien-nevo.com/at3test/index.php/download/) projects;
+- .AKS files are [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/) projects;
 - .AKM files are songs exported by Arkos Tracker 3 in minimalist format;
 - .AKX files are sound effects exported by Arkos Tracker 3;
 - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or ODO loaders (ExecROM do not support this ROM size). On MegaROM mode the theorical limitation is around to 3200 resources (v0.3.3.2 and above);
