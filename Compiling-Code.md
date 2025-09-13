@@ -94,12 +94,12 @@ See other important points below.
 ```text
      - Minimum hardware requirements for compiled programs:
        * MSX1 machine (with ROM BIOS and ROM BASIC);
-       * 16kb of RAM for running as Cartridge without resources;
-       * 32kb of RAM for running as Cartridge with resources;
-       * 64kb of RAM for running with ExecROM (for 32kb ROMs) or ODO
-         (for 48kb ROMs) via disk driver or Caslink3/CASDuino/MSX2CAS
+       * 16K of RAM for running as Cartridge without resources;
+       * 32K of RAM for running as Cartridge with resources;
+       * 64K of RAM for running with ExecROM (for 32K ROMs) or ODO
+         (for 48K ROMs) via disk driver or Caslink3/CASDuino/MSX2CAS
          via cassete;
-       * 64kb Memory Mapper and/or MegaRAM for running with SofaRun;
+       * 64K Memory Mapper and/or MegaRAM for running with SofaRun;
        * MegaROM compiled mode needs a Memory Mapper and/or MegaRAM with
          at least the same size as the final ROM for running it in memory
          with ExecROM (note: not required for running as ASCII8 or Konami SCC
@@ -131,7 +131,7 @@ See other important points below.
        via variables) because it will be loaded into ROM (it will activate
        MegaROM mode). Ex: BLOAD "file.sc5", S;
      - DATA statements allocate space in resources page and will be compiled to
-       a 48kb ROM;
+       a 48K ROM when Plain ROM mode;
      - PRINT USING support only numerical formatting symbols (#+-.*$,^0) and
        works the same way as USING$() function. For exponential display,
        include more # in the format string until the correct value is
@@ -141,9 +141,12 @@ See other important points below.
      - Spaces on your line code, REMs and blank lines not affect compiled code
        size, but if your include it on your program it can help the compilation
        process (not need for strip spaces from your code anymore);
-     - Resources total size are limited to 16kb (for FILE directive), and
-       when compiled generates 48kb ROMs thats can run as cartridge or in RAM
-       with SofaRUN or ODO loaders (ExecROM do not support this ROM size);
+     - Compiled code on Plain ROM mode is limited to a maximum of 16K. There's no 
+       specific limitation on MegaROM mode;
+     - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and
+       when compiled generates 48K ROMs thats can run as cartridge or in RAM
+       with SofaRUN or ODO loaders (ExecROM do not support this ROM size). On MegaROM mode 
+       the theorical limitation is around to 3200 items.
 ```
 
 ---
