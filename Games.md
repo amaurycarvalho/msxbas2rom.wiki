@@ -4,6 +4,12 @@
 
 ---
 
+## 
+
+- **[Bobby is Still Going Home](https://www.msxdev.org/2025/09/18/msxdev25-01-bobby-is-still-going-home/)**  
+  A remake for MSX systems based on the original platform game released for the Atari 2600 console.  
+  [<img src="https://www.msxdev.org/wp-content/uploads/2025/09/MSXdev25_Bobbyisstillgoinghome_v1.2_001.png" width="400px"/>](https://www.msxdev.org/2025/09/18/msxdev25-01-bobby-is-still-going-home/)
+
 ## 🎮 2024 Releases
 
 - **[I-LOGIC](http://www.plattysoft.com/msx/i-logic/)**  
