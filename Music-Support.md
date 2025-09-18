@@ -66,13 +66,8 @@ More downloadable code examples can be found [here](https://github.com/amaurycar
 
 ## Notes
 
-```text
-     - Arkos Tracker player use the minimalist binary file (AKM and AKX),
-       with songs composed to play at 50hz, exported at 0100 address, and must
-       be included as the first resource in the list (AKM as 1st and AKX as 2nd);
-     - PT3 player support is now deprecated, dont use it. Also, it cannot be
-       used in concurrence with Arkos Tracker 2 player too.
-```
+- Arkos Tracker player use the minimalist binary file (AKM and AKX), with songs composed to play at 50hz, exported at 0100 address, and must be included as the first resource in the list (AKM as 1st and AKX as 2nd);
+- PT3 player support is now deprecated, dont use it. Also, it cannot be used in concurrence with Arkos Tracker 2 player too.
 
 ---
 
