@@ -24,7 +24,7 @@ FILE "sound_effects.akx"   ' resource 1
 50 END
 ```
 
-More code examples [here](https://github.com/amaurycarvalho/msxbas2rom/tree/master/test/integration/ARKTRK).
+Downloadable code examples [here](https://github.com/amaurycarvalho/msxbas2rom/tree/master/test/integration/ARKTRK).
 
 ---
 
