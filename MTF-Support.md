@@ -24,7 +24,7 @@ CMD MTF <resource number> [, <map operation> [, <x|col> [, <y|row>] ] ]
 FILE "mtf.SC4Pal"           ' 0
 
 10 SCREEN 2
-20 CMD MTF 0                ' load palette from resource 0
+20 CMD MTF 0                ' load a palette from resource 0
 ```
 
 ### Loading a tileset
@@ -33,7 +33,7 @@ FILE "mtf.SC4Pal"           ' 0
 FILE "mtf.SC4Tiles"         ' 0
 
 10 SCREEN 2
-21 CMD MTF 1                ' load tileset from resource 0
+21 CMD MTF 0                ' load a tileset from resource 0
 ```
 
 ### Loading fully screens using relative coords 
@@ -103,13 +103,10 @@ Downloadable code examples [here](https://github.com/amaurycarvalho/msxbas2rom/t
 
 ## Notes
 
-```text
-     - Arkos Tracker player use the minimalist binary file (AKM and AKX),
-       with songs composed to play at 50hz, exported at 0100 address, and must
-       be included as the first resource in the list (AKM as 1st and AKX as 2nd);
-     - PT3 player support is now deprecated, dont use it. Also, it cannot be
-       used in concurrence with Arkos Tracker 2 player too.
-```
+- MTF support works only with MSX BASIC screen modes 2 and 4;
+- You only need to include .SC4Map file into your program as a resource, because .SC4Super will be included automatically with it;
+- The compiler will convert the .SC4Map+.SC4Super files into an internal format to maximize loading speed at runtime. For this reason, the map resource will spend more ROM space than its source files original sizes combined;
+- Its almost certain that you will need to compile your program as a MegaROM format, because of the map sizes envolved. 
 
 ---
 
