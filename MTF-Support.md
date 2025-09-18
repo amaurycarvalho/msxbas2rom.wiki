@@ -10,15 +10,15 @@ MSXBAS2ROM integrates **[MSX Tile Forge](https://github.com/DamnedAngel/msx-tile
 CMD MTF <resource number> [, <map operation> [, <x|col> [, <y|row>] ] ]
 
   map operation: 
-    0=col/row screen relative coords
-    1=x/y map absolute coords
+    0 = col/row of the screen in the map (fully screens relative coords)
+    1 = x/y start of screen in the map (absolute coords)
 ```
 
 ---
 
 ## Examples
 
-### Screen relative coords 
+### Loading fully screens using relative coords 
 
 Use it when your program implement fixed screens.
 
@@ -29,10 +29,10 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 
 10 SCREEN 2
 
-20 CMD MTF 0                ' load palettes
-21 CMD MTF 1                ' load tiles
+20 CMD MTF 0                ' load palettes from resource 0
+21 CMD MTF 1                ' load tileset from resource 1
 
-30 CMD MTF 2                ' load map's 1st col and 1st row screen (0,0) with relative coords (operation=0)
+30 CMD MTF 2                ' load map's from resource 2 (1st col and 1st row screen, operation=0)
 31 A$ = INPUT$(1)
 
 40 CMD MTF 2, 0, 1          ' load map's 2nd col and 1st row screen (1,0) with relative coords (operation=0)
@@ -52,7 +52,7 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 
 ```
 
-### Screen absolute coords (use it for screens scrolls)
+### Loading any screen position from the map using absolute coords
 
 Use it when your program needs to implement screen scrolls.
 
@@ -63,11 +63,11 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 
 10 SCREEN 2, 2, 0
 20 CMD MTF 0                ' load palettes
-30 CMD MTF 1                ' load tiles
+30 CMD MTF 1                ' load tileset
 
 40 X% = 0 : Y% = 0
 
-50 CMD MTF 2, 1, X%, Y%     ' load screen started at x,y with map absolute coords (operation=1)
+50 CMD MTF 2, 1, X%, Y%     ' load screen started at x,y into the map (absolute coords, operation=1)
 
 60 K% = STICK(0) OR STICK(1)
 61 IF INKEY = 27 THEN END
