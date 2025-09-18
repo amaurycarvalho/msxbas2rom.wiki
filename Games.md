@@ -4,7 +4,7 @@
 
 ---
 
-## 
+## 🎮 2025 Releases
 
 - **[Bobby is Still Going Home](https://www.msxdev.org/2025/09/18/msxdev25-01-bobby-is-still-going-home/)**  
   A remake for MSX systems based on the original platform game released for the Atari 2600 console.  
