@@ -123,7 +123,7 @@ More downloadable code examples can be found [here](https://github.com/amaurycar
 
 - MTF support works only with MSX BASIC screen modes 2 and 4;
 - You only need to include .SC4Map file into your program as a resource, because .SC4Super will be included automatically with it;
-- The compiler will convert the .SC4Map+.SC4Super files into an internal format to maximize loading speed at runtime. For this reason, the map resource will spend more ROM space than its source files original sizes combined;
+- The compiler will convert the .SC4Map+.SC4Super files into an internal format to maximize loading speed at runtime. For this reason, the map resource will spend more ROM space than its source original files sizes combined;
 - Its almost certain that you will need to compile your program as a MegaROM format, because of the map sizes envolved. 
 
 ---
