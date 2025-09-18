@@ -42,7 +42,7 @@ Use `operation=0` (relative coords) parameter when your program implement fixed 
 
 The screens relative coords into the map works like this:
 
-<img width="758" height="492" alt="mtf_sample" src="https://github.com/user-attachments/assets/3982abb2-8c46-4f2c-bf1a-c476c6b2d6de" />
+<img width="400px" alt="mtf_sample" src="https://github.com/user-attachments/assets/3982abb2-8c46-4f2c-bf1a-c476c6b2d6de" />
 
 
 ```basic
@@ -89,7 +89,7 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 
 40 X% = 0 : Y% = 0
 
-50 CMD MTF 2, 1, X%, Y%     ' load from resource 2 the screen started at x,y from the map (absolute coords, operation=1)
+50 CMD MTF 2, 1, X%, Y%     ' load from resource 2 the screen started at x,y from the map (operation=1)
 
 60 K% = STICK(0) OR STICK(1)
 61 IF INKEY = 27 THEN END
