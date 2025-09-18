@@ -10,7 +10,7 @@ MSXBAS2ROM integrates **[MSX Tile Forge](https://github.com/DamnedAngel/msx-tile
 CMD MTF <resource number> [, <map operation> [, <x|col> [, <y|row>] ] ]
 
   map operation: 
-    0 = col/row of the screen in the map (fully screens relative coords)
+    0 = col/row of the screen in the map (relative coords)
     1 = x/y start of screen in the map (absolute coords)
 ```
 
@@ -18,9 +18,27 @@ CMD MTF <resource number> [, <map operation> [, <x|col> [, <y|row>] ] ]
 
 ## Examples
 
+### Loading a palette
+
+```basic
+FILE "mtf.SC4Pal"           ' 0
+
+10 SCREEN 2
+20 CMD MTF 0                ' load palette from resource 0
+```
+
+### Loading a tileset
+
+```basic
+FILE "mtf.SC4Tiles"         ' 0
+
+10 SCREEN 2
+21 CMD MTF 1                ' load tileset from resource 0
+```
+
 ### Loading fully screens using relative coords 
 
-Use it when your program implement fixed screens.
+Use `operation=0` (relative coords) parameter when your program implement fixed screens.
 
 ```basic
 FILE "mtf.SC4Pal"           ' 0
@@ -29,32 +47,31 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 
 10 SCREEN 2
 
-20 CMD MTF 0                ' load palettes from resource 0
+20 CMD MTF 0                ' load palette from resource 0
 21 CMD MTF 1                ' load tileset from resource 1
 
-30 CMD MTF 2                ' load map's from resource 2 (1st col and 1st row screen, operation=0)
+30 CMD MTF 2                ' load from resource 2 the first screen from the map {0,0} (operation=0)
 31 A$ = INPUT$(1)
 
-40 CMD MTF 2, 0, 1          ' load map's 2nd col and 1st row screen (1,0) with relative coords (operation=0)
+40 CMD MTF 2, 0, 1          ' load the second screen from the map {1,0} (operation=0)
 41 A$ = INPUT$(1)
 
-50 CMD MTF 2, 0, 2          ' load map's 3rd col and 1st row screen (2,0) with relative coords (operation=0)
+50 CMD MTF 2, 0, 2          ' load screen {2,0} from the map (operation=0)
 51 A$ = INPUT$(1)
 
-60 CMD MTF 2, 0, 0, 1       ' load map's 1st col and 2nd row screen (0,1) with relative coords (operation=0)
+60 CMD MTF 2, 0, 0, 1       ' load screen {0,1} (operation=0)
 61 A$ = INPUT$(1)
 
-70 CMD MTF 2, 0, 2, 1       ' load map's 3rd col and 2nd row screen (2,1) with relative coords (operation=0)
+70 CMD MTF 2, 0, 2, 1       ' load screen {2,1} (operation=0)
 71 A$ = INPUT$(1)
 
-80 CMD MTF 2, 0, 1, 2       ' load map's 2nd col and 3rd row screen (1,2) with relative coords (operation=0)
+80 CMD MTF 2, 0, 1, 2       ' load screen {1,2} from the map
 81 A$ = INPUT$(1)
-
 ```
 
 ### Loading any screen position from the map using absolute coords
 
-Use it when your program needs to implement screen scrolls.
+Use `operation=1` (absolute coords) parameter when your program needs to implement screen scrolls.
 
 ```basic
 FILE "mtf.SC4Pal"           ' 0
@@ -67,7 +84,7 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 
 40 X% = 0 : Y% = 0
 
-50 CMD MTF 2, 1, X%, Y%     ' load screen started at x,y into the map (absolute coords, operation=1)
+50 CMD MTF 2, 1, X%, Y%     ' load from resource 2 the screen started at x,y from the map (absolute coords, operation=1)
 
 60 K% = STICK(0) OR STICK(1)
 61 IF INKEY = 27 THEN END
