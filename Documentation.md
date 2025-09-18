@@ -20,6 +20,9 @@ Use the links below to dive into specific topics:
 - [Extended Functions](Extended-Functions)  
   Explore powerful functions such as `HEAP()`, `MSX()`, collision helpers, and more.
 
+- [MSX Tile Forge Support](MTF-Support)  
+  Design screen maps with MTF and use it in your program.
+
 - [Arkos Tracker Music Support](Music-Support)  
   Integrate AT music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
 
