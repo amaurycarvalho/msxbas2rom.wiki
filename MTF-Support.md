@@ -40,10 +40,15 @@ FILE "mtf.SC4Tiles"         ' 0
 
 Use `operation=0` (relative coords) parameter when your program implement fixed screens.
 
+```basic
+CMD MTF <resource number>, 0, <col>, <row>
+```
+
 The screens relative coords into the map works like this:
 
 <img width="400px" alt="mtf_sample" src="https://github.com/user-attachments/assets/3982abb2-8c46-4f2c-bf1a-c476c6b2d6de" />
 
+Code example:
 
 ```basic
 FILE "mtf.SC4Pal"           ' 0
@@ -77,6 +82,12 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 ### Loading any position from the map using absolute coords
 
 Use `operation=1` (absolute coords) parameter when your program needs to implement screen scrolls.
+
+```basic
+CMD MTF <resource number>, 1, <x>, <y>
+```
+
+Code example:
 
 ```basic
 FILE "mtf.SC4Pal"           ' 0
