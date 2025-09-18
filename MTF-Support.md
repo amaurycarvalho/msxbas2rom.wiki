@@ -112,4 +112,4 @@ More downloadable code examples can be found [here](https://github.com/amaurycar
 
 ---
 
-> 💡 Learn more in [Extended Commands](Extended-Commands).
+> 💡 Learn more in [Documentation Overview](Documentation).
