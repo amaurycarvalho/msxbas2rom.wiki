@@ -10,7 +10,7 @@ Resources are assets bundled into the ROM:
 - Screen files (*.SC2, *.SC5, *.SCn...);
 - Screen palettes, tilesets and maps (*.SC4Pal, *.SC4Tiles, *.SC4Map);
 - Sprites (*.spr);
-- Tiles (*.chr.plet5, *.clr.plet5, *.scr.plet5);
+- Packed tilesets (*.chr.plet5, *.clr.plet5, *.scr.plet5);
 - Music and sound effects (*.akm, *.akx);
 - Binary data (*.bin).
 
