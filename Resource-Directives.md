@@ -8,6 +8,7 @@ MSXBAS2ROM allows embedding and managing **external resources** in your project.
 Resources are assets bundled into the ROM:
 - Data files (*.txt, *.csv);
 - Screen files (*.SC2, *.SC5, *.SCn...);
+- Screen palettes, tilesets and maps (*.SC4Pal, *.SC4Tiles, *.SC4Map);
 - Sprites (*.spr);
 - Tiles (*.chr.plet5, *.clr.plet5, *.scr.plet5);
 - Music and sound effects (*.akm, *.akx);
@@ -47,6 +48,9 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 - .AKS files are [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/) projects;
 - .AKM files are songs exported by Arkos Tracker 3 in minimalist format;
 - .AKX files are sound effects exported by Arkos Tracker 3;
+- .SC4Pal files are palette data created with [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge);
+- .SC4Tiles files are tileset data created with MSX Tile Forge;
+- .SC4Map files are screen maps created with MSX Tile Forge;
 - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or [ODO](http://msxbanzai.tni.nl/dev/software.html) loaders (ExecROM do not support this ROM size). On MegaROM mode the theorical limitation is around to 3200 resources (v0.3.3.2 and above);
 - Check [Extended Functions](Extended-Functions) for functions that interact with resources.
 
@@ -61,3 +65,17 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 * [nMSXTiles for Linux](https://launchpad.net/nmsxtiles);
 * [nMSXTiles for Windows and macOS](https://github.com/pipagerardo/nMSXtiles);
 * [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge).
+
+---
+
+## Learn more:
+
+- [MSX Tile Forge Support](MTF-Support)  
+  Design screen maps with MTF and use it in your program.
+
+- [Tiny Sprite Support](TS-Support)
+  Design sprites easily with Tiny Sprite tool.
+
+- [Arkos Tracker Music Support](Music-Support)  
+  Integrate AT music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
+
