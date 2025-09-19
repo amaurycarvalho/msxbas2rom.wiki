@@ -136,8 +136,8 @@ More downloadable code examples can be found [here](https://github.com/amaurycar
 
 - .SPR files are in plain text format and can be opened by any text editor or edited by [Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html);
 - Use *Export Sprites* > *Export As Backup* button at Tiny Sprite tool to generate the sprite set in plain text format. Copy and paste it at your favorite plain text editor and save it using .SPR extension;
-- Use *Load Backup* button at Tiny Sprite tool to load a existing sprite set;
-- The main difference between msx1 and msx2 Tiny Sprite sprite sets are in the header after *!type* clausule. So, its easy to modify it using a text editor.
+- Use *Load Backup* button at Tiny Sprite tool to load an existing sprite set;
+- The main difference between msx1 and msx2 sprite sets are in the header after *!type* clause. So, its easy to modify it using a text editor.
 
 ---
 
