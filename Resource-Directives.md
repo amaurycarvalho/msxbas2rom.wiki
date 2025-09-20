@@ -51,7 +51,8 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 - .SC4Pal files are palette data created with [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge);
 - .SC4Tiles files are tileset data created with MSX Tile Forge;
 - .SC4Map files are screen maps created with MSX Tile Forge;
-- Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or [ODO](http://msxbanzai.tni.nl/dev/software.html) loaders (ExecROM do not support this ROM size). On MegaROM mode the theorical limitation is around to 3200 resources (v0.3.3.2 and above);
+- Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or [ODO](http://msxbanzai.tni.nl/dev/software.html) loaders (ExecROM do not support this ROM size);
+- On MegaROM mode the theorical limitation is around to 3273 resources (v0.3.3.2 and above);
 - Check [Extended Functions](Extended-Functions) for functions that interact with resources.
 
 ---
