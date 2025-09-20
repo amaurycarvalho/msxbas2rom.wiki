@@ -67,14 +67,14 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 
 * [MSXBAS2ROM](https://github.com/amaurycarvalho/msxbas2rom/);
 * [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/);
-* [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge).
+* [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge);
 * [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html).
 
 ### Additional tools recommended:
 
 * [MSX Screen Converter](https://msx.jannone.org/conv/);
 * [nMSXTiles for Linux](https://launchpad.net/nmsxtiles);
-* [nMSXTiles for Windows and macOS](https://github.com/pipagerardo/nMSXtiles);
+* [nMSXTiles for Windows and macOS](https://github.com/pipagerardo/nMSXtiles).
 
 ---
 
