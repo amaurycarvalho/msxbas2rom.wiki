@@ -40,20 +40,26 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 
 ## Notes
 - Resources are stored in ROM and accessible at runtime;
-- All .BAS files are in plain text format, so they can be opened by any text editor;
-- .SCn are MSX BASIC "BSAVE,S" native binary format;
-  - Screen files can be created and exported to .SCn using [nMSXTiles](https://launchpad.net/nmsxtiles);
-  - Also, image files can be converted and exported to .SCn using [MSX Screen Converter](https://msx.jannone.org/conv/).
-- .SPR files are in plain text format and can be opened by any text editor and edited by [Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html) as well;
-- .AKS files are [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/) projects;
-- .AKM files are songs exported by Arkos Tracker 3 in minimalist format;
-- .AKX files are sound effects exported by Arkos Tracker 3;
-- .SC4Pal files are palette data created with [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge);
-- .SC4Tiles files are tileset data created with MSX Tile Forge;
-- .SC4Map files are screen maps created with MSX Tile Forge;
 - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or [ODO](http://msxbanzai.tni.nl/dev/software.html) loaders (ExecROM do not support this ROM size);
 - On MegaROM mode the theoretical limitation is around to 3273 resources (v0.3.3.2 and above);
 - Check [Extended Functions](Extended-Functions) for functions that interact with resources.
+
+### Files types
+#### MSX BASIC program sources
+- All .BAS files are in plain text format, so they can be opened by any text editor.
+#### Screen resources
+- .SCn are MSX BASIC "BSAVE,S" native binary format;
+  - Screen files can be created and exported to .SCn using [nMSXTiles](https://launchpad.net/nmsxtiles);
+  - Also, image files can be converted and exported to .SCn using [MSX Screen Converter](https://msx.jannone.org/conv/).
+- .SC4Pal files are palette data created with [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge);
+- .SC4Tiles files are tileset data created with MSX Tile Forge;
+- .SC4Map files are screen maps created with MSX Tile Forge.
+#### Sprite resources
+- .SPR files are in plain text format and can be opened by any text editor and edited with [Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html) as well.
+#### Sound resources
+- .AKS files are [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/) projects;
+- .AKM files are songs exported by Arkos Tracker 3 in minimalist format;
+- .AKX files are sound effects exported by Arkos Tracker 3.
 
 ---
 
