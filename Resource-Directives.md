@@ -52,7 +52,7 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 - .SC4Tiles files are tileset data created with MSX Tile Forge;
 - .SC4Map files are screen maps created with MSX Tile Forge;
 - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or [ODO](http://msxbanzai.tni.nl/dev/software.html) loaders (ExecROM do not support this ROM size);
-- On MegaROM mode the theorical limitation is around to 3273 resources (v0.3.3.2 and above);
+- On MegaROM mode the theoretical limitation is around to 3273 resources (v0.3.3.2 and above);
 - Check [Extended Functions](Extended-Functions) for functions that interact with resources.
 
 ---
@@ -61,11 +61,14 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 
 * [MSXBAS2ROM](https://github.com/amaurycarvalho/msxbas2rom/);
 * [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/);
+* [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge).
+* [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html).
+
+### Additional tools recommended:
+
 * [MSX Screen Converter](https://msx.jannone.org/conv/);
-* [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html);
 * [nMSXTiles for Linux](https://launchpad.net/nmsxtiles);
 * [nMSXTiles for Windows and macOS](https://github.com/pipagerardo/nMSXtiles);
-* [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge).
 
 ---
 
