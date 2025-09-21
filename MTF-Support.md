@@ -7,11 +7,11 @@ MSXBAS2ROM integrates **[MSX Tile Forge](https://github.com/DamnedAngel/msx-tile
 ## Command syntax
 
 ```basic
-CMD MTF <resource number> [, <map operation> [, <x|col> [, <y|row>] ] ]
+CMD MTF <resource number> [, <map operation> [, <x|horizontal_col> [, <y|vertical_row>] ] ]
 
   map operation: 
-    0 = col/row of the screen in the map (relative coords)
-    1 = x/y start of screen in the map (absolute coords)
+    0 = horizontal/vertical location of the screen in the map (relative coords)
+    1 = x/y start location of the screen in the map (absolute coords)
 ```
 
 ---
@@ -36,12 +36,12 @@ FILE "mtf.SC4Tiles"         ' 0
 21 CMD MTF 0                ' load a tileset from resource 0
 ```
 
-### Loading fully screens using relative coords 
+### Loading full screens using horizontal x vertical relative coords 
 
-Use `operation=0` (relative coords) parameter when your program implement fixed screens.
+Use `operation=0` (horizontal x vertical full screens relative coords) parameter when your program implement fixed screens.
 
 ```basic
-CMD MTF <resource number>, 0, <col>, <row>
+CMD MTF <resource number>, 0, <horizontal_col>, <vertical_row>
 ```
 
 The screens relative coords into the map works like this:
@@ -121,10 +121,11 @@ More downloadable code examples can be found [here](https://github.com/amaurycar
 
 ## Notes
 
-- MTF support works only with MSX BASIC screen modes 2 and 4;
+- MTF support works only with MSX BASIC screen modes 2 and 4, with full screen size of 32 columns x 24 lines;
 - If you are only using MSX1 machines in screen mode 2, you don't need to include the .SC4Pal resource in your program. But don't worry, if you include it anyway and call `CMD MTF`, it will be ignored when running on MSX1 machines;
 - You only need to include .SC4Map file into your program as a resource, because .SC4Super will be included automatically with it;
 - The compiler will convert the .SC4Map+.SC4Super files into an internal format to maximize loading speed at runtime. For this reason, the map resource will spend more ROM space than its source original files sizes combined;
+- The theoretical maximum map size is around 510 full horizontal screens x 227 full vertical screens (totaling ~115 thousand screens), but MegaROM format limits this to around 2600 full screens;
 - Its almost certain that you will need to compile your program as a MegaROM format, because of the map sizes envolved. 
 
 ---
