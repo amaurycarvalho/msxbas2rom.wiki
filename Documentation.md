@@ -14,12 +14,6 @@ Use the links below to dive into specific topics:
 - [Resource Directives](Resource-Directives)  
   Understand how to include external files, handle assets, and manage project resources.
 
-- [Extended Commands](Extended-Commands)  
-  Discover compiler-specific commands (`SCREEN LOAD`, `CMD RESTORE`, etc.) that expand the original MSX BASIC capabilities.
-
-- [Extended Functions](Extended-Functions)  
-  Explore powerful functions such as `HEAP()`, `MSX()`, collision helpers, and more.
-
 - [MSX Tile Forge Support](MTF-Support)  
   Design screen maps with MTF and use it in your program.
 
@@ -28,6 +22,12 @@ Use the links below to dive into specific topics:
 
 - [Arkos Tracker Music Support](Music-Support)  
   Integrate AT music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
+
+- [Extended Commands](Extended-Commands)  
+  Discover compiler-specific commands (`SCREEN LOAD`, `CMD RESTORE`, etc.) that expand the original MSX BASIC capabilities.
+
+- [Extended Functions](Extended-Functions)  
+  Explore powerful functions such as `HEAP()`, `MSX()`, collision helpers, and more.
 
 - [Compiler Architecture](Compiler-Architecture)  
   A deeper look at the compiler’s internal flow and design principles.
