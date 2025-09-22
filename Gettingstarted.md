@@ -37,11 +37,11 @@ Save the file in a working folder.
 
 MSXBAS2ROM supports **4 compilation modes**:
 
-1. **Plain ROM compiled mode** *(default)* — generates a binary compiled Z80 code plain ROM for better performance (32k or 48k);
+1. **Plain ROM compiled mode** *(default)* — generates a binary compiled Z80 code plain ROM for better performance (32K or 48K);
    - ExecROM is not compatible with 48K Plain ROM mode, so use SofaRUN or [ODO](http://msxbanzai.tni.nl/dev/software.html) loaders.
-2. **ASCII8 MegaROM compiled mode** — generates a binary compiled Z80 code [MegaROM in ASCII8 format](https://www.msx.org/wiki/MegaROM_Mappers#ASCII_8K) (+128k);
-3. **Konami SCC MegaROM compiled mode** — generates a binary compiled Z80 code [MegaROM in Konami SCC format](https://www.msx.org/wiki/MegaROM_Mappers#Konami_MegaROMs_with_SCC) (+128k);
-4. **P-code mode** — generates a p-coded MSX-BASIC ROM: program remains editable and listable in MSX BASIC interpreter but it will run slower (32k or 48k).
+2. **ASCII8 MegaROM compiled mode** — generates a binary compiled Z80 code [MegaROM in ASCII8 format](https://www.msx.org/wiki/MegaROM_Mappers#ASCII_8K) (+128K, with a 2048K size limit);
+3. **Konami SCC MegaROM compiled mode** — generates a binary compiled Z80 code [MegaROM in Konami SCC format](https://www.msx.org/wiki/MegaROM_Mappers#Konami_MegaROMs_with_SCC) (+128K, with a 2048K size limit);
+4. **P-code mode** (DEPRECATED) — generates a p-coded MSX-BASIC ROM: program remains editable and listable in MSX BASIC interpreter but it will run slower (32K or 48K).
 
 ### Plain ROM compiled mode (default)
 ```bash
