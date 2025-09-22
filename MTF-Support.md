@@ -133,6 +133,7 @@ More downloadable code examples can be found [here](https://github.com/amaurycar
 - The compiler will convert the .SC4Map+.SC4Super files into an internal format to maximize loading speed at runtime. For this reason, the map resource will spend more ROM space than its source original files sizes combined;
 - The theoretical maximum map size is around 510 full horizontal screens x 227 full vertical screens (totaling ~115 thousand screens), but MegaROM format (2048K max size) limits this to around 2600 full screens;
 - Reserve the 32 to 127 tiles numbers range in your tileset bank to the ASCII table characters if you want to use `PRINT` statement. Create your own font set at this range or use [`SET FONT`](Extended-Commands#screen-tiled-mode-and-fonts-extended-commands-1) statement;
+- Pass text mode coords (0 to 31 range for x and 0 to 23 range for y) when using the `LOCATE` statement with `PRINT`;
 - Its almost certain that you will need to compile your program as a MegaROM format, because of the map sizes envolved. 
 
 ---
