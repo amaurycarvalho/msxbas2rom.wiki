@@ -41,7 +41,7 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 ## Notes
 - Resources are stored in ROM and accessible at runtime;
 - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or [ODO](http://msxbanzai.tni.nl/dev/software.html) loaders (ExecROM do not support this ROM size);
-- On MegaROM mode the theoretical limitation is around to 3273 resources (v0.3.3.2 and above);
+- On MegaROM mode, where the ROM size limit is 2048K, the theoretical limitation is around to 3273 resources (v0.3.3.2 and above);
 - Check [Extended Functions](Extended-Functions) for functions that interact with resources.
 
 ### Files types
