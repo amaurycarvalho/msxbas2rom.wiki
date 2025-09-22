@@ -48,6 +48,7 @@ The screens relative coords into the map works like this:
 
 <img width="400px" alt="mtf_sample" src="https://github.com/user-attachments/assets/3982abb2-8c46-4f2c-bf1a-c476c6b2d6de" />
 
+
 Code example:
 
 ```basic
@@ -86,6 +87,11 @@ Use `operation=1` (absolute coords) parameter when your program needs to impleme
 ```basic
 CMD MTF <resource number>, 1, <x>, <y>
 ```
+
+The screens absolute coords into the map works like this:
+
+<img width="400px" alt="mtf_sample2" src="https://github.com/user-attachments/assets/3819703c-1fa2-4372-8e6f-96d61cac0ceb" />
+
 
 Code example:
 
