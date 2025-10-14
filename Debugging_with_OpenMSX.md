@@ -102,13 +102,13 @@ The screen will be something like below:
 
 ### Setting Breakpoints
 
-You can place breakpoints on **line symbols** using "Set breakpoint" menu option:
+You can place breakpoints on **line symbols** using *Set breakpoint* menu option:
 
-<img width="295" height="173" alt="Captura de tela de 2025-10-13 21-16-57" src="https://github.com/user-attachments/assets/407964ec-9dfa-4550-90de-4f22b744a10a" />
+<img width="295" height="173" alt="Captura de tela de 2025-10-13 21-16-57" src="https://github.com/user-attachments/assets/407964ec-9dfa-4550-90de-4f22b744a10a" />  
 
 <img width="333" height="238" alt="Captura de tela de 2025-10-13 21-17-22" src="https://github.com/user-attachments/assets/61d4be0f-ddfe-4344-aec0-e7d24ea27564" />
 
-Also, you can set breakpoints on **variable memory addresses** using the "Debugger" -> "Breakpoints" -> "Editor" option:
+Also, you can set breakpoints on **variable memory addresses** using the *Debugger* → *Breakpoints* → *Editor* option:
 
 <img width="449" height="172" alt="Captura de tela de 2025-10-13 21-25-48" src="https://github.com/user-attachments/assets/82ec0d71-3ff7-47a0-a9f5-106fbe62066d" />
 
@@ -126,4 +126,4 @@ Use the `.NOI` symbols to locate the variable addresses (e.g., `VAR_A$` or `VAR_
 
 ## 🪶 Footer
 
-> 🧩 *“Empower your MSX creativity — compile fast, debug smart, and build the future of 8-bit with MSXBAS2ROM.”*
+> 🧩 *“Empower your MSX creativity — compile fast and debug smart with MSXBAS2ROM.”*
