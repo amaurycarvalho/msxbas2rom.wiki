@@ -1,4 +1,4 @@
-# Debugging MSXBAS2ROM Compiled Programs with OpenMSX Debugger
+# Debugging with OpenMSX Debugger
 
 Debugging your MSX BASIC program compiled with **MSXBAS2ROM** is possible using the **OpenMSX integrated debugger**.  
 
