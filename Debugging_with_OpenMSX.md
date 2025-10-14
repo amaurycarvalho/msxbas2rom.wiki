@@ -175,7 +175,7 @@ OpenMSX’s debugger allows cycle-level stepping by tracking the machine interna
 
 ---
 
-## 📌 See also: [Reference Guide](Documentation)
+📌 See also: [Reference Guide](Documentation)
 
 ---
 
