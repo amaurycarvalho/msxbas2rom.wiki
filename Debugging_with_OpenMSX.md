@@ -136,6 +136,8 @@ Use the `.NOI` symbols to locate the variable addresses (e.g., `VAR_A$` or `VAR_
 
 <img width="488" height="206" alt="Memory inspector" src="https://github.com/user-attachments/assets/ccd13c8f-c71e-4eb9-9f9a-3c7288dfee8f" />
 
+See [Internal Data Types](https://github.com/amaurycarvalho/msxbas2rom/wiki/Compiling-Code#internal-data-types) for more information about how to understand variables binary data.
+
 ---
 
 ## 🧩 Common debugging strategies
@@ -156,6 +158,9 @@ Since every BASIC variable has a symbol like VAR_A$ or VAR_B%, you can monitor r
 - Track changes across function calls or loops;
 - Identify overwrites or unintended data corruption.
 
+See [Internal Data Types](https://github.com/amaurycarvalho/msxbas2rom/wiki/Compiling-Code#internal-data-types) for more information about how to understand variables binary data.
+
+
 > 💡 This is especially useful for debugging string concatenations, numeric overflow, or array index errors.
 
 ### 👉 Timing & Performance Checkpoints
@@ -167,6 +172,10 @@ OpenMSX’s debugger allows cycle-level stepping by tracking the machine interna
 - Identify “heavy” BASIC lines that produce large instruction blocks.
 
 > 💡 Document useful symbol patterns in your game’s internal wiki (e.g. where main loop starts, where player state lives), so it will be easier to track them.
+
+---
+
+## 📌 See also: [Reference Guide](Documentation)
 
 ---
 
