@@ -1,6 +1,6 @@
 # Debugging with OpenMSX Debugger
 
-Debugging your MSX BASIC program compiled with **MSXBAS2ROM** is possible using the **OpenMSX integrated debugger**.  
+Debugging your MSX BASIC program compiled with **MSXBAS2ROM** is possible using the **[OpenMSX](https://openmsx.org/) integrated debugger** ([release 20.0+](https://github.com/openMSX/openMSX/releases)).  
 
 Although you cannot debug the BASIC source directly, you can debug the **generated assembly binary code** — allowing you to track execution, inspect variables, and set breakpoints with symbolic information.
 
