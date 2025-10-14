@@ -29,6 +29,9 @@ Use the links below to dive into specific topics:
 - [Extended Functions](Extended-Functions)  
   Explore powerful functions such as `HEAP()`, `MSX()`, collision helpers, and more.
 
+- [Debugging with OpenMSX Debugger](Debugging_with_OpenMSX)  
+  Debugging your MSX BASIC program compiled with MSXBAS2ROM.
+
 - [Compiler Architecture](Compiler-Architecture)  
   A deeper look at the compiler’s internal flow and design principles.
 
