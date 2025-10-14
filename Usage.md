@@ -136,6 +136,8 @@ msxbas2rom -x -s program.bas
 msxbas2rom -x -s --scc program.bas
 ```
 
+Learn more about debugging your MSX-BASIC program [here](Debugging_with_OpenMSX).
+
 ---
 
 ## 📚 Next Steps
