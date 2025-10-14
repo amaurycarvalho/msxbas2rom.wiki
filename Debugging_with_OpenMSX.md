@@ -1,8 +1,8 @@
 # Debugging with OpenMSX Debugger
 
-Debugging your MSX BASIC program compiled with **MSXBAS2ROM** is possible using the **[OpenMSX](https://openmsx.org/) integrated debugger** ([release 20.0+](https://github.com/openMSX/openMSX/releases)).  
+Debugging your MSX BASIC program compiled with **MSXBAS2ROM** is possible using the **[OpenMSX](https://openmsx.org/) integrated debugger** ([release 20.0+](https://github.com/openMSX/openMSX/releases)).
 
-Although you cannot debug the BASIC source directly, you can debug the **generated assembly binary code** — allowing you to track execution, inspect variables, and set breakpoints with symbolic information.
+> 📄 Although you cannot debug the BASIC source directly, you can debug the **generated assembly binary code** — allowing you to track execution, inspect variables, and set breakpoints with symbolic information.
 
 ---
 
@@ -136,7 +136,7 @@ Use the `.NOI` symbols to locate the variable addresses (e.g., `VAR_A$` or `VAR_
 
 <img width="488" height="206" alt="Memory inspector" src="https://github.com/user-attachments/assets/ccd13c8f-c71e-4eb9-9f9a-3c7288dfee8f" />
 
-> See [Internal Data Types](https://github.com/amaurycarvalho/msxbas2rom/wiki/Compiling-Code#internal-data-types) for more information about how to understand variables binary data.
+> 📄 See [Internal Data Types](https://github.com/amaurycarvalho/msxbas2rom/wiki/Compiling-Code#internal-data-types) for more information about how to understand variables binary data.
 
 ---
 
@@ -160,8 +160,8 @@ Since every BASIC variable has a symbol like VAR_A$ or VAR_B%, you can monitor r
 
 
 
-> 💡 This is especially useful for debugging string concatenations, numeric overflow, or array index errors.
-> See [Internal Data Types](https://github.com/amaurycarvalho/msxbas2rom/wiki/Compiling-Code#internal-data-types) for more information about how to understand variables binary data.
+> 💡 This is especially useful for debugging string concatenations, numeric overflow, or array index errors.  
+> 📄 See [Internal Data Types](https://github.com/amaurycarvalho/msxbas2rom/wiki/Compiling-Code#internal-data-types) for more information about how to understand variables binary data.
 
 ### 👉 Timing & Performance Checkpoints
 
