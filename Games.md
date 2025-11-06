@@ -6,6 +6,10 @@
 
 ## 🎮 2025 Releases
 
+- **[Flappy Patastrato](https://www.msxdev.org/2025/11/01/msxdev25-16-flappy-patastrato/)**  
+  Navigate the quirky Patastrato creature through challenging obstacles. It’s straightforward and fun, much like the creature itself.  
+  [<img src="https://www.msxdev.org/wp-content/uploads/2025/10/MSXdev25_FlappyPatastrato_v1.0_0000.png" width="400px"/>](https://www.msxdev.org/2025/11/01/msxdev25-16-flappy-patastrato/)
+
 - **[Bobby is Still Going Home](https://www.msxdev.org/2025/09/18/msxdev25-01-bobby-is-still-going-home/)**  
   A remake for MSX systems based on the original platform game released for the Atari 2600 console.  
   [<img src="https://www.msxdev.org/wp-content/uploads/2025/09/MSXdev25_Bobbyisstillgoinghome_v1.2_001.png" width="400px"/>](https://www.msxdev.org/2025/09/18/msxdev25-01-bobby-is-still-going-home/)
