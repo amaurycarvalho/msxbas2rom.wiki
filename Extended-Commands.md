@@ -299,18 +299,18 @@ FILE "data3.bin"
 
   Set/Get sprite color 
 
-    SET SPRITE COLOR <n>, <8 integers buffer array>
-    GET SPRITE COLOR <n>, <8 integers buffer array>
+    SET SPRITE COLOR <n>, <8 integers color buffer array>
+    GET SPRITE COLOR <n>, <8 integers color buffer array>
         10 DIM CB%(7)
         20 GET SPRITE COLOR 0, CB%
         30 SET SPRITE COLOR 1, CB%
         
   Set/Get sprite pattern
 
-    SET SPRITE PATTERN <n>, <16 integers buffer array>
-    GET SPRITE PATTERN <n>, <16 integers buffer array>
+    SET SPRITE PATTERN <n>, <16 integers pattern buffer array>
+    GET SPRITE PATTERN <n>, <16 integers pattern buffer array>
       Example: 
-        10 DIM PB%(7)
+        10 DIM PB%(3,3)
         20 GET SPRITE PATTERN 0, PB%
         30 SET SPRITE PATTERN 1, PB%
 
