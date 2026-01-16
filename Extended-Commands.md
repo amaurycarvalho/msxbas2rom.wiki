@@ -301,6 +301,7 @@ FILE "data3.bin"
 
     SET SPRITE COLOR <n>, <8 integers color buffer array>
     GET SPRITE COLOR <n>, <8 integers color buffer array>
+      Example: 
         10 DIM CB%(7)
         20 GET SPRITE COLOR 0, CB%
         30 SET SPRITE COLOR 1, CB%
