@@ -286,6 +286,7 @@ FILE "data3.bin"
 ```
 
 ### Sprite Extended Commands
+> See a more detailed example for SET/GET SPRITE [here](https://github.com/amaurycarvalho/msxbas2rom/blob/master/test/integration/GRAPH/test94.bas) and [here](https://github.com/amaurycarvalho/msxbas2rom/blob/master/test/integration/GRAPH/test96.bas).
 
 ```text
   Load a TinySprite (msx.jannone.org) compatible resource (.SPR)
@@ -296,13 +297,22 @@ FILE "data3.bin"
     - Use with sprite parameter size 2 or 3 on SCREEN statement;
     - You can use, alternatively: BLOAD "file.spr",S
 
-  Set sprite color (msx2)
+  Set/Get sprite color 
 
-    SET SPRITE COLOR <n>, (<fc0>,...,<fc15>)
+    SET SPRITE COLOR <n>, <8 integers buffer array>
+    GET SPRITE COLOR <n>, <8 integers buffer array>
+        10 DIM CB%(7)
+        20 GET SPRITE COLOR 0, CB%
+        30 SET SPRITE COLOR 1, CB%
+        
+  Set/Get sprite pattern
 
-  Set sprite pattern for a quadrant
-
-    SET SPRITE PATTERN <n>, <q:0-3>, (<l0>,...,<l7>)
+    SET SPRITE PATTERN <n>, <16 integers buffer array>
+    GET SPRITE PATTERN <n>, <16 integers buffer array>
+      Example: 
+        10 DIM PB%(7)
+        20 GET SPRITE PATTERN 0, PB%
+        30 SET SPRITE PATTERN 1, PB%
 
   Flip a sprite pattern
 
@@ -313,6 +323,7 @@ FILE "data3.bin"
     SET SPRITE ROTATE <n>, <dir: 0=left, 1=right, 2=180 degrees>
 
 ```
+
 
 ### Data Commands
 
