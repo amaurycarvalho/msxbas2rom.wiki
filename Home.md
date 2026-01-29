@@ -77,6 +77,8 @@ If you enjoy MSXBAS2ROM, consider helping sustain its development:
 - [CATARSE.ME](https://www.catarse.me/msxbas2rom_msx_basic_compiler_21ec);
 - **Brazilian PIX**: contact me by email for more information.
 
+Follow me on [LinkedIn](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=amaurycarvalho).
+
 ---
 
 ## 📜 License
