@@ -88,9 +88,9 @@ For advanced options, see the [Usage Guide](Usage).
 | BASIC Type | Example | Internal Representation | Range | Notes |
 |-------------|----------|--------------------------|-------|-------|
 | **Integer** (`%`) | `A% = 42` | 16-bit signed integer | `-32768` to `+32767` | Fastest type; ideal for counters, indexes, logic control |
-| **Single** (`#`) | `A# = 3.1415` | 24-bit IEEE-like real | about 4.5 digits | Used for precise math operations; slower |
-| **Double** (`!`) | `A! = 3.1415` | — | — | Same as Single; Double precision is not available. |
-| **String** (`$`) | `A$ = "HELLO"` | 1 byte length + 255 bytes data | 0-255 characters | Sequences of ASCII characters; flexible but heavier |
+| **Single** (`!`) | `A! = 3.1415` | 24-bit IEEE-like real | about 4.5 digits | Used for precise math operations; slower |
+| **Double** (`#`) | `A# = 3.1415` | — | — | Same as Single; Double precision is not available. |
+| **String** (`$`) | `A$ = "HELLO"` | 1 byte length + 255 bytes data | 0-255 characters | Sequences of ASCII characters (pascal style); flexible but heavier |
 | **Array** | `DIM A(10)` or `DIM B$(5)` | Linear contiguous memory structures | RAM available space | Supports both numeric and string arrays; 2 dimension only |
 
 📝 Notes:
