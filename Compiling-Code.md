@@ -97,7 +97,7 @@ For advanced options, see the [Usage Guide](Usage).
 
 - **Integers** are 16-bit signed values stored in little-endian order (`LSB + MSB`). This type is optimized for speed and memory efficiency, being the default choice for most arithmetic and control structures;
 - **Single** and **Double** are floating numbers in a [special format 3-byte value](https://www.msx.org/wiki/Category:X-BASIC#Floating_points). It's accuracy is about 4.5 digits. Double precision is not available. Slower than integers due to floating-point math library calls. Prefer integer arithmetic for loops and counters when possible;
-- **Strings** store sequences of ASCII characters. Use short, fixed-length strings when possible. Avoid heavy concatenations inside loops;
+- **Strings** store sequences of ASCII characters (pascal style). Use short, fixed-length strings when possible. Avoid heavy concatenations inside loops;
 - **Arrays** are linear contiguous memory structures, with each element represented by the base type (integer, float, or string).
 
 ---
