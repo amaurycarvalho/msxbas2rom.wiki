@@ -1,4 +1,4 @@
-# MSXBAS2ROM -- VSCode Integration Guide
+# VSCode Integration Guide
 
 This document describes how to integrate **MSXBAS2ROM** development with
 **Visual Studio Code** using:
@@ -337,5 +337,5 @@ development**.
 
 ------------------------------------------------------------------------
 
-📌 See also: [Debugging with OpenMSX](Debugging_with_OpenMSX) and [Reference Guide](Documentation)
+📌 See also: [Debugging with OpenMSX](Debugging_with_OpenMSX) and [Reference Guide](Documentation).
 
