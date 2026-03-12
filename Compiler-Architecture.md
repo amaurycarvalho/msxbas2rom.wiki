@@ -364,8 +364,4 @@ https://github.com/amaurycarvalho/msxbas2rom/blob/master/doc/Architectural%20mod
 
 ------------------------------------------------------------------------
 
-📌 See also:
-
--   Resource Directives\
--   Extended Commands\
--   Extended Functions
+📌 See also [Resource Directives](Resource-Directives), [Extended Commands](Extended-Commands) and [Extended Functions](Extended-Functions).
