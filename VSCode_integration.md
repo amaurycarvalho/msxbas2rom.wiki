@@ -46,12 +46,12 @@ Recommended project layout:
     project/
     │
     ├── program.bas
-    ├── Makefile
-    ├── debug.tcl
-    │
     ├── program.rom
     ├── program.noi
     │
+    ├── Makefile
+    ├── debug.tcl
+    ├── .gitignore
     └── .vscode/
         └── tasks.json
 
@@ -84,13 +84,13 @@ EMULATOR=openmsx
 all: $(ROM)
 
 $(ROM): $(BAS)
-    $(COMPILER) $(BAS) -a -s
+	$(COMPILER) $(BAS) -a --noi
 
 test: $(ROM) $(NOI)
-    $(EMULATOR) -cart $(ROM) -script debug.tcl
+	$(EMULATOR) -cart $(ROM) -script debug.tcl
 
 clean:
-    rm -f *.rom *.noi
+	rm -f *.rom *.noi
 ```
 
 ## Explanation
@@ -115,6 +115,17 @@ Which generates:
 Launches the emulator:
 
     openmsx -cart program.rom -script debug.tcl
+
+## Example .gitignore
+
+```
+# binaries and symbols
+.rom
+.noi
+.omds
+.symbol
+.cdb
+```
 
 ------------------------------------------------------------------------
 
