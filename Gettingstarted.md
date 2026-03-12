@@ -94,6 +94,8 @@ Copy the ROM file to an SD card or storage device supported by your MSX setup an
   - Use **ASCII8 MegaROM compiled mode** for larger projects;
   - Use **Konami SCC MegaROM compiled mode** for projects that need native SCC support.
 
+See [Compiler Architecture](Compiler-Architecture) for more information.
+
 ---
 
 ## 📚 Next Steps
