@@ -193,11 +193,11 @@ Example compiler output:
 
 The matcher extracts:
 
-  Field     Value
-  --------- --------------------
-  file      test1.bas
-  line      5
-  message   FOR without a NEXT
+| Field   | Value |
+|---------|--------------------|
+| file    | test1.bas |
+| line    | 5 |
+| message | FOR without a NEXT |
 
 VSCode will highlight the error in the editor automatically.
 
