@@ -186,4 +186,4 @@ See other important points below.
 
 ---
 
-📌 See also [Resource Directives](Resource-Directives), [Extended Commands](Extended-Commands) and [Extended Functions](Extended-Functions).
+📌 See also [Compiler Architecture](Compiler-Architecture), [Resource Directives](Resource-Directives), [Extended Commands](Extended-Commands) and [Extended Functions](Extended-Functions).
