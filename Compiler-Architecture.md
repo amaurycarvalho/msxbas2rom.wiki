@@ -262,20 +262,13 @@ execution.
 
 ### Description
 
-**Page 0**\
-Contains system BIOS and optional user resources such as tile maps or
-game data.
-
-**Page 1**\
-Contains the runtime kernel required for executing compiled BASIC
-programs.
-
-**Page 2**\
-Stores the compiled program code and boot loader responsible for
-starting the application.
-
-**Page 3**\
-Represents RAM used for runtime execution including variables and stack.
+- **Page 0**: Contains system BIOS and optional user resources such as tile maps or
+game data;
+- **Page 1**: Contains the runtime kernel required for executing compiled BASIC
+programs;
+- **Page 2**: Stores the compiled program code and boot loader responsible for
+starting the application;
+- **Page 3**: Represents RAM used for runtime execution including variables and stack.
 
 ------------------------------------------------------------------------
 
