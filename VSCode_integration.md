@@ -90,7 +90,7 @@ test: $(ROM) $(NOI)
 	$(EMULATOR) -cart $(ROM) -script debug.tcl
 
 clean:
-	rm -f *.rom *.noi
+	rm -f *.rom *.noi *.omds *.symbol *.cdb
 ```
 
 ## Explanation
