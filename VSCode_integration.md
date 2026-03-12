@@ -124,9 +124,8 @@ VSCode uses **tasks.json** to run build and test commands.
 
 This allows:
 
--   build via **Ctrl+Shift+B**
--   problem highlighting
--   quick emulator launch
+-   build via **Ctrl+Shift+B** with problem highlighting
+-   test via **Ctrl+Shift+T** with quick emulator launch
 
 ------------------------------------------------------------------------
 
