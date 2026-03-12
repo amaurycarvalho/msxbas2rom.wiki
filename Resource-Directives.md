@@ -89,3 +89,5 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 - [Arkos Tracker Music Support](Music-Support)  
   Integrate AT music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
 
+- [Compiler Architecture](Compiler-Architecture)
+
