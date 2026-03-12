@@ -1,15 +1,16 @@
 # Compiler Architecture
 
+> MSXBAS2ROM was designed to transform MSX BASIC programs into optimized
+Z80 machine code while maintaining strong compatibility with the MSX
+BASIC environment and ecosystem.
+
 This document describes the **internal architecture** of the
 **MSXBAS2ROM** compiler and the structure of the ROM images it
-produces.\
+produces.
+
 The goal is to provide a clear overview of how a BASIC source file is
 transformed into a bootable MSX ROM cartridge and how the generated
 program is organized in memory.
-
-MSXBAS2ROM was designed to transform MSX BASIC programs into optimized
-Z80 machine code while maintaining strong compatibility with the MSX
-BASIC environment and ecosystem.
 
 ------------------------------------------------------------------------
 
