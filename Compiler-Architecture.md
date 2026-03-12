@@ -306,7 +306,13 @@ into the address space.
     |----------------------------------------------------|
     | Segments 0 (8K) and 1 (8K)                         |
     |                                                    |
-    | Runtime Kernel                                     |
+    | COMPILER RUNTIME KERNEL                            |
+    |   ├─ MSX Boot Loader                               |
+    |   ├─ General Support Routines                      |
+    |   ├─ Tiny Sprite Support                           |
+    |   ├─ MSX Tile Forge Support                        |
+    |   ├─ Arkos Tracker Support                         |
+    |   └─ Floating Point Math Pack                      |
     +----------------------------------------------------+
 
     +----------------------------------------------------+
