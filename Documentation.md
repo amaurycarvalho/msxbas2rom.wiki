@@ -30,7 +30,7 @@ Use the links below to dive into specific topics:
   Explore powerful functions such as `HEAP()`, `MSX()`, collision helpers, and more.
 
 - [VSCode integration](VSCode_integration)  
-  Brings a **modern development workflow** to your MSX BASIC project.
+  Brings a modern development workflow to your MSX BASIC project.
 
 - [Debugging with OpenMSX Debugger](Debugging_with_OpenMSX)  
   Debugging your MSX BASIC program compiled with MSXBAS2ROM.
