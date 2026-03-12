@@ -357,10 +357,7 @@ This enables:
 
 # Additional Resources
 
-For more detailed architectural information see:
-
-**Architectural Model:**\
-https://github.com/amaurycarvalho/msxbas2rom/blob/master/doc/Architectural%20model.pdf
+See [compiler process flow model](https://github.com/amaurycarvalho/msxbas2rom/blob/master/doc/Architectural%20model.pdf) for more detailed information.
 
 ------------------------------------------------------------------------
 
