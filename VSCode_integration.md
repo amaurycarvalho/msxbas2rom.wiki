@@ -28,11 +28,11 @@ The development workflow becomes:
 
 Artifacts produced during compilation:
 
-  File     Purpose
-  -------- --------------------------
-  `.rom`   Compiled MSX ROM
-  `.noi`   Symbol/debug information
-  `.bas`   Original BASIC source
+| File | Purpose |
+|--------|--------------------------|
+| `.rom` | Compiled MSX ROM |
+| `.noi` | Symbol/debug information |
+| `.bas` | Original BASIC source |
 
 The `.noi` file allows the debugger in **openMSX** to map addresses to
 labels and symbols.
