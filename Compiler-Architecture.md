@@ -24,3 +24,8 @@ See more at [Architectural Model](https://github.com/amaurycarvalho/msxbas2rom/b
 - Cross-platform CLI tool (Linux, Windows and macOS);
 - Expandability via new directives and commands;
 - Speed.
+
+---
+
+📌 See also [Resource Directives](Resource-Directives), [Extended Commands](Extended-Commands) and [Extended Functions](Extended-Functions).
+
