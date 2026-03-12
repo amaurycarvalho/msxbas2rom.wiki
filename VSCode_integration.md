@@ -307,7 +307,9 @@ Runs:
 
 ### 2 Run in Emulator
 
-    Tasks: Run Task → test or **Ctrl+Shift+T**
+    Ctrl+Shift+T
+    or
+    Tasks: Run Task → test 
 
 Which runs:
 
