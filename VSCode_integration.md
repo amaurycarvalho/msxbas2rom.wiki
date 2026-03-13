@@ -1,14 +1,12 @@
 # VSCode Integration Guide
 
-This document describes how to integrate **MSXBAS2ROM** development with
-**Visual Studio Code** using:
+This document describes how to integrate **MSXBAS2ROM** development with **Visual Studio Code** using:
 
--   **Makefile**
--   **VSCode tasks.json**
--   **openMSX debug automation using Tcl scripts**
+-   `Makefile` for compiling process;
+-   **VSCode** `tasks.json` and `launch.json`;
+-   **openMSX** debug automation using `debug.tcl` script.
 
-This setup allows a streamlined workflow for compiling, running, and
-debugging MSX BASIC programs converted to ROM using **MSXBAS2ROM**.
+This setup allows a streamlined workflow for compiling, running, and debugging MSX BASIC programs converted to ROM using **MSXBAS2ROM**.
 
 ------------------------------------------------------------------------
 
@@ -34,8 +32,7 @@ Artifacts produced during compilation:
 | `.noi` | Symbol/debug information |
 | `.bas` | Original BASIC source |
 
-The `.noi` file allows the debugger in **openMSX** to map addresses to
-labels and symbols.
+The `.noi` file allows the debugger in **openMSX** to map addresses to labels and symbols.
 
 ------------------------------------------------------------------------
 
@@ -53,6 +50,7 @@ Recommended project layout:
     ├── debug.tcl
     ├── .gitignore
     └── .vscode/
+        ├── launch.json
         └── tasks.json
 
 ------------------------------------------------------------------------
@@ -64,6 +62,7 @@ The Makefile controls the build pipeline and emulator execution.
 Targets included:
 
 -   `all` → compile BASIC into ROM
+-   `run` → launch emulator
 -   `test` → launch emulator with debugging
 -   `clean` → remove generated files
 
@@ -81,15 +80,20 @@ EMULATOR := openmsx
 ROM := $(firstword $(wildcard $(BASE)*.rom))
 NOI := $(BASE).noi
 
-.PHONY: all clean test
+.PHONY: all clean run test
 
 all:
 	$(COMPILER) $(BAS) -a --noi
 
-test:
+run: all 
 	@ROM_FILE=$$(ls $(BASE)*.rom | head -n 1); \
 	echo "Running $$ROM_FILE"; \
-	$(EMULATOR) -cart $$ROM_FILE -script debug.tcl
+	exec $(EMULATOR) -cart $$ROM_FILE
+
+test: all
+	@ROM_FILE=$$(ls $(BASE)*.rom | head -n 1); \
+	echo "Debugging $$ROM_FILE"; \
+	exec $(EMULATOR) -cart $$ROM_FILE -script debug.tcl
 
 clean:
 	rm -f *.rom *.noi *.omds *.symbol *.cdb
@@ -103,7 +107,7 @@ clean:
 
 Runs:
 
-    msxbas2rom program.bas -a -s
+    msxbas2rom program.bas -a --noi
 
 Which generates:
 
@@ -118,7 +122,11 @@ Launches the emulator:
 
     openmsx -cart program.rom -script debug.tcl
 
-## Example .gitignore
+------------------------------------------------------------------------
+
+# Git repositories
+
+Example `.gitignore` for using with git repositories.
 
 ```
 # binaries and symbols
@@ -133,22 +141,17 @@ Launches the emulator:
 
 # VSCode Integration
 
-VSCode uses **tasks.json** to run build and test commands.
+VSCode uses **tasks.json** and **launch.json** to run build and test commands.
 
 This allows:
 
 -   build via **Ctrl+Shift+B** with problem highlighting
--   test via **Ctrl+Shift+T** with quick emulator launch
+-   run via **F5** with quick emulator launch
+-   test via **Ctrl+Shift+T** with quick emulator launch for debugging
 
 ------------------------------------------------------------------------
 
-# tasks.json
-
-Location:
-
-    .vscode/tasks.json
-
-## Example configuration
+# .vscode/tasks.json
 
 ``` json
 {
@@ -188,6 +191,23 @@ Location:
         "isDefault": true
       },
       "problemMatcher": []
+    }
+  ]
+}
+```
+
+# .vscode/launch.json
+
+``` json
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "make run; exit",
+      "cwd": "${workspaceFolder}"
     }
   ]
 }
@@ -262,47 +282,31 @@ set rom [file rootname $noi_file]
 
 puts "ROM base name: $rom"
 
-puts "Loading debug symbols..."
-debug load_symbols $noi_file
+proc load_symbols {} {
+    global noi_file
 
-puts "Setting initial breakpoint..."
-debug set_bp START_PGM
+    puts "Loading debug symbols: $noi_file"
+    debug symbols load $noi_file NoICE
 
-debug show
+    # resolve symbol
+    if {[catch {debug symbols lookup -name START_PGM} result]} {
+        puts "Symbol START_PGM not found."
+        return
+    }
 
-puts "Debugger ready."
+    # extract address
+    set entry [lindex $result 0]
+    set addr [dict get $entry value]
+    
+    puts "Setting breakpoint at start of the program: $addr"
+    debug breakpoint create -address $addr
+
+    puts "Debugger ready."
+}
+
+# run after emulator startup
+after 1000 load_symbols
 ```
-
-------------------------------------------------------------------------
-
-# Useful openMSX Debug Commands
-
-### Breakpoint
-
-    debug set_bp ADDRESS
-
-Example:
-
-    debug set_bp 0x4010
-    debug set_bp START_PGM
-    debug set_bp END_PGM
-
-### Continue execution
-
-    debug cont
-
-### Step instruction
-
-    debug step
-
-### Remove breakpoint
-
-    debug remove_bp ID
-
-### Read memory
-
-    debug read memory 0x8000
-    debug read memory VAR_CURSEGM
 
 ------------------------------------------------------------------------
 
@@ -310,33 +314,9 @@ Example:
 
 Typical cycle during development:
 
-### 1 Compile
-
-    Ctrl+Shift+B
-
-Runs:
-
-    make all
-
-### 2 Run in Emulator
-
-    Ctrl+Shift+T
-    or
-    Tasks: Run Task → test 
-
-Which runs:
-
-    make test
-
-### 3 Emulator starts with debugger
-
-    openmsx -cart program.rom -script debug.tcl
-
-Symbols from `.noi` are loaded automatically.
-
-------------------------------------------------------------------------
-
-# Advantages of this Setup
+1. Compile: Ctrl+Shift+B
+2. Run: F5
+3. Test debugging: Ctrl+Shift+T
 
 This integration provides:
 
@@ -346,8 +326,7 @@ This integration provides:
 -   debugger automation
 -   reproducible builds
 
-It brings a **modern development workflow** to **MSX BASIC ROM
-development**.
+It brings a **modern development workflow** to **MSX BASIC ROM development**.
 
 ------------------------------------------------------------------------
 
