@@ -2,7 +2,7 @@
 
 This document describes how to integrate **MSXBAS2ROM** development with **Visual Studio Code** using:
 
--   `Makefile` for compiling process;
+-   `Makefile` for using with **make** tool;
 -   **VSCode** `tasks.json` and `launch.json`;
 -   **openMSX** debug automation using `debug.tcl` script;
 -   `.gitignore` for using with **git** repositories.
