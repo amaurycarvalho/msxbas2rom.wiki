@@ -4,7 +4,8 @@ This document describes how to integrate **MSXBAS2ROM** development with **Visua
 
 -   `Makefile` for compiling process;
 -   **VSCode** `tasks.json` and `launch.json`;
--   **openMSX** debug automation using `debug.tcl` script.
+-   **openMSX** debug automation using `debug.tcl` script;
+-   `.gitignore` for using with **git** repositories.
 
 This setup allows a streamlined workflow for compiling, running, and debugging MSX BASIC programs converted to ROM using **MSXBAS2ROM**.
 
