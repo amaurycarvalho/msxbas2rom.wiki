@@ -6,7 +6,7 @@ There are three different approaches available. Choose the one that best fits yo
 
 ## 1. Using the `--vscode` Compiler Parameter (Recommended)
 
-When running MSXBAS2ROM with the `--vscode` parameter, a .vscode/ folder is automatically generated in the current directory. This folder contains a ready-to-use configuration for building, running, and debugging your project using the openMSX emulator.
+When running MSXBAS2ROM with the `--vscode` parameter, a `.vscode/` folder is automatically generated in the current directory. This folder contains a ready-to-use configuration for building, running, and debugging your project using the `openMSX` emulator.
 
 ### Example
 
