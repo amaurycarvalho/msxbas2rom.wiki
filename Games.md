@@ -4,6 +4,20 @@
 
 ---
 
+## 🎮 2026 Releases
+
+- **[Calebe Adventure](https://www.msxdev.org/2026/03/16/msxdev25-42-calebe-adventure/)**  
+  In Calebe adventure, Baron Buuu-hahaha stole Paulo’s MSX collection and hid it in his castle. Paulo needs your help to recover it!  
+  [<img src="https://www.msxdev.org/wp-content/uploads/2026/03/MSXdev25_CalebeAdventure_v1.2_000.png" width="400px"/>](https://www.msxdev.org/2026/03/16/msxdev25-42-calebe-adventure/)
+
+- **[Toxic Tubes](https://www.msxdev.org/2026/03/15/msxdev25-41-toxic-tubes/)**  
+  Chemicals are fascinating – combine them and a reaction is bound to happen, for better or worse.  
+  [<img src="https://www.msxdev.org/wp-content/uploads/2026/03/msxdev25_toxictubes_v1.0-0000.png" width="400px"/>](https://www.msxdev.org/2026/03/15/msxdev25-41-toxic-tubes/)
+
+- **[Master Mind](https://www.msxdev.org/2026/01/05/msxdev25-22-master-mind/)**  
+  We might not had Wordle on the 80s, but we did had Master Mind, and it was quite popular. It is only logical that we get a MSX version of it.  
+  [<img src="https://www.msxdev.org/wp-content/uploads/2026/01/MSXdev25_MasterMind_v1.0_000.png" width="400px"/>](https://www.msxdev.org/2026/01/05/msxdev25-22-master-mind/)
+
 ## 🎮 2025 Releases
 
 - **[Flappy Patastrato](https://www.msxdev.org/2025/11/01/msxdev25-16-flappy-patastrato/)**  
