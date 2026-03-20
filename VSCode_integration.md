@@ -14,6 +14,8 @@ When running MSXBAS2ROM with the `--vscode` parameter, a `.vscode/` folder is au
 msxbas2rom --vscode
 ```
 
+_Note: don't forget to check and configure the correct openMSX emulator installation path in the generated `.vscode/tasks.json` file._
+
 ### Available Features in VSCode
 
 - Compile: `Ctrl+Shift+B`;
