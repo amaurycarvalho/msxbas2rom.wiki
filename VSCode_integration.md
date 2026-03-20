@@ -2,37 +2,44 @@
 
 This document describes how to integrate **MSXBAS2ROM** development with **Visual Studio Code**.
 
-You can do it in 3 ways, see below.
+There are three different approaches available. Choose the one that best fits your workflow.
 
-## 1. Via compiler `--vscode` parameter
+## 1. Using the `--vscode` Compiler Parameter (Recommended)
 
-When you use `--vscode` parameter on MSXBAS2ROM a `.vscode/` folder will be created at current path with a basic configuration that allows you to compile and run your code (openMSX emulator support only) inside VSCode.
+When running MSXBAS2ROM with the `--vscode` parameter, a .vscode/ folder is automatically generated in the current directory. This folder contains a ready-to-use configuration for building, running, and debugging your project using the openMSX emulator.
 
-Example:
+### Example
 
 ```
 msxbas2rom --vscode
 ```
 
-Features enabled on VSCode:
+### Available Features in VSCode
 
-- Compile: Ctrl+Shift+B
-- Run on emulator: Ctrl+Shift+T
-- Debug on emulator: F5
+- Compile: `Ctrl+Shift+B`;
+- Run in emulator: `Ctrl+Shift+T`;
+- Debug in emulator: `F5`.
 
-When you activate debug feature, the VSCode script will create Z80 breakpoints for each MSX-BASIC line on the openMSX emulator, so you can run it there step by step. 
+### Debugging Behavior
 
-## 2. Setting it up manually
+When debugging is started, the VSCode integration automatically maps each MSX-BASIC line to corresponding Z80 breakpoints inside the emulator. This allows you to:
 
-You can write your own setup on VSCode.
+- Step through execution line-by-line (Z80 assembly);
+- Inspect program flow in detail;
+- Debug your compiled code directly within openMSX.
 
-See [here](msxbas2rom_vscode_manual_setup) for details.
+## 2. Manual Setup
 
-## 3. Via a VSCode extension
+If you prefer full control over your environment, you can configure VSCode manually.
 
-The best way to debug your MSX-BASIC code compiled with MSXBAS2ROM is using a VSCode specialized extension.
+Detailed instructions are available here:
+👉 [Manual Setup Guide](msxbas2rom_vscode_manual_setup)
 
-There's a experimental one you can give a try: see [here](https://github.com/amaurycarvalho/vscode-msxbas2rom-debugger-extension) for details.
+## 3. Using a VSCode Extension
+
+For a more advanced debugging experience, you can use a dedicated VSCode extension.
+
+An experimental extension is available and can be tested [here](https://github.com/amaurycarvalho/vscode-msxbas2rom-debugger-extension).
 
 ------------------------------------------------------------------------
 
