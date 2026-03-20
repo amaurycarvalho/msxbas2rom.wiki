@@ -1,4 +1,4 @@
-# MSXBAS2ROM VSCode Manual Setup
+# VSCode Manual Setup
 
 This document describes how to manually integrate **MSXBAS2ROM** development with **Visual Studio Code** using:
 
