@@ -9,7 +9,7 @@ You can do it in 3 ways:
 
 ## 2. Setting it up manually
 
-See [here](msxbas2rom_vscode_manual_setup] for details.
+See [here](msxbas2rom_vscode_manual_setup) for details.
 
 ## 3. Via a VSCode extension
 
