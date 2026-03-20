@@ -25,7 +25,7 @@ When compiling, ensure that:
 ## ⚙️ Syntax and Options
 
 ```bash
-msxbas2rom [options] <filename.bas>`
+msxbas2rom [options] <filename.bas>
 ```
 
 - **General options**:
@@ -47,12 +47,6 @@ msxbas2rom [options] <filename.bas>`
 | -a or --auto | auto mode (fallback to ASCII8 when plain ROM overflows) |
 | -x or --megarom or -8 or --ascii8 | [ASCII8 MegaROM](https://www.msx.org/wiki/MegaROM_Mappers#ASCII_8K) compile mode |
 | -k or --scc | [Konami SCC MegaROM](https://www.msx.org/wiki/MegaROM_Mappers#Konami_MegaROMs_with_SCC) compile mode |
-| -s | generate [symbols](Usage#7-compile-and-generate-symbols-for-openmsx-debugger) for [OpenMSX debugger](https://openmsx.org/) when in compile mode |
-| -s or --noi or --noice | generate symbols in .noi format (default) |
-| --symbol | generate symbols in .symbol format |
-| --omds = generate symbols in .omds format |
-| --cdb = generate symbols in .cdb format |
-| --lin | write the MSX BASIC line numbers in the binary code |
 
 - **Path options** (optional):
 
@@ -60,6 +54,18 @@ msxbas2rom [options] <filename.bas>`
 |-----------------|----------------------------------------------------------------------------|
 | -i | input path (default=source file path) |
 | -o | output path (default=source file path) |
+
+- **Special options** (optional):
+
+| Option          | Description                                                                 |
+|-----------------|----------------------------------------------------------------------------|
+| -s | generate [symbols](Usage#7-compile-and-generate-symbols-for-openmsx-debugger) for Z80 debugging (default format: .noi) |
+| --noi or --noice | generate symbols in .noi format ([OpenMSX](https://openmsx.org/)) |
+| --cdb | generate symbols in .cdb format (sdcc) |
+| --symbol | generate symbols in .symbol format (pasmo) |
+| --omds | generate symbols in .omds format (openMSX deprecated) |
+| --lin | write the MSX-BASIC line numbers in the binary code |
+| --vscode | initialize a VSCode MSX-BASIC project in the current path |
 
 - **P-code options** (DEPRECATED):
 
