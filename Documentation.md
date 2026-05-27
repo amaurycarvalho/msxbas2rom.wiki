@@ -17,8 +17,8 @@ Use the links below to dive into specific topics:
 - [MSX Tile Forge Support](MTF-Support)  
   Design screen maps with MTF and use it in your program.
 
-- [nMSXTile Support](nMT-Support)  
-  Design screens with nMSXTile and use it in your program.
+- [nMSXTiles Support](nMT-Support)  
+  Design screens with nMSXTiles and use it in your program.
 
 - [Tiny Sprite Support](TS-Support)  
   Design sprites easily with Tiny Sprite tool.
