@@ -92,7 +92,7 @@ Also, image files can be converted and exported to .SCn using [MSX Screen Conver
 <img width="571" height="491" alt="image" style="border: 8px solid black;" src="https://github.com/user-attachments/assets/136a048f-5ed6-4eb7-99f9-381c2a1d0b63"  />
 
 
-## Using in your code
+## Using it in your code
 
 Screen files are loaded into your ROM using `FILE` directive and they are identified by the compiler via its file extension (*.SC2, *.SC5, *.SCn...). The compiler will pack it automatically using pletter compression format.
 
