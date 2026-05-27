@@ -81,6 +81,18 @@ More downloadable code examples can be found [here](https://github.com/amaurycar
 
 ---
 
+## Importing and Exporting Screens
+
+Use `Project > New` for create a new screen file and `Screen > Import Screen SC2` menu options to load an existing one.
+
+After, use `Screen > Export Screen SC2` to save your changes. 
+
+<img width="817" height="702" alt="image" src="https://github.com/user-attachments/assets/136a048f-5ed6-4eb7-99f9-381c2a1d0b63" />
+
+You can use 
+
+---
+
 ## Notes
 
 - nMSXTiles support works only with MSX BASIC screen modes 2 and 4, with full screen size of 32 columns x 24 lines;
