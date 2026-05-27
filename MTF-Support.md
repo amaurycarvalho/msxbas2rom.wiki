@@ -121,7 +121,7 @@ FILE "mtf.SC4Map"           ' 2 (.SC4Super it's also included automatically)
 
 ### More examples
 
-More downloadable code examples can be found [here](https://github.com/amaurycarvalho/msxbas2rom/tree/master/test/integration/MTF).
+More downloadable code examples can be found [here](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/MTF).
 
 ---
 
