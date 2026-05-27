@@ -87,9 +87,16 @@ Use `Project > New` for create a new screen file and `Screen > Import Screen SC2
 
 After, use `Screen > Export Screen SC2` to save your changes. 
 
-<img width="817" height="702" alt="image" src="https://github.com/user-attachments/assets/136a048f-5ed6-4eb7-99f9-381c2a1d0b63" />
+<img width="817" height="702" alt="image" src="https://github.com/user-attachments/assets/136a048f-5ed6-4eb7-99f9-381c2a1d0b63" style="border: 8px solid black;" />
 
-You can use 
+
+Also, image files can be converted and exported to .SCn using [MSX Screen Converter](https://msx.jannone.org/conv/).
+
+## Using in your code
+
+Screen files are loaded into your ROM using `FILE` directive and they are identified by the compiler via its file extension (*.SC2, *.SC5, *.SCn...). The compiler will pack it automatically using pletter compression format.
+
+Use `SCREEN LOAD` statement to show the screen resource into the machine screen.
 
 ---
 
