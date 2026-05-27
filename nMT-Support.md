@@ -87,10 +87,10 @@ Use `Project > New` for create a new screen file and `Screen > Import Screen SC2
 
 After, use `Screen > Export Screen SC2` to save your changes. 
 
-<img width="817" height="702" alt="image" src="https://github.com/user-attachments/assets/136a048f-5ed6-4eb7-99f9-381c2a1d0b63" style="border: 8px solid black;" />
-
-
 Also, image files can be converted and exported to .SCn using [MSX Screen Converter](https://msx.jannone.org/conv/).
+
+<img width="571" height="491" alt="image" style="border: 8px solid black;" src="https://github.com/user-attachments/assets/136a048f-5ed6-4eb7-99f9-381c2a1d0b63"  />
+
 
 ## Using in your code
 
