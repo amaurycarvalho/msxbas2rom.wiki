@@ -191,9 +191,9 @@ The command copies a rectangular window from the map starting at absolute coordi
 
 Example:
 
-<img width="500px" alt="mtf_window_sample" src="https://github.com/user-attachments/assets/sample-window-copy.png" />
+<img width="400px" alt="mtf_sample2" src="https://github.com/user-attachments/assets/3819703c-1fa2-4372-8e6f-96d61cac0ceb" />
 
-In the illustration above, a `10 x 6` tile window is copied from map position `{20,12}` and displayed on the screen at position `{5,8}`.
+In the example below, a `10 x 6` tile window is copied from map position `{20,12}` and displayed on the screen at position `{5,8}`.
 
 Code example:
 
