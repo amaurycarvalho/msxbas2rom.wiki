@@ -273,11 +273,11 @@ FILE "data3.bin"
 
   Flip a tile pattern
 
-    SET TILE FLIP <n>, <dir: 0=horizontal, 1=vertical, 2=both>
+    SET TILE FLIP <n>, <dir: 0=horizontal, 1=vertical, 2=both> [, <bank:0-2, default=3=all>]
 
   Rotate a tile pattern
 
-    SET TILE ROTATE <n>, <dir: 0=left, 1=right, 2=180 degrees>
+    SET TILE ROTATE <n>, <dir: 0=left, 1=right, 2=180 degrees> [, <bank:0-2, default=3=all>]
 
   Enable/Disable tiled mode (screens 2 and 4, for use with PRINT)
 
