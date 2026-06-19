@@ -32,7 +32,7 @@ msxbas2rom [options] <filename.bas>
 
 | Option          | Description                                                                 |
 |-----------------|----------------------------------------------------------------------------|
-| -h or -? or --help | help |
+| -h or --help | help |
 | -q or --quiet | quiet (no verbose) |
 | -d or --debug | debug mode (show details) |
 | -D or --doc | display quick reference guide |
