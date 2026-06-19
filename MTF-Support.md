@@ -6,7 +6,7 @@ MSXBAS2ROM integrates **[MSX Tile Forge](https://github.com/DamnedAngel/msx-tile
 
 ## Command syntax
 
-```basic
+```text
 MTF - Map Transfer
 
 Loads palette/tileset resources into VRAM or copies map data to the screen.
