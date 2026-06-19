@@ -42,6 +42,8 @@ MSXBAS2ROM integrates **[nMSXTiles](https://launchpad.net/nmsxtiles)** screens d
     PUT TILE <n>, (<x>,<y>)
 ```
 
+See more commands [here](https://github.com/amaurycarvalho/msxbas2rom/wiki/Extended-Commands#screen-tiled-mode-and-fonts-extended-commands-1).
+
 ---
 
 ## Examples
