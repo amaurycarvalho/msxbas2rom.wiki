@@ -253,15 +253,23 @@ FILE "data3.bin"
 
     PUT TILE <n>, (<x>,<y>)
 
-  Set tile color (for tiled mode, screens 1, 2 and 4)
+  Set/Get tile color (for tiled mode, screens 1, 2 and 4)
 
     SET TILE COLOR <n>, <forecolor>, <backcolor> [, <bank:0-2, default=3=all>]
 
-    SET TILE COLOR <n>, (<fc0>,...,<fc7>), (<bc0>,...,<bc7>) [, <bank:0-2, default=3=all>]
+    SET TILE COLOR <n>, (<fc0>,...,<fc7>) [, (<bc0>,...,<bc7>) [, <bank:0-2, default=3=all>]]
 
-  Set tile pattern (for tiled mode, screens 0, 1, 2 and 4)
+    SET TILE COLOR <n>, <4 integers color buffer array source> [, <bank:0-2, default=3=all>]
+
+    GET TILE COLOR <n>, <4 integers color buffer array dest> [, <bank:0-2, default=0>]
+
+  Set/Get tile pattern (for tiled mode, screens 0, 1, 2 and 4)
 
     SET TILE PATTERN <n>, (<l0>,...,<l7>) [, <bank:0-2, default=3=all>]
+
+    SET TILE PATTERN <n>, <4 integers color buffer array source> [, <bank:0-2, default=3=all>]
+
+    GET TILE PATTERN <n>, <4 integers color buffer array dest> [, <bank:0-2, default=0>]
 
   Enable/Disable tiled mode (screens 2 and 4, for use with PRINT)
 
