@@ -189,11 +189,9 @@ CMD MTF <resource number>, 2, <map_x>, <map_y>, <width>, <height>, <screen_x>, <
 
 The command copies a rectangular window from the map starting at absolute coordinates `{map_x,map_y}` and transfers it to the screen position `{screen_x,screen_y}`.
 
-Example:
+In the example below, a `10 x 6` tile window is copied from map position `{20,12}` and displayed on the screen at position `{5,8}`.
 
 <img width="400px" alt="mtf_sample2" src="https://github.com/user-attachments/assets/3819703c-1fa2-4372-8e6f-96d61cac0ceb" />
-
-In the example below, a `10 x 6` tile window is copied from map position `{20,12}` and displayed on the screen at position `{5,8}`.
 
 Code example:
 
