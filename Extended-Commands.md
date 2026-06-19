@@ -271,6 +271,14 @@ FILE "data3.bin"
 
     GET TILE PATTERN <n>, <4 integers pattern buffer array dest> [, <bank:0-2, default=0>]
 
+  Flip a tile pattern
+
+    SET TILE FLIP <n>, <dir: 0=horizontal, 1=vertical, 2=both>
+
+  Rotate a tile pattern
+
+    SET TILE ROTATE <n>, <dir: 0=left, 1=right, 2=180 degrees>
+
   Enable/Disable tiled mode (screens 2 and 4, for use with PRINT)
 
     SET TILE <ON|OFF>
