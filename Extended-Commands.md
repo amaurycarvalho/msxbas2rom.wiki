@@ -267,9 +267,9 @@ FILE "data3.bin"
 
     SET TILE PATTERN <n>, (<l0>,...,<l7>) [, <bank:0-2, default=3=all>]
 
-    SET TILE PATTERN <n>, <4 integers color buffer array source> [, <bank:0-2, default=3=all>]
+    SET TILE PATTERN <n>, <4 integers pattern buffer array source> [, <bank:0-2, default=3=all>]
 
-    GET TILE PATTERN <n>, <4 integers color buffer array dest> [, <bank:0-2, default=0>]
+    GET TILE PATTERN <n>, <4 integers pattern buffer array dest> [, <bank:0-2, default=0>]
 
   Enable/Disable tiled mode (screens 2 and 4, for use with PRINT)
 
