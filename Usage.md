@@ -45,8 +45,11 @@ msxbas2rom [options] <filename.bas>
 |-----------------|----------------------------------------------------------------------------|
 | -c | plain ROM compile mode (DEFAULT) |
 | -a or --auto | auto mode (fallback to ASCII8 when plain ROM overflows) |
-| -x or --megarom or -8 or --ascii8 | [ASCII8 MegaROM](https://www.msx.org/wiki/MegaROM_Mappers#ASCII_8K) compile mode |
-| -k or --scc | [Konami SCC MegaROM](https://www.msx.org/wiki/MegaROM_Mappers#Konami_MegaROMs_with_SCC) compile mode |
+| -x or -8 or --ascii8 | [ASCII8](https://www.msx.org/wiki/MegaROM_Mappers#ASCII_8K) MegaROM mapper |
+| -6 or --ascii16 | [ASCII16](https://www.msx.org/wiki/MegaROM_Mappers#ASCII_16K) MegaROM mapper (limited support) |
+| -7 or --ascii16x | [ASCII16-X](https://www.grauw.nl/projects/ascii-x/ascii16-x/) MegaROM mapper (limited support) |
+| -4 or --konami | [Konami](https://www.msx.org/wiki/MegaROM_Mappers#Konami_MegaROMs_without_SCC) MegaROM mapper |
+| -k or --scc | [Konami SCC MegaROM](https://www.msx.org/wiki/MegaROM_Mappers#Konami_MegaROMs_with_SCC) MegaROM mapper |
 
 - **Path options** (optional):
 
