@@ -22,7 +22,9 @@ Operations
 
       Loads a palette or tileset resource into VRAM.
 
-      MTF <resource>
+      MTF <resource> [, <page>]
+
+      page            Destination screen page (default=0, for screen 4 only).
 
   0 (Map) - Full map copy using relative screen coordinates (default)
 
@@ -33,7 +35,7 @@ Operations
 
       horizontal_col  Horizontal screen position in the map (default=0).
       vertical_row    Vertical screen position in the map (default=0).
-      page            Destination screen page (default=0).
+      page            Destination screen page (default=0, for screen 4 only).
 
   1 (Map) - Full map copy using absolute tile coordinates
 
@@ -43,7 +45,7 @@ Operations
 
       map_x           Absolute X coordinate in the map (default=0).
       map_y           Absolute Y coordinate in the map (default=0).
-      page            Destination screen page (default=0).
+      page            Destination screen page (default=0, for screen 4 only).
 
   2 (Map) - Partial map copy (window)
 
@@ -61,7 +63,7 @@ Operations
       height          Window height in tiles.
       screen_x        Destination X coordinate on screen.
       screen_y        Destination Y coordinate on screen.
-      page            Destination screen page (default=0).
+      page            Destination screen page (default=0, for screen 4 only).
 
 Notes
 
