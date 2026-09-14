@@ -6,7 +6,8 @@ sprites in `msxbas2rom`, and how to fine-tune collision geometry with
 
 Related documents:
 
-- [OpenSpec change: add-sprite-hitbox-margins](openspec/changes/add-sprite-hitbox-margins/proposal.md)
+- [OpenSpec spec: sprites-handling](https://github.com/amaurycarvalho/msxbas2rom/tree/master/openspec/specs/sprites-handling/spec.md)
+- [OpenSpec change: add-sprite-hitbox-margins](https://github.com/amaurycarvalho/msxbas2rom/tree/master/openspec/changes/archive/2026-09-14-add-sprite-hitbox-margins/proposal.md)
 - [Integration test `hitbox.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/hitbox.bas)
 
 ---
@@ -277,7 +278,7 @@ changes. The effective collision rectangle of a sprite is its current position
 combined with the configured margins.
 
 For the full design rationale, see
-[add-sprite-hitbox-margins change](openspec/changes/add-sprite-hitbox-margins/proposal.md).
+[add-sprite-hitbox-margins change](https://github.com/amaurycarvalho/msxbas2rom/tree/master/openspec/changes/archive/2026-09-14-add-sprite-hitbox-margins/proposal.md).
 
 ---
 
@@ -420,7 +421,7 @@ HITBOX` forms to observe how the collision distance changes.
 
 ## 10. References
 
-- [OpenSpec change `add-sprite-hitbox-margins`](openspec/changes/add-sprite-hitbox-margins/proposal.md)
+- [OpenSpec change `add-sprite-hitbox-margins`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/openspec/changes/archive/2026-09-14-add-sprite-hitbox-margins/proposal.md)
 - [Integration test `hitbox.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/hitbox.bas)
 - [Integration test `test94.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/test94.bas)
 - [Integration test `test96.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/test96.bas)
