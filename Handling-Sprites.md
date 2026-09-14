@@ -7,7 +7,7 @@ sprites in `msxbas2rom`, and how to fine-tune collision geometry with
 Related documents:
 
 - [OpenSpec change: add-sprite-hitbox-margins](openspec/changes/add-sprite-hitbox-margins/proposal.md)
-- [Integration test `hitbox.bas`](tests/integration/GRAPH/hitbox.bas)
+- [Integration test `hitbox.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/hitbox.bas)
 
 ---
 
@@ -111,8 +111,8 @@ Within each group, `PB%(i,k)` packs two consecutive rows of that quadrant:
 the low byte is the first row and the high byte is the second row.
 
 See more detailed examples in
-[test94.bas](tests/integration/GRAPH/test94.bas) and
-[test96.bas](tests/integration/GRAPH/test96.bas).
+[test94.bas](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/test94.bas) and
+[test96.bas](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/test96.bas).
 
 ---
 
@@ -324,7 +324,7 @@ References:
 ## 9. Complete example
 
 The listing below is a trimmed version of the integration test
-[`hitbox.bas`](tests/integration/GRAPH/hitbox.bas). It keeps only the
+[`hitbox.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/hitbox.bas). It keeps only the
 normal-size 16x16 sprite (`SCREEN 2,2`) and loads the sprite pattern with
 `SET SPRITE PATTERN` instead of `SPRITE$()`. The pattern is the 16x16 version of
 the small 8x8 drawing used by the original test.
@@ -421,9 +421,9 @@ HITBOX` forms to observe how the collision distance changes.
 ## 10. References
 
 - [OpenSpec change `add-sprite-hitbox-margins`](openspec/changes/add-sprite-hitbox-margins/proposal.md)
-- [Integration test `hitbox.bas`](tests/integration/GRAPH/hitbox.bas)
-- [Integration test `test94.bas`](tests/integration/GRAPH/test94.bas)
-- [Integration test `test96.bas`](tests/integration/GRAPH/test96.bas)
+- [Integration test `hitbox.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/hitbox.bas)
+- [Integration test `test94.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/test94.bas)
+- [Integration test `test96.bas`](https://github.com/amaurycarvalho/msxbas2rom/tree/master/tests/integration/GRAPH/test96.bas)
 - [TinySprite](https://msx.jannone.org)
 - [TinySprite support (wiki)](https://github.com/amaurycarvalho/msxbas2rom/wiki/TS-Support)
 - [Bounding volume — Wikipedia](https://en.wikipedia.org/wiki/Bounding_volume)
