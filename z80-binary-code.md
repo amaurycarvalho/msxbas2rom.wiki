@@ -1,6 +1,8 @@
 # Running Pre-compiled Z80 Binary Code from MSX-BASIC
 
-MSXBAS2ROM compiles MSX-BASIC sources into a ROM image, but it also lets your program embed and execute **already assembled Z80 machine code**. This guide shows the supported ways to inject a raw binary blob (produced by an assembler such as `pasmo`, `z80asm`, `sjasmplus`, etc.) and call it from compiled BASIC.
+MSXBAS2ROM compiles MSX-BASIC sources into a ROM image, but it also lets your program embed and execute **already assembled Z80 machine code**. 
+
+This guide shows the supported ways to inject a raw binary blob (produced by an assembler such as `pasmo`, `z80asm`, `sjasmplus`, etc.) and call it from compiled BASIC.
 
 All examples below were assembled and validated on a real emulated MSX1 (openMSX, Sharp HB-8000/Hotbit).
 
