@@ -35,6 +35,9 @@ Use the links below to dive into specific topics:
 - [Extended Functions](Extended-Functions)  
   Explore powerful functions such as `HEAP()`, `MSX()`, collision helpers, and more.
 
+- [Z80 Binary Code integration](z80-binary-code)  
+  Running Pre-compiled Z80 Binary Code from MSX-BASIC.
+
 - [VSCode integration](VSCode_integration)  
   Brings a modern development workflow to your MSX BASIC project.
 
