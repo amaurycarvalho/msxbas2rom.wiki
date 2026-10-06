@@ -198,7 +198,7 @@ The example prints `HI!BACK FROM ASM`.
 
 - The resource must be **uncompressed**.
 - All jumps must be **relative** (`JR`), and `CALL`/`JP` to addresses inside the routine are not allowed (the code is relocated).
-- **Size limit:** the kernel copies the resource through its internal `BUF` buffer (`0xF55E`, 258 bytes) and caps the copy at **255 bytes** (`resource.get_data` in `80_resources.asm`). A routine larger than 255 bytes executes only its first 255 bytes and then runs into unrelated memory. The wiki's reference text mentions "256 KB", but the current implementation cannot honor that; treat **255 bytes** as the effective limit. For larger routines use `CMD RSCTORAM` (next section).
+- **Size limit:** the kernel copies the resource through its internal `BUF` buffer (`0xF55E`, 258 bytes) and caps the copy at **255 bytes** (`resource.get_data` in `80_resources.asm`). A routine larger than 255 bytes executes only its first 255 bytes and then runs into unrelated memory. For larger routines use `CMD RSCTORAM` (next section).
 
 ## 10. Other viable alternatives
 
