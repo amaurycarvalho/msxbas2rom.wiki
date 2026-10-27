@@ -23,6 +23,9 @@ Use the links below to dive into specific topics:
 - [Tiny Sprite Support](TS-Support)  
   Design sprites easily with Tiny Sprite tool.
 
+- [Handling Tiles](Handling-Tiles)  
+  Manipulate tiles easily with MSXBAS2ROM extended commands and functions.
+
 - [Handling Sprites](Handling-Sprites)  
   Manipulate sprites easily with MSXBAS2ROM extended commands and functions.
 
