@@ -109,7 +109,7 @@ Some tradeoffs and differences from MSX BASIC's behavior were necessary to impro
 See other important points below.
 
 * Startup explicitly configures 40-column BIOS text variables, sets the kernel text output mode, and selects `SCREEN 0` through BIOS `CHGMOD`,
-so the text layout does not depend on the machine boot default. See [initial text screen normalization decision](doc/adr/ADR-002 Initial text screen normalization.md) for more details;
+so the text layout does not depend on the machine boot default. See [initial text screen normalization decision](https://github.com/amaurycarvalho/msxbas2rom/blob/master/doc/adr/ADR-002 Initial text screen normalization.md) for more details;
 * Minimum hardware requirements for compiled programs:  
   * MSX1 machine (with ROM BIOS and ROM BASIC);  
   * 16K of RAM for running as Cartridge without resources;  
