@@ -108,64 +108,37 @@ Some tradeoffs and differences from MSX BASIC's behavior were necessary to impro
 
 See other important points below.
 
-```text
-     - Minimum hardware requirements for compiled programs:
-       * MSX1 machine (with ROM BIOS and ROM BASIC);
-       * 16K of RAM for running as Cartridge without resources;
-       * 32K of RAM for running as Cartridge with resources;
-       * 64K of RAM for running with ExecROM (for 32K ROMs) or ODO
-         (for 48K ROMs) via disk driver or Caslink3/CASDuino/MSX2CAS
-         via cassete;
-       * 64K Memory Mapper and/or MegaRAM for running with SofaRun;
-       * MegaROM compiled mode needs a Memory Mapper and/or MegaRAM with
-         at least the same size as the final ROM for running it in memory
-         with ExecROM (note: not required for running as ASCII8 or Konami SCC
-         Cartridge in emulators);
-     - Partial file support (OPEN "GRP:", PRINT #...);
-     - No dynamic arrays (REDIM);
-     - No variant data type (only string, integer and single);
-     - All variables has an unique data type (dont change in runtime);
-     - Variables are not initialized at startup (do it yourself);
-     - Default data type is single (use DEFINT A-Z to modify it to integer);
-     - Singles cannot be used with boolean operations;
-     - Printing numerical decimal values above 9999 will result in
-       scientific notation;
-     - Printing will not wrap the full numeric data on the next line, 
-       instead it will just wrap the characters that don't fit.
-     - CIRCLE tracing and aspect parameters not supported;
-     - STOP works like END;
-     - CLEAR works without parameters;
-     - LOCATE/PRINT works in graphical mode (screen 2+) without use of
-       OPEN 'GRP:'. When in screen 2 tiled mode, it works similar as text
-       mode coords (faster output);
-     - COPY works only with graphical parameters (no files support) just
-       like: COPY (x0,y0)-(x1,y1) TO (x2,y2);
-       COPY ... TO <ram address> / COPY <ram address> TO ... is accepted
-       instead of COPY <array>... (try HEAP() as <ram address>);
-       When in screen 2 tiled mode, it works with text mode coords;
-     - BLOAD works only to load standard screen files (.SCn) and TinySprite
-       compatible files (.SPR). You need to inform a file name as literal (no
-       via variables) because it will be loaded into ROM (it will activate
-       MegaROM mode). Ex: BLOAD "file.sc5", S;
-     - DATA statements allocate space in resources page and will be compiled to
-       a 48K ROM when Plain ROM mode;
-     - PRINT USING support only numerical formatting symbols (#+-.*$,^0) and
-       works the same way as USING$() function. For exponential display,
-       include more # in the format string until the correct value is
-       displayed. Use 0 char symbol to fill the value with left zeros;
-     - SET/GET DATE and SET/GET TIME adopts a customized syntax;
-     - F1..F10 function keys return ASCII codes 246 to 255 respectively;
-     - Spaces on your line code, REMs and blank lines not affect compiled code
-       size, but if your include it on your program it can help the compilation
-       process (not need for strip spaces from your code anymore);
-     - Compiled code on Plain ROM mode is limited to a maximum of 16K. There's no 
-       specific limitation on MegaROM mode;
-     - Resources total size on Plain ROM mode are limited to 16K (for FILE directive), and
-       when compiled generates 48K ROMs thats can run as cartridge or in RAM
-       with SofaRUN or ODO loaders (ExecROM do not support this ROM size). On MegaROM mode, 
-       where the ROM size limit is 2048K, the theorical limitation is around to 3200 resources 
-       (v0.3.3.2 and above).
-```
+* Startup explicitly configures 40-column BIOS text variables, sets the kernel text output mode, and selects `SCREEN 0` through BIOS `CHGMOD`,
+so the text layout does not depend on the machine boot default. See [initial text screen normalization decision](doc/adr/ADR-002 Initial text screen normalization.md) for more details;
+* Minimum hardware requirements for compiled programs:  
+  * MSX1 machine (with ROM BIOS and ROM BASIC);  
+  * 16K of RAM for running as Cartridge without resources;  
+  * 32K of RAM for running as Cartridge with resources;  
+  * 64K of RAM for running with ExecROM (for 32K ROMs) or ODO (for 48K ROMs) via disk driver or Caslink3/CASDuino/MSX2CAS via cassete;  
+  * 64K Memory Mapper and/or MegaRAM for running with SofaRun;  
+  * MegaROM compiled mode needs a Memory Mapper and/or MegaRAM with at least the same size as the final ROM for running it in memory with ExecROM (note: not required for running as ASCII8 or Konami SCC Cartridge in emulators).
+* Partial file support (`OPEN "GRP:"`, `PRINT #...`);
+* No dynamic arrays (`REDIM`);
+* No variant data type (only string, integer and single);
+* All variables has an unique data type (don't change in runtime);
+* Variables are not initialized at startup (do it yourself);
+* Default data type is single (use `DEFINT A-Z` to modify it to integer);
+* Singles cannot be used with boolean operations;
+* Printing numerical decimal values above 9999 will result in scientific notation;
+* Printing will not wrap the full numeric data on the next line, instead it will just wrap the characters that don't fit.
+* `CIRCLE` tracing and aspect parameters not supported;
+* `STOP` works like `END`;
+* `CLEAR` works without parameters;
+* `LOCATE/PRINT` works in graphical mode (screen 2+) without use of `OPEN 'GRP:'`. When in screen 2 tiled mode, it works similar as text mode coords (faster output);
+* `COPY` works only with graphical parameters (no files support) just like: `COPY (x0,y0)-(x1,y1) TO (x2,y2)`; `COPY ... TO <ram address> / COPY <ram address> TO ...` is accepted instead of `COPY <array>...` (try `HEAP()` as `<ram address>`); When in screen 2 tiled mode, it works with text mode coords;
+* `BLOAD` works only to load standard screen files (.SCn) and TinySprite compatible files (.SPR). You need to inform a file name as literal (no via variables) because it will be loaded into ROM (it will activate MegaROM mode). Ex: `BLOAD "file.sc5", S`;
+* `DATA` statements allocate space in resources page and will be compiled to a 48K ROM when Plain ROM mode;
+* `PRINT USING` support only numerical formatting symbols (`#+-.*$,^0`) and works the same way as `USING$()` function. For exponential display, include more # in the format string until the correct value is displayed. Use 0 char symbol to fill the value with left zeros;
+* `SET/GET DATE` and `SET/GET TIME` adopts a customized syntax;
+* `F1..F10` function keys return ASCII codes 246 to 255 respectively;
+* Spaces on your line code, `REM`s and blank lines not affect compiled code size, but if your include it on your program it can help the compilation process (not need for strip spaces from your code anymore);
+* Compiled code on Plain ROM mode is limited to a maximum of 16K. There's no specific limitation on MegaROM mode;
+* Resources total size on Plain ROM mode are limited to 16K (for `FILE` directive), and when compiled generates 48K ROMs thats can run as cartridge or in RAM with SofaRUN or ODO loaders (ExecROM do not support this ROM size). On MegaROM mode, where the ROM size limit is 2048K, the theoretical limitation is around to 3200 resources (v0.3.3.2 and above).
 
 ---
 
