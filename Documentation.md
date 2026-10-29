@@ -32,6 +32,9 @@ Use the links below to dive into specific topics:
 - [Arkos Tracker Music Support](Music-Support)  
   Integrate AT music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
 
+- [Turbo Mode and Machine Detection](Turbo-Mode-and-Machine-Detection)  
+  Targeting MSX2+ and MSX turbo R machines, with detection and compatibility guidance.
+
 - [Extended Commands](Extended-Commands)  
   Discover compiler-specific commands (`SCREEN LOAD`, `CMD RESTORE`, etc.) that expand the original MSX BASIC capabilities.
 
