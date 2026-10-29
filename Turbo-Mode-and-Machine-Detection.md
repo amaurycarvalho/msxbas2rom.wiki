@@ -160,7 +160,7 @@ Use `VDP()` to choose between V9938 features and the V9958-only ones (SCREEN 8 a
 20 SCREEN 5
 ```
 
-`VDP(<n>)` with one numeric argument is also accepted for compatibility with the X-BASIC `VDP()` function; the parameter is passed through to the X-BASIC routine. Prefer the no-parameter form for generation detection.
+`VDP(<n>)` with one numeric argument is also accepted for compatibility with the MSX BASIC native `VDP()` function.
 
 ---
 
