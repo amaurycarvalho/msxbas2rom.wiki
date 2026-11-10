@@ -55,7 +55,7 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 - .SC4Tiles files are tileset data created with MSX Tile Forge;
 - .SC4Map files are screen maps created with MSX Tile Forge.
 #### Sprite resources
-- .SPR files are in plain text format and can be opened by any text editor and edited with [Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html) as well.
+- .SPR files are in plain text format and can be opened by any text editor and edited with [Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html) as well (or [Morden2](https://djogopatrao.github.io/morden2/)).
 #### Sound resources
 - .AKS files are [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/) projects;
 - .AKM files are songs exported by Arkos Tracker 3 in minimalist format;
@@ -68,7 +68,7 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 * [MSXBAS2ROM](https://github.com/amaurycarvalho/msxbas2rom/);
 * [Arkos Tracker 3](https://www.julien-nevo.com/arkostracker/);
 * [MSX Tile Forge](https://github.com/DamnedAngel/msx-tile-forge);
-* [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html).
+* [MSX Tiny Sprite](https://msx.jannone.org/tinysprite/tinysprite.html) or [Morden2](https://djogopatrao.github.io/morden2/).
 
 ### Additional tools recommended:
 
@@ -85,6 +85,9 @@ FILE "TEXT.TXT"    ' item 1 on resource list
 
 - [Tiny Sprite Support](TS-Support)  
   Design sprites easily with Tiny Sprite tool.
+
+- [Morden2 Sprite Editor Repository](https://github.com/djogopatrao/morden2)  
+  Design MSX2 sprites easily with [Morden2](https://djogopatrao.github.io/morden2/) tool.
 
 - [Arkos Tracker Music Support](Music-Support)  
   Integrate AT music with commands like `CMD PLYLOAD`, `CMD PLYPLAY`, and customize playback.
